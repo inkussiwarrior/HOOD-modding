@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://b5o641vokvx2w"]
+
+[ext_resource type="Script" uid="uid://dvd3xvednlam1" path="res://scripts/vehicles/vehicle.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dc7y7c3fil3j5" path="res://assets/Vehicles/PoliceSedan/PoliceSedan.blend" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="4"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_sync"]
+properties/0/path = NodePath(".:net_position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:net_yaw")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:net_pitch")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:net_roll")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+properties/4/path = NodePath(".:net_speed")
+properties/4/spawn = true
+properties/4/replication_mode = 1
+properties/5/path = NodePath(".:net_steer")
+properties/5/spawn = true
+properties/5/replication_mode = 1
+properties/6/path = NodePath(".:net_braking")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_fuel")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_stamp")
+properties/8/spawn = true
+properties/8/replication_mode = 1
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_server"]
+properties/0/path = NodePath(".:net_driver")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+properties/1/path = NodePath(".:net_door_fl")
+properties/1/spawn = true
+properties/1/replication_mode = 2
+properties/2/path = NodePath(".:net_door_fr")
+properties/2/spawn = true
+properties/2/replication_mode = 2
+properties/3/path = NodePath(".:net_trunk")
+properties/3/spawn = true
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:net_unlocked")
+properties/4/spawn = true
+properties/4/replication_mode = 2
+properties/5/path = NodePath(".:net_headlights")
+properties/5/spawn = true
+properties/5/replication_mode = 2
+properties/6/path = NodePath(".:net_siren")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_occupants")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_wrecked")
+properties/8/spawn = true
+properties/8/replication_mode = 2
+properties/9/path = NodePath(".:net_mods")
+properties/9/spawn = true
+properties/9/replication_mode = 2
+properties/10/path = NodePath(".:net_owned")
+properties/10/spawn = true
+properties/10/replication_mode = 2
+properties/11/path = NodePath(".:net_buyer")
+properties/11/spawn = true
+properties/11/replication_mode = 2
+properties/12/path = NodePath(".:net_buyer_name")
+properties/12/spawn = true
+properties/12/replication_mode = 2
+
+[node name="PoliceSedan" type="VehicleBody3D" unique_id=579225194]
+collision_layer = 128
+collision_mask = 145
+mass = 850.0
+script = ExtResource("1")
+display_name = "Police Sedan"
+max_speed = 28.0
+engine_power = 280.0
+reverse_power = 160.0
+steer_degrees = 26.0
+chase_offset = Vector3(0, 2.55, -6.4)
+cabin_size = Vector3(3.6, 2.2, 6.2)
+cabin_offset = Vector3(0, 1, 1.7)
+max_occupants = 4
+
+[node name="Model" parent="." unique_id=1710185940 instance=ExtResource("2")]
+
+[node name="Inventory" type="Node" parent="." unique_id=1987946256]
+script = ExtResource("3")
+slot_count = 8
+
+[node name="TrunkStorage" type="Area3D" parent="." unique_id=712004103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -2.45)
+script = ExtResource("4")
+size = Vector3(1.5, 0.36, 0.94)
+entry_margin = 0.35
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+cabin_wall = true
+
+[node name="Sync" type="MultiplayerSynchronizer" parent="." unique_id=1436875332]
+replication_interval = 0.05
+delta_interval = 0.05
+replication_config = SubResource("SceneReplicationConfig_sync")
+
+[node name="ServerSync" type="MultiplayerSynchronizer" parent="." unique_id=830228502]
+replication_interval = 0.1
+delta_interval = 0.1
+replication_config = SubResource("SceneReplicationConfig_server")
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1913956833]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, -0.65600115, 0.73, 2.0539534)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=755395600]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, 0.58, 0.73, 1.9464235)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17
+
+[node name="RedLight" type="OmniLight3D" parent="." unique_id=723010466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41977286, 1.6988494, -0.6604316)
+visible = false
+light_color = Color(1, 0, 0, 1)
+light_energy = 4.471
+
+[node name="BlueLight" type="OmniLight3D" parent="." unique_id=123892086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40261984, 1.6988494, -0.6604316)
+visible = false
+light_color = Color(0.21579319, 0.46920913, 1, 1)
+light_energy = 5.014

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c77qgjr37wp0f"]
+
+[ext_resource type="Script" uid="uid://duo27d0icnfwr" path="res://scripts/props/couch.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://g5utoq2ccwuf" path="res://assets/Furniture/ApartmentFurniturePSX/props/bed3.glb" id="2"]
+
+[node name="Bed" type="StaticBody3D" unique_id=589699774]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"bed"
+furniture_name = "Bed"
+seat_count = 1
+sit_height = 0.48
+seated_eye_height = 0.9
+can_sleep = true
+
+[node name="Model" parent="." unique_id=1064180214 instance=ExtResource("2")]
+
+[node name="SitPoints" type="Node3D" parent="." unique_id=581410815]
+
+[node name="Sit_0" type="Marker3D" parent="SitPoints" unique_id=204678998]
+transform = Transform3D(1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, 1, -0.002, 0.51, 0.049)
+gizmo_extents = 0.28
+
+[node name="Stand" type="Marker3D" parent="SitPoints" unique_id=288064863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002, 0, -1.3750439)
+gizmo_extents = 0.18
+
+[node name="SleepSocket" type="Marker3D" parent="." unique_id=1768350145]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 0, 0.5791491, -0.0008311346)
+gizmo_extents = 0.45

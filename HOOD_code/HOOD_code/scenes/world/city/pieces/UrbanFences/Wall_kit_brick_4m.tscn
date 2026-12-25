@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dgnqp41cvs7ko" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallBrick.glb" id="1"]
+[ext_resource type="PackedScene" uid="uid://dxpd2k6nk7qht" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorStone.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3fwan"]
+size = Vector3(4, 4, 0.2)
+
+[node name="Wall_kit_brick_4m" type="StaticBody3D" unique_id=198886047]
+
+[node name="Face" parent="." unique_id=165070396 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.8)
+
+[node name="Face2" parent="." unique_id=1742084201 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.57361e-07, 0, 1.8)
+
+[node name="End" parent="." unique_id=1987951066 instance=ExtResource("1")]
+transform = Transform3D(-2.1855695e-09, 0, 1, 0, 1, 0, -0.05, 0, -4.371139e-08, 0.1, 0, 0)
+
+[node name="End2" parent="." unique_id=1436562829 instance=ExtResource("1")]
+transform = Transform3D(-2.1855695e-09, 0, -1, 0, 1, 0, 0.05, 0, -4.371139e-08, -0.1, 0, 0)
+
+[node name="Top" parent="." unique_id=1179890248 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.05, 0, 3.95, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2078456349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_3fwan")

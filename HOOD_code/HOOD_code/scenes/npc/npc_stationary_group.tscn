@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dm18yn8tueoih" path="res://scripts/npc/npc_stationary_group.gd" id="1"]
+
+[node name="NpcStationaryGroup" type="Marker3D" unique_id=171223854]
+gizmo_extents = 0.55
+script = ExtResource("1")
+npc_count = 4

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://y7de56xuj4nq" path="res://assets/items/Dollar_Bill.glb" id="1"]
+
+[node name="CashHeld" type="Node3D" unique_id=1209675893]
+
+[node name="Model" parent="." unique_id=2079340763 instance=ExtResource("1")]
+transform = Transform3D(0.94825, -0.293861, 0.120283, 0.193891, 0.235891, -0.95224, 0.251453, 0.926284, 0.28066, 0, -0.04, 0)

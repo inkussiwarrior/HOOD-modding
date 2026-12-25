@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://5orbyxgmgq1t"]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/StoreContainer.res" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lusrb"]
+size = Vector3(2.0072021, 2.0198364, 1.9525757)
+
+[node name="Node3D" type="StaticBody3D" unique_id=33617763]
+
+[node name="StoreContainer" type="MeshInstance3D" parent="." unique_id=1873610783]
+mesh = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=66367791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0051879883, -0.008636475, -0.011566162)
+shape = SubResource("BoxShape3D_lusrb")

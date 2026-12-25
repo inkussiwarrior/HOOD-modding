@@ -1,0 +1,169 @@
+[gd_scene format=3 uid="uid://bi54iy83lgwa"]
+
+[ext_resource type="Script" uid="uid://caq3packwinow" path="res://scripts/ui/packaging_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/packaging_drop_slot.tscn" id="3"]
+
+[node name="PackagingWindow" type="Control" unique_id=820038800]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"packaging"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1475057152]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1631619566]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -200.0
+offset_right = 350.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1214100979]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=1047101532]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=476688454]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox/Header" unique_id=353695469]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 22
+text = "PACKAGING STATION"
+
+[node name="FilledLabel" type="Label" parent="Panel/Margin/VBox/Header" unique_id=2048897782]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.48, 0.94, 0.56, 1)
+text = "0 / 6 on the table"
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=855811023]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="HintLabel" type="Label" parent="Panel/Margin/VBox" unique_id=1908208590]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 14
+text = "Load empty jars and dried buds. PACK fills a jar every 5 s, 5 buds a jar. Take jars off the table with [E]."
+autowrap_mode = 3
+
+[node name="Body" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1288904085]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="BagCol" type="VBoxContainer" parent="Panel/Margin/VBox/Body" unique_id=328379007]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="BagLabel" type="Label" parent="Panel/Margin/VBox/Body/BagCol" unique_id=1582020746]
+layout_mode = 2
+text = "Your bag"
+
+[node name="BagGrid" type="GridContainer" parent="Panel/Margin/VBox/Body/BagCol" unique_id=1407874775]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 5
+
+[node name="StationCol" type="VBoxContainer" parent="Panel/Margin/VBox/Body" unique_id=240020654]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Slots" type="HBoxContainer" parent="Panel/Margin/VBox/Body/StationCol" unique_id=546533479]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="JarBox" type="VBoxContainer" parent="Panel/Margin/VBox/Body/StationCol/Slots" unique_id=1173111739]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="JarLabel" type="Label" parent="Panel/Margin/VBox/Body/StationCol/Slots/JarBox" unique_id=447413810]
+layout_mode = 2
+text = "Jars"
+horizontal_alignment = 1
+
+[node name="JarSlot" parent="Panel/Margin/VBox/Body/StationCol/Slots/JarBox" unique_id=79496088 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="DryBox" type="VBoxContainer" parent="Panel/Margin/VBox/Body/StationCol/Slots" unique_id=10459517]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="DryLabel" type="Label" parent="Panel/Margin/VBox/Body/StationCol/Slots/DryBox" unique_id=408599445]
+layout_mode = 2
+text = "Product"
+horizontal_alignment = 1
+
+[node name="DrySlot" parent="Panel/Margin/VBox/Body/StationCol/Slots/DryBox" unique_id=647510967 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="PackedBox" type="VBoxContainer" parent="Panel/Margin/VBox/Body/StationCol/Slots" unique_id=1874334668]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PackedLabel" type="Label" parent="Panel/Margin/VBox/Body/StationCol/Slots/PackedBox" unique_id=642511008]
+layout_mode = 2
+text = "Packed"
+horizontal_alignment = 1
+
+[node name="PackedSlot" parent="Panel/Margin/VBox/Body/StationCol/Slots/PackedBox" unique_id=1456966431 instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Actions" type="HBoxContainer" parent="Panel/Margin/VBox/Body/StationCol" unique_id=1974518150]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="AllButton" type="Button" parent="Panel/Margin/VBox/Body/StationCol/Actions" unique_id=791538021]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(88, 40)
+layout_mode = 2
+text = "ALL"
+script = ExtResource("2")
+
+[node name="PackButton" type="Button" parent="Panel/Margin/VBox/Body/StationCol/Actions" unique_id=741955778]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(88, 40)
+layout_mode = 2
+text = "PACK"
+script = ExtResource("2")

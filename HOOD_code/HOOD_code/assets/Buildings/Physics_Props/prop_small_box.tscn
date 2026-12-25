@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b211nphani7n7"]
+
+[ext_resource type="Script" uid="uid://dxaopeuaaucof" path="res://scripts/props/world_prop.gd" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://cmqe47ddh5deg" path="res://assets/Buildings/Physics_Props/prop_small_box_mesh.res" id="2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_40cbj"]
+points = PackedVector3Array(0.41149998, 0.9768527, 0.41149998, -0.41149998, 0.0014453247, -0.41149998, 0.41149998, 0.0064522917, -0.40727535, -0.41149998, 0.98195463, -0.41149998, -0.4071952, 0.0065472703, 0.41149998, 0.41149998, 0.9768527, -0.4071952, -0.4071952, 0.9768527, 0.41149998, 0.41141987, 0.0065472703, 0.41149998)
+
+[node name="Prop_SmallBox" type="RigidBody3D" unique_id=1033187722]
+collision_layer = 16
+collision_mask = 83
+script = ExtResource("1")
+display_name = "Small Box"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1237094288]
+mesh = ExtResource("2")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=742406891]
+shape = SubResource("ConvexPolygonShape3D_40cbj")

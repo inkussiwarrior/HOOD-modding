@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Props/FireEscape/fire_escape_platform.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Props/FireEscape/fire_escape_stair.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Props/FireEscape/fire_escape_ladder.res" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cxi5q"]
+size = Vector3(4.8, 0.08, 0.73)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10q3f"]
+size = Vector3(1.3500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_db0av"]
+size = Vector3(1.6500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xkfbf"]
+size = Vector3(4.8, 1, 0.059999943)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ttpe7"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ui4ph"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkus7"]
+size = Vector3(1.05, 1, 0.050000012)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_13cev"]
+size = Vector3(0.050000012, 1, 0.59000003)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_31sev"]
+points = PackedVector3Array(1.9, 0, 0.75, 1.9, 0.08, 0.75, -0.97279996, 3.5, 0.75, -1.04, 3.5, 0.75, -1.04, 3.2, 0.75, 1.9, -0.3, 0.75, 1.9, 0, 1.35, 1.9, 0.08, 1.35, -0.97279996, 3.5, 1.35, -1.04, 3.5, 1.35, -1.04, 3.2, 1.35, 1.9, -0.3, 1.35)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ukyo6"]
+points = PackedVector3Array(1.8900001, -3.5, 0.75, 1.8900001, -3.42, 0.75, -0.98279995, 0, 0.75, -1.05, 0, 0.75, -1.05, -0.3, 0.75, 1.8900001, -3.8, 0.75, 1.8900001, -3.5, 1.35, 1.8900001, -3.42, 1.35, -0.98279995, 0, 1.35, -1.05, 0, 1.35, -1.05, -0.3, 1.35, 1.8900001, -3.8, 1.35)
+
+[node name="FireEscapeBottom" type="StaticBody3D" unique_id=1291212439]
+editor_description = "Fire escape, bottom. Back face on the wall at local z 0, sticks out along +Z (1.4 m); origin = platform floor at the wall. Platform 4.8 m wide; stair (if any) climbs 3.5 m from this platform to the next one's hatch. Built by tools/city_props_builder.gd. Bottom: drop ladder from the hatch to the street 3.5 m below (meta cb_stack_lift: put the origin that far above the ground)."
+collision_mask = 0
+metadata/cb_stack_height = 3.5
+metadata/cb_stack_lift = 3.5
+
+[node name="Platform" type="MeshInstance3D" parent="." unique_id=192419740]
+visibility_range_end = 150.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("1")
+
+[node name="Stair" type="MeshInstance3D" parent="." unique_id=1324993203]
+visibility_range_end = 150.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2")
+
+[node name="Ladder" type="MeshInstance3D" parent="." unique_id=1234229956]
+visibility_range_end = 150.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3")
+
+[node name="Floor" type="CollisionShape3D" parent="." unique_id=1802230644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, 0.385)
+shape = SubResource("BoxShape3D_cxi5q")
+
+[node name="FloorWest" type="CollisionShape3D" parent="." unique_id=723990571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.725, -0.04, 1.075)
+shape = SubResource("BoxShape3D_10q3f")
+
+[node name="FloorEast" type="CollisionShape3D" parent="." unique_id=117065438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.575, -0.04, 1.075)
+shape = SubResource("BoxShape3D_db0av")
+
+[node name="RailFront" type="CollisionShape3D" parent="." unique_id=184456369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 1.37)
+shape = SubResource("BoxShape3D_xkfbf")
+
+[node name="RailEnd" type="CollisionShape3D" parent="." unique_id=1897338719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0.5, 0.71)
+shape = SubResource("BoxShape3D_ttpe7")
+
+[node name="RailEnd2" type="CollisionShape3D" parent="." unique_id=1982251094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0.5, 0.71)
+shape = SubResource("BoxShape3D_ui4ph")
+
+[node name="HatchGuard" type="CollisionShape3D" parent="." unique_id=1031205907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.225, 0.5, 0.725)
+shape = SubResource("BoxShape3D_vkus7")
+
+[node name="HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=149910311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.775, 0.5, 1.0450001)
+shape = SubResource("BoxShape3D_13cev")
+
+[node name="StairRamp" type="CollisionShape3D" parent="." unique_id=2053701592]
+shape = SubResource("ConvexPolygonShape3D_31sev")
+
+[node name="LadderRamp" type="CollisionShape3D" parent="." unique_id=170126886]
+shape = SubResource("ConvexPolygonShape3D_ukyo6")

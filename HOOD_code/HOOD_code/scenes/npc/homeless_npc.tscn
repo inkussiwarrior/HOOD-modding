@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bd5fdvx7yuwhj"]
+
+[ext_resource type="PackedScene" uid="uid://byal6ktnpg2w8" path="res://scenes/npc/npc.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cdyipn1sx0wo8" path="res://scripts/npc/homeless_npc.gd" id="2"]
+
+[node name="HomelessNpc" unique_id=1941493443 instance=ExtResource("1")]
+script = ExtResource("2")
+loop_anim = &"homeless"
+archetype = &"homeless"
+wander_radius = 0.0
+pinned = true

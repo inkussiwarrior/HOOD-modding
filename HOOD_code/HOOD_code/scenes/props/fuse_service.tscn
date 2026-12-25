@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ble73s7qclie8"]
+
+[ext_resource type="Script" uid="uid://doypwqxg43ohk" path="res://scripts/props/circuit_node.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://1bj8sr4gb5x0" path="res://assets/Furniture/ApartmentFurniturePSX/props/breakerBox.glb" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_port"]
+albedo_color = Color(0.95, 0.62, 0.22, 1)
+emission_enabled = true
+emission = Color(0.95, 0.5, 0.15, 1)
+emission_energy_multiplier = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_port"]
+material = SubResource("Mat_port")
+size = Vector3(0.09, 0.09, 0.09)
+
+[node name="FuseService" type="Node3D" unique_id=536216832]
+
+[node name="OutputFuseBox" type="StaticBody3D" parent="." unique_id=138850338]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.1643753, 0, 2.2855043)
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+kind = &"fuse_out"
+port_count = 1
+item_id = &""
+port_height = 0.5
+world_fixture = true
+
+[node name="Model" parent="OutputFuseBox" unique_id=1021549437 instance=ExtResource("2")]
+
+[node name="Port" type="Marker3D" parent="OutputFuseBox" unique_id=772269600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0.2616117)
+gizmo_extents = 0.35
+
+[node name="Lamp" type="MeshInstance3D" parent="OutputFuseBox/Port" unique_id=1226946349]
+mesh = SubResource("BoxMesh_port")

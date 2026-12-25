@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dr8g5qrpg6nin"]
+
+[ext_resource type="Script" uid="uid://duo27d0icnfwr" path="res://scripts/props/couch.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://djgnce31kjhvt" path="res://assets/Furniture/OFFICE/chairs/conference_chair.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chair"]
+size = Vector3(0.7025, 0.5057764, 0.58)
+
+[node name="ConferenceChair" type="StaticBody3D" unique_id=405871716]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"conference_chair"
+furniture_name = "Conference Chair"
+seat_count = 1
+sit_height = 0.46
+
+[node name="Model" parent="." unique_id=1417022262 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2100860229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0026172101, 0.2528882, 0)
+shape = SubResource("BoxShape3D_chair")
+
+[node name="SitPoints" type="Node3D" parent="." unique_id=950786639]
+
+[node name="Sit_0" type="Marker3D" parent="SitPoints" unique_id=1337600300]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.48380598, -0.064180724)
+gizmo_extents = 0.28
+
+[node name="Stand" type="Marker3D" parent="SitPoints" unique_id=2120057138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.772)
+gizmo_extents = 0.18

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://caabr525jbviv" path="res://assets/items/Skateboard/Skateboard.glb" id="1"]
+
+[node name="SkateboardHeld" type="Node3D" unique_id=1186575578]
+
+[node name="Model" parent="." unique_id=1676304908 instance=ExtResource("1")]
+transform = Transform3D(0.86538, -0.434966, 0.248844, -0.276356, 0, 0.961055, -0.418026, -0.900447, -0.120205, 0.05, -0.18, 0)

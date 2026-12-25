@@ -1,0 +1,127 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://28q6mi26ioq3" path="res://scripts/ui/fuse_box_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+[ext_resource type="Script" uid="uid://bwbeqisprnsr" path="res://scripts/ui/usage_graph.gd" id="3"]
+[ext_resource type="Script" uid="uid://cff0denv2qy3l" path="res://scripts/ui/circuit_sketch.gd" id="4"]
+
+[node name="FuseBoxWindow" type="Control" unique_id=1543034532]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"fuse_box"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1702319195]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1352442642]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -110.0
+offset_right = 200.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1126343244]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=1121615990]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=65441031]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Panel/Margin/VBox/Header" unique_id=1472331215]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 20
+text = "FUSE BOX"
+
+[node name="HowButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=1630105770]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(58, 36)
+layout_mode = 2
+text = "HOW"
+script = ExtResource("2")
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=574426807]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="StatusLabel" type="Label" parent="Panel/Margin/VBox" unique_id=1310544747]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "No voltage."
+
+[node name="Numbers" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1705177939]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="UsageCol" type="VBoxContainer" parent="Panel/Margin/VBox/Numbers" unique_id=1994996021]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="UsageCaption" type="Label" parent="Panel/Margin/VBox/Numbers/UsageCol" unique_id=1871401966]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CURRENT USAGE"
+
+[node name="UsageLabel" type="Label" parent="Panel/Margin/VBox/Numbers/UsageCol" unique_id=1262390018]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.498, 0.82, 0.541, 1)
+theme_override_font_sizes/font_size = 28
+text = "0 W"
+
+[node name="Graph" type="Control" parent="Panel/Margin/VBox" unique_id=939636130]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("3")
+
+[node name="Sketch" type="Control" parent="Panel/Margin/VBox" unique_id=1255583623]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+script = ExtResource("4")
+
+[node name="HintLabel" type="Label" parent="Panel/Margin/VBox" unique_id=97134148]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Wire a splitter or rack from here."
+autowrap_mode = 2

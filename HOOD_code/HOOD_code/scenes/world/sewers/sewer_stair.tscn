@@ -1,0 +1,120 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://gxpy3ltnb0ah" path="res://scripts/world/sewers/sewer_chunk.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_stairs.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_wall.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_ceiling.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_lamp.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_cap.tscn" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l7aiv"]
+size = Vector3(0.2, 8, 8.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1eayj"]
+size = Vector3(0.2, 8, 8.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lp6iu"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25y4p"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p5shq"]
+size = Vector3(4, 2.05, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ajy38"]
+size = Vector3(4, 1.95, 0.2)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vmmbj"]
+points = PackedVector3Array(-2, -4, -4, -2, -3.9, -4, -2, 0, 3.8, -2, 0, 4, -2, -4, 4, 2, -4, -4, 2, -3.9, -4, 2, 0, 3.8, 2, 0, 4, 2, -4, 4)
+
+[node name="SewerStair" type="Node3D" unique_id=1865235755]
+editor_description = "Sewer stair, 8 m long, 4 m drop: top opening south at floor 0 (Conn top), bottom opening north at floor -4. Steps are stairsStone with one smooth ramp collider; the lower half has a 1.9 m ceiling with a riser to the upper ceiling."
+script = ExtResource("1")
+joined = PackedStringArray()
+
+[node name="Mesh" type="Node3D" parent="." unique_id=1989717541]
+
+[node name="Steps" parent="Mesh" unique_id=205335453 instance=ExtResource("2")]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="Wall" parent="Mesh" unique_id=700828077 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -4, 2)
+
+[node name="Wall2" parent="Mesh" unique_id=950960993 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2)
+
+[node name="Wall3" parent="Mesh" unique_id=1849887026 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -4, 2)
+
+[node name="Wall4" parent="Mesh" unique_id=316522014 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 2)
+
+[node name="Wall5" parent="Mesh" unique_id=1458290486 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -4, -2)
+
+[node name="Wall6" parent="Mesh" unique_id=1767883122 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -2)
+
+[node name="Wall7" parent="Mesh" unique_id=191676595 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -4, -2)
+
+[node name="Wall8" parent="Mesh" unique_id=124818388 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -2)
+
+[node name="Ceiling" parent="Mesh" unique_id=115452499 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="Ceiling2" parent="Mesh" unique_id=997676495 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.05, -2)
+
+[node name="Wall9" parent="Mesh" unique_id=1407932213 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 0.5375, 0, 8.742278e-08, 0, -1, 0, 1.85, 1.9)
+
+[node name="Wall10" parent="Mesh" unique_id=1206281656 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 0.4875, 0, 8.742278e-08, 0, -1, 0, -0.05, -2)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1967799038]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1562425305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+shape = SubResource("BoxShape3D_l7aiv")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=690118427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+shape = SubResource("BoxShape3D_1eayj")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1299849228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.1, 2)
+shape = SubResource("BoxShape3D_lp6iu")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=2026926130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, -2)
+shape = SubResource("BoxShape3D_25y4p")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1752730350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0)
+shape = SubResource("BoxShape3D_p5shq")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=690346765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.925, -4)
+shape = SubResource("BoxShape3D_ajy38")
+
+[node name="Ramp" type="CollisionShape3D" parent="Body" unique_id=209730191]
+shape = SubResource("ConvexPolygonShape3D_vmmbj")
+
+[node name="Lamps" type="Node3D" parent="." unique_id=1264910823]
+
+[node name="Lamp" parent="Lamps" unique_id=888902815 instance=ExtResource("5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.9, 0.29999995, -2)
+
+[node name="ConnS" type="Marker3D" parent="." unique_id=284592640 groups=["cb_connector"]]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 4)
+
+[node name="Cap" parent="ConnS" unique_id=1413618482 instance=ExtResource("6")]
+
+[node name="ConnN" type="Marker3D" parent="." unique_id=631958421 groups=["cb_connector"]]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, -4, -4)
+
+[node name="Cap" parent="ConnN" unique_id=1027218991 instance=ExtResource("6")]

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dd4n8l5wllo1n" path="res://assets/Furniture/ApartmentFurniturePSX/props/plant.glb" id="2"]
+
+[node name="Plant" type="StaticBody3D" unique_id=648287296]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"plant"
+furniture_name = "Plant"
+
+[node name="Model" parent="." unique_id=1458855385 instance=ExtResource("2")]

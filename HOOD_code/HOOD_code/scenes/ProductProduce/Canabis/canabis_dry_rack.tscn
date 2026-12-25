@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cljpmhkaxtb5w"]
+
+[ext_resource type="Script" uid="uid://ccoe1r17fxono" path="res://scripts/ProductProduce/Canabis/canabis_dry_rack.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b5sijaun4vj0q" path="res://assets/ProduceProducts/Canabis/DryRack.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape_body"]
+size = Vector3(2.3424194, 1.5, 0.08763428)
+
+[sub_resource type="BoxShape3D" id="BoxShape_attach"]
+size = Vector3(2.320581, 1.6, 0.9)
+
+[node name="CanabisDryRack" type="StaticBody3D" unique_id=1869868538]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1031327274]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.003912352, 0.75, 0.0043396056)
+shape = SubResource("BoxShape_body")
+
+[node name="Model" parent="." unique_id=1738346563 instance=ExtResource("2")]
+
+[node name="Sockets" type="Node3D" parent="." unique_id=1757051326]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Socket_0" type="Marker3D" parent="Sockets" unique_id=1131764490]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, -0.9106435, 1.4712205, 0.039999917)
+gizmo_extents = 0.1
+
+[node name="Socket_1" type="Marker3D" parent="Sockets" unique_id=1825111552]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, -0.31064355, 1.4712205, 0.03999997)
+gizmo_extents = 0.1
+
+[node name="Socket_2" type="Marker3D" parent="Sockets" unique_id=1896302687]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, 0.28935647, 1.4712205, 0.040000025)
+gizmo_extents = 0.1
+
+[node name="Socket_3" type="Marker3D" parent="Sockets" unique_id=657769354]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, 0.88935643, 1.4712205, 0.040000077)
+gizmo_extents = 0.1
+
+[node name="Socket_4" type="Marker3D" parent="Sockets" unique_id=926521542]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, -0.9106435, 0.7425591, 0.039999917)
+gizmo_extents = 0.1
+
+[node name="Socket_5" type="Marker3D" parent="Sockets" unique_id=1681920469]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, -0.31064355, 0.7425591, 0.03999997)
+gizmo_extents = 0.1
+
+[node name="Socket_6" type="Marker3D" parent="Sockets" unique_id=163793790]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, 0.28935647, 0.7425591, 0.040000025)
+gizmo_extents = 0.1
+
+[node name="Socket_7" type="Marker3D" parent="Sockets" unique_id=20517524]
+transform = Transform3D(1, 3.821371e-15, 8.742278e-08, -3.821371e-15, -1, 8.742278e-08, 8.742278e-08, -8.742278e-08, -1, 0.8827022, 0.7425591, 0.040000077)
+gizmo_extents = 0.1
+
+[node name="AttachVolume" type="Area3D" parent="." unique_id=1393340695]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+collision_layer = 0
+collision_mask = 66
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="AttachVolume" unique_id=2014338894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027966231, 0.8, -6.661338e-16)
+shape = SubResource("BoxShape_attach")

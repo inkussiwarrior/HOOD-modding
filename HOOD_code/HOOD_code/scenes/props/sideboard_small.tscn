@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b4k6l2hsn47c" path="res://scripts/props/storage_furniture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dt4apk2mfb4dw" path="res://assets/Furniture/ApartmentFurniturePSX/props/sideboard4.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[node name="SideboardSmall" type="StaticBody3D" unique_id=1541685982]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+refund_item_id = &"sideboard_small"
+storage_label = "Sideboard"
+physical = true
+
+[node name="Model" parent="." unique_id=35058109 instance=ExtResource("2")]
+
+[node name="Inventory" type="Node" parent="." unique_id=687166063]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1910985958]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Sideboard"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="OpenShelf" type="Area3D" parent="." unique_id=948639560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0.018)
+script = ExtResource("5")
+size = Vector3(0.72, 0.24, 0.45)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray()

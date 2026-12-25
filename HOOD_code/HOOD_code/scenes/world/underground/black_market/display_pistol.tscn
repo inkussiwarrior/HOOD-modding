@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cyamv6xk7hnq2" path="res://assets/Weapons/Pistol.glb" id="1"]
+
+[node name="DisplayPistol" type="Node3D" unique_id=1253663762]
+editor_description = "Decor only: the pistol model, no script, no pickup. Origin is the gun's middle, barrel +X, grip -Y, flat side facing Z."
+
+[node name="Model" parent="." unique_id=1391188027 instance=ExtResource("1")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -0.08, -0.03, 0)

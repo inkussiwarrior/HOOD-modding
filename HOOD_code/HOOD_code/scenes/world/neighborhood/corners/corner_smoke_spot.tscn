@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c8c5vbtfurrxr"]
+
+[ext_resource type="PackedScene" uid="uid://c11jnv7q60pck" path="res://scenes/world/city/pieces/Props/AirConditioner.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bcq0qurq3rl7t" path="res://assets/Furniture/ApartmentFurniturePSX/props/box2.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://d20fdmllx7qjb" path="res://assets/Furniture/CASINO/Whisky.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://cpyk50bu58045" path="res://assets/Furniture/ApartmentFurniturePSX/props/cup3.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://brh0w4pjlomxk" path="res://scenes/props/chair_3.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cvayniwanqpkj" path="res://scenes/props/chair_4.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/ShopProps/StreetTrashCan.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/props/plant.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://assets/Buildings/Physics_Props/prop_trash_bag.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc/npc_stationary_group.tscn" id="10"]
+
+[node name="CornerSmokeSpot" type="Node3D" unique_id=416231974]
+
+[node name="AirConditioner" parent="." unique_id=642883251 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, 1, -2, 0, 0.378091)
+
+[node name="Box2" parent="." unique_id=1618580937 instance=ExtResource("2")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, 0.3, 0, 1.6)
+
+[node name="Whisky" parent="." unique_id=986373971 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.31, 1.5)
+
+[node name="Cup3" parent="." unique_id=970247543 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0.31, 1.7)
+
+[node name="Chair3" parent="." unique_id=179244310 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0, 0.65)
+
+[node name="Chair4" parent="." unique_id=1839006982 instance=ExtResource("6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.35, 0, 1.7)
+
+[node name="StreetTrashCan" parent="." unique_id=1685952944 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 0.6)
+
+[node name="Plant" parent="." unique_id=1641286282 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0, 2.2)
+
+[node name="TrashBag" parent="." unique_id=949941022 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0, 0.45)
+
+[node name="Crowd" parent="." unique_id=1950487153 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 2.9)
+spread = 0.9
+npc_count = 2
+activate_range = 40.0
+cull_range = 34.0

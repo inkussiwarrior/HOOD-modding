@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/Skyline_Tower.res" id="1"]
+
+[node name="Skyline_Tower" type="MeshInstance3D" unique_id=601475612]
+mesh = ExtResource("1")

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://jusqpyvyhgbo"]
+
+[ext_resource type="Script" uid="uid://hpu5gm8nvtft" path="res://scripts/props/street_lamp.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Props/StreetLightPoll_5.tscn" id="2"]
+
+[sub_resource type="CylinderShape3D" id="Cyl_pole"]
+height = 6.9
+radius = 0.16
+
+[node name="StreetLamp" type="StaticBody3D" unique_id=402450523 groups=["street_pole"]]
+script = ExtResource("1")
+
+[node name="Pole" parent="." unique_id=1151329356 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1117767560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.45, 0)
+shape = SubResource("Cyl_pole")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=318181632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0413287, 3.8537345, 0)
+light_color = Color(1, 0.8, 0.55, 1)
+light_energy = 1.6
+light_cull_mask = 4294706175
+distance_fade_enabled = true
+distance_fade_begin = 48.0
+distance_fade_length = 14.0
+omni_range = 11.0
+omni_attenuation = 1.2

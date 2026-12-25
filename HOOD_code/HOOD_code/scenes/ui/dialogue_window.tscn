@@ -1,0 +1,106 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dcd081m7p7utn" path="res://scripts/ui/dialogue_window.gd" id="1"]
+
+[node name="DialogueWindow" type="Control" unique_id=737241334]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"dialogue"
+closable = false
+panel_path = NodePath("SheetView/Panel")
+dither_background = false
+
+[node name="SheetFace" type="TextureRect" parent="." unique_id=1665532098]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -230.0
+offset_top = -320.0
+offset_right = 230.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HitCatch" type="Control" parent="." unique_id=1898689353]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SheetView" type="SubViewport" parent="." unique_id=1572082821]
+unique_name_in_owner = true
+disable_3d = true
+transparent_bg = true
+size = Vector2i(460, 280)
+render_target_update_mode = 0
+
+[node name="Panel" type="PanelContainer" parent="SheetView" unique_id=1197760237]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="SheetView/Panel" unique_id=695893543]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="SheetView/Panel/Margin" unique_id=628343824]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="SheetView/Panel/Margin/VBox" unique_id=1597555384]
+layout_mode = 2
+
+[node name="Speaker" type="Label" parent="SheetView/Panel/Margin/VBox/Header" unique_id=1404063386]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 20
+text = "Speaker"
+
+[node name="SpeechBubble" type="PanelContainer" parent="SheetView/Panel/Margin/VBox" unique_id=377164804]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BubbleMargin" type="MarginContainer" parent="SheetView/Panel/Margin/VBox/SpeechBubble" unique_id=140556535]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="DialogueText" type="Label" parent="SheetView/Panel/Margin/VBox/SpeechBubble/BubbleMargin" unique_id=1690432322]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.847, 0.859, 0.886, 1)
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+
+[node name="Options" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox" unique_id=1197399842]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6

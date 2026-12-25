@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://7vw6g63jf0gm" path="res://scripts/props/store_computer.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bcaoq5fehcs2p" path="res://assets/Furniture/OFFICE/desks/desk1.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://bxem64cx2gfg4" path="res://assets/Furniture/OFFICE/computers/computer_monitor.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://brgdo4bt33t2t" path="res://assets/Furniture/OFFICE/computers/computer_keyboard.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://d2efk6iu05tmj" path="res://assets/Furniture/OFFICE/computers/computer_tower.glb" id="5"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_desk"]
+size = Vector3(2.2780273, 0.8960937, 1.0799439)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(1.2, 0.8, 0.9)
+
+[node name="StoreComputer" type="StaticBody3D" unique_id=1559606588]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2094690484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0032714903, 0.44804686, -0.0056702048)
+shape = SubResource("BoxShape3D_desk")
+
+[node name="Visual" type="Node3D" parent="." unique_id=1043509429]
+
+[node name="Desk" parent="Visual" unique_id=268629397 instance=ExtResource("2")]
+
+[node name="Monitor" parent="Visual" unique_id=939110265 instance=ExtResource("3")]
+transform = Transform3D(0.841, 0, -0.541, 0, 1, 0, 0.541, 0, 0.841, 0.3614964, 0.86500025, -0.17826073)
+
+[node name="Keyboard" parent="Visual" unique_id=142075634 instance=ExtResource("4")]
+transform = Transform3D(0.9921639, 0, -0.120648295, 0, 1, 0, 0.120648295, 0, 0.9921639, -0.2139462, 0.909, 0.19669333)
+
+[node name="Tower" parent="Visual" unique_id=807957446 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96220237, 0.8880292, 0.1)
+
+[node name="Screen" type="MeshInstance3D" parent="Visual" unique_id=984694283]
+transform = Transform3D(0.84084165, 0, -0.54124624, 0, 1, 0, 0.54124624, 0, 0.84084165, 0.20527998, 1.16, 0.074557394)
+cast_shadow = 0
+
+[node name="ScreenLight" type="OmniLight3D" parent="Visual" unique_id=211664826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09584808, 1.25, 0.22927254)
+light_color = Color(0.98, 0.66, 0.26, 1)
+light_energy = 0.8
+omni_range = 2.2
+omni_attenuation = 1.4
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1146642467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55386835, 0, 0)
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("6")
+display_name = "Store Computer"
+opens_window = &"store_manager"
+max_distance = 3.2
+punch_on_interact = false
+visual_root_path = NodePath("../Visual")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=77657217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1, 0)
+shape = SubResource("BoxShape3D_use")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dvdrv2m8y3tok" path="res://scripts/vehicles/mavs_traffic_path.gd" id="1"]
+
+[sub_resource type="Curve3D" id="Curve3D_default"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, -8, 0, 0, 0, 0, 0, 8, 0, 0, -8, 0, 0, -16, 0, 0, 8, 0, 0, 0, 0, 0, -32),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[node name="MavsTrafficPath" type="Path3D" unique_id=2090845902]
+curve = SubResource("Curve3D_default")
+debug_custom_color = Color(0.2, 0.55, 0.9, 1)
+script = ExtResource("1")
+cruise_speed = 16.0

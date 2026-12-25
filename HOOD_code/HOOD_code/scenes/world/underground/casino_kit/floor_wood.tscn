@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://il7f3i2r4hn3" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorWood2.glb" id="1"]
+[ext_resource type="Material" path="res://resources/world/underground/casino/casino_wood.tres" id="2"]
+
+[node name="floorWood2" unique_id=1782120765 instance=ExtResource("1")]
+
+[node name="floorWood2" parent="." index="0" unique_id=796513574]
+surface_material_override/0 = ExtResource("2")

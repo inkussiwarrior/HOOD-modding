@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/ElectricRoom.res" id="1"]
+[ext_resource type="Shape3D" path="res://assets/City/Shapes/ElectricRoom.res" id="2"]
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_occ1"]
+size = Vector3(5.6, 5.2, 5.6)
+
+[node name="ElectricRoom" type="StaticBody3D" unique_id=629600110]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=942050969]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1817398088]
+shape = ExtResource("2")
+
+[node name="Occluder" type="OccluderInstance3D" parent="." unique_id=953820909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 2.6, -0.06)
+occluder = SubResource("BoxOccluder3D_occ1")

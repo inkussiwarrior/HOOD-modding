@@ -1,0 +1,72 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://gxpy3ltnb0ah" path="res://scripts/world/sewers/sewer_chunk.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_floor.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_ceiling.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_wall.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_lamp.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_cap.tscn" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_skbmd"]
+size = Vector3(4, 0.4, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k4lvs"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hfko6"]
+size = Vector3(0.2, 4, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_455yb"]
+size = Vector3(0.2, 4, 4.2)
+
+[node name="CorridorStraightLamp" type="Node3D" unique_id=449528499]
+editor_description = "Sewer corridor, straight 4 m cell. Openings north / south (Conn markers, -Z out)."
+script = ExtResource("1")
+joined = PackedStringArray()
+
+[node name="Mesh" type="Node3D" parent="." unique_id=1652722484]
+
+[node name="Floor" parent="Mesh" unique_id=714221847 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+
+[node name="Ceiling" parent="Mesh" unique_id=2106413626 instance=ExtResource("3")]
+
+[node name="Wall" parent="Mesh" unique_id=123902817 instance=ExtResource("4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Wall2" parent="Mesh" unique_id=1842747672 instance=ExtResource("4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1150899182]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1558648094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+shape = SubResource("BoxShape3D_skbmd")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1373156557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.1, 0)
+shape = SubResource("BoxShape3D_k4lvs")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1457287027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 0)
+shape = SubResource("BoxShape3D_hfko6")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=6615329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 0)
+shape = SubResource("BoxShape3D_455yb")
+
+[node name="Lamps" type="Node3D" parent="." unique_id=1078418891]
+
+[node name="Lamp" parent="Lamps" unique_id=888902815 instance=ExtResource("5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.9, 2.5, 0)
+
+[node name="ConnN" type="Marker3D" parent="." unique_id=1965031297 groups=["cb_connector"]]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, -2)
+
+[node name="Cap" parent="ConnN" unique_id=1413618482 instance=ExtResource("6")]
+
+[node name="ConnS" type="Marker3D" parent="." unique_id=1905009308 groups=["cb_connector"]]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 2)
+
+[node name="Cap" parent="ConnS" unique_id=541922155 instance=ExtResource("6")]

@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://fxik2tyglmvc"]
+
+[ext_resource type="Script" uid="uid://bsvii03vydpmo" path="res://scripts/player/player.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bafrxmiwug88v" path="res://scenes/characters/base_character.tscn" id="2"]
+[ext_resource type="Script" uid="uid://cwd6yupvsffvc" path="res://scripts/player/head_motion.gd" id="3"]
+[ext_resource type="Script" uid="uid://ceamq2flpefkw" path="res://scripts/player/hand_holder.gd" id="4"]
+[ext_resource type="PackedScene" uid="uid://b18ffotomxdqm" path="res://scenes/weapons/pistol_fp.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/shotgun_fp.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/rifle_fp.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bkttrg3lvx141" path="res://scenes/player/arms_fp.tscn" id="8"]
+[ext_resource type="Script" uid="uid://dnvf4enpylj00" path="res://scripts/player/phone_holder.gd" id="9"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="10"]
+[ext_resource type="Script" uid="uid://c5g7ty78p0lwr" path="res://scripts/gameplay/interaction_controller.gd" id="11"]
+[ext_resource type="Script" uid="uid://y2pcxd7ovqcj" path="res://scripts/gameplay/build_controller.gd" id="12"]
+[ext_resource type="Script" uid="uid://yreeyk68mdok" path="res://scripts/gameplay/drill_controller.gd" id="13"]
+[ext_resource type="Script" uid="uid://bybf41voco6ho" path="res://scripts/gameplay/carry_controller.gd" id="14"]
+[ext_resource type="Script" uid="uid://cm1xwbm7o23lp" path="res://scripts/gameplay/combat_controller.gd" id="15"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.34
+height = 1.8
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_player"]
+properties/0/path = NodePath(".:net_position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:net_yaw")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:net_pitch")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:net_state")
+properties/3/spawn = true
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:net_phone")
+properties/4/spawn = true
+properties/4/replication_mode = 2
+properties/5/path = NodePath(".:net_look_yaw")
+properties/5/spawn = true
+properties/5/replication_mode = 1
+properties/6/path = NodePath(".:net_skate")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_server"]
+properties/0/path = NodePath(".:held_item_id")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+properties/1/path = NodePath(".:net_drag")
+properties/1/spawn = true
+properties/1/replication_mode = 2
+properties/2/path = NodePath(".:net_carried_by")
+properties/2/spawn = true
+properties/2/replication_mode = 2
+properties/3/path = NodePath(".:body_model")
+properties/3/spawn = true
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:display_name")
+properties/4/spawn = true
+properties/4/replication_mode = 2
+properties/5/path = NodePath(".:net_smoking")
+properties/5/spawn = true
+properties/5/replication_mode = 2
+properties/6/path = NodePath(".:equipped_worn")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:appearance")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:weapon_holstered")
+properties/8/spawn = true
+properties/8/replication_mode = 2
+properties/9/path = NodePath(".:net_stowed")
+properties/9/spawn = true
+properties/9/replication_mode = 2
+properties/10/path = NodePath(".:net_worn_wear")
+properties/10/spawn = true
+properties/10/replication_mode = 2
+properties/11/path = NodePath(".:holster_marks")
+properties/11/spawn = true
+properties/11/replication_mode = 2
+
+[node name="Player" type="CharacterBody3D" unique_id=356041548]
+collision_layer = 2
+collision_mask = 81
+floor_max_angle = 0.959931
+script = ExtResource("1")
+inventory_camera_offset = Vector3(-0.5, 2, -1)
+inventory_look_offset = Vector3(1, 1, 0)
+atm_camera_offset = Vector3(-0.5, 2, 1.65)
+atm_look_offset = Vector3(-1, 1, -0.2)
+craft_camera_height = 0.65
+craft_camera_back = 1.0
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1186764518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Body" type="Node3D" parent="." unique_id=1065233221]
+
+[node name="Model" parent="Body" unique_id=800976537 instance=ExtResource("2")]
+skate_rig = true
+
+[node name="NameTag" type="Label3D" parent="Body" unique_id=420379786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0)
+pixel_size = 0.0025
+billboard = 1
+no_depth_test = true
+modulate = Color(0.9, 0.92, 0.96, 1)
+outline_modulate = Color(0.03, 0.04, 0.06, 1)
+text = "Tenant"
+font_size = 40
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1500365454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.64, 0)
+
+[node name="Head" type="Node3D" parent="CameraPivot" unique_id=1042181000]
+script = ExtResource("3")
+
+[node name="Mouth" type="Marker3D" parent="CameraPivot/Head" unique_id=1980266049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03648758, -0.076459944)
+gizmo_extents = 0.08
+
+[node name="Camera" type="Camera3D" parent="CameraPivot/Head" unique_id=1234983476]
+far = 220.0
+
+[node name="InteractRay" type="RayCast3D" parent="CameraPivot/Head/Camera" unique_id=268625957]
+target_position = Vector3(0, 0, -3.2)
+collision_mask = 25
+collide_with_areas = true
+
+[node name="Hand" type="Node3D" parent="CameraPivot/Head/Camera" unique_id=531848118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14479822, -0.20119834, -0.47973794)
+script = ExtResource("4")
+aim_position = Vector3(0.1, -0.2, -0.5)
+aim_rotation_degrees = Vector3(2, -12, 2)
+aim_in_speed = 15.0
+aim_out_speed = 15.0
+aim_fov_narrow = 15.0
+smoke_hold_seconds = 2.0
+
+[node name="Cigarette" type="Marker3D" parent="CameraPivot/Head/Camera/Hand" unique_id=758466450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.082929835, 0.14885473, 0.33354393)
+gizmo_extents = 0.08
+
+[node name="PistolView" parent="CameraPivot/Head/Camera" unique_id=192837468 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, -0.08, 0)
+sway_amount = 0.1
+sway_return = 15.0
+
+[node name="ShotgunView" parent="CameraPivot/Head/Camera" unique_id=192837501 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, -0.09909475, 0)
+sway_amount = 0.1
+sway_return = 15.0
+
+[node name="RifleView" parent="CameraPivot/Head/Camera" unique_id=192837502 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, -0.08, 0)
+sway_amount = 0.1
+sway_return = 15.0
+
+[node name="ArmsView" parent="CameraPivot/Head/Camera" unique_id=192837490 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, -0.09909475, 0)
+sway_amount = 0.1
+sway_return = 15.0
+
+[node name="BagSocket" type="Marker3D" parent="CameraPivot/Head/Camera" unique_id=771204519]
+transform = Transform3D(-0.51423246, 0.106382675, 0.6035295, -1.1771917e-05, 0.7878525, -0.13888289, -0.6128336, -0.08928149, -0.5064225, 0.37341797, -0.3537781, -0.5004929)
+gizmo_extents = 0.1
+
+[node name="Phone" type="Node3D" parent="CameraPivot/Head/Camera" unique_id=1317335311]
+script = ExtResource("9")
+hold_position = Vector3(0.05, -0.062, -0.1)
+hold_rotation_degrees = Vector3(-16, -5, 0)
+
+[node name="Inventory" type="Node" parent="." unique_id=1286647711]
+script = ExtResource("10")
+
+[node name="Interaction" type="Node" parent="." unique_id=41574757]
+script = ExtResource("11")
+
+[node name="BuildController" type="Node3D" parent="." unique_id=1115697219]
+script = ExtResource("12")
+
+[node name="DrillController" type="Node3D" parent="." unique_id=589178433]
+script = ExtResource("13")
+
+[node name="Carry" type="Node" parent="." unique_id=284700821]
+script = ExtResource("14")
+
+[node name="Combat" type="Node" parent="." unique_id=1234533154]
+script = ExtResource("15")
+
+[node name="Sync" type="MultiplayerSynchronizer" parent="." unique_id=290993910]
+replication_interval = 0.033
+delta_interval = 0.033
+replication_config = SubResource("SceneReplicationConfig_player")
+
+[node name="ServerSync" type="MultiplayerSynchronizer" parent="." unique_id=1282210037]
+replication_interval = 0.1
+delta_interval = 0.1
+replication_config = SubResource("SceneReplicationConfig_server")

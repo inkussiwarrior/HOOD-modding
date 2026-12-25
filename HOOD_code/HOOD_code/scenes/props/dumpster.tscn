@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://6el5s6huvwj5"]
+
+[ext_resource type="Script" uid="uid://8kbxmmvsfbmq" path="res://scripts/props/dumpster.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://blfb68cwy1rnn" path="res://assets/City/Meshes/Dumpster_V2.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(3.75, 2.7, 2.25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(4, 3, 2.6)
+
+[node name="Dumpster" type="StaticBody3D" unique_id=142963100]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+slot_count = 8
+refund_item_id = &""
+storage_label = "Dumpster"
+
+[node name="Model" parent="." unique_id=108643624 instance=ExtResource("2")]
+editor_description = "Moved down 0.35 m: the GLB body starts 0.35 m above its origin, so this puts its base on the scene origin (the ground)."
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, -0.35, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1975187636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Inventory" type="Node" parent="." unique_id=702937733]
+script = ExtResource("3")
+slot_count = 8
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1047785838]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Dumpster"
+verb = "Open"
+opens_window = &"storage"
+max_distance = 4.0
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=418389876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_use")

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bc7wqvloomtxk" path="res://scripts/props/soda_machine.gd" id="1"]
+
+[node name="SodaVendingMachine" type="StaticBody3D" unique_id=1751257940]
+script = ExtResource("1")

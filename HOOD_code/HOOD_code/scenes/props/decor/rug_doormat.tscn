@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bo0xkyeavqv6t" path="res://assets/Furniture/Decor/rug_doormat.png" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_art"]
+resource_name = "rug_doormat_art"
+specular_mode = 2
+albedo_texture = ExtResource("2")
+texture_filter = 0
+
+[sub_resource type="PlaneMesh" id="Mesh_art"]
+material = SubResource("Mat_art")
+size = Vector2(0.9, 0.585)
+
+[sub_resource type="BoxShape3D" id="Shape_box"]
+size = Vector3(0.9, 0.01, 0.585)
+
+[node name="RugDoormat" type="StaticBody3D" unique_id=100896669]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+item_id = &"rug_doormat"
+furniture_name = "Go Away Doormat"
+
+[node name="Model" type="Node3D" parent="." unique_id=963506381]
+
+[node name="Art" type="MeshInstance3D" parent="Model" unique_id=1433583914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_art")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1381990824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("Shape_box")

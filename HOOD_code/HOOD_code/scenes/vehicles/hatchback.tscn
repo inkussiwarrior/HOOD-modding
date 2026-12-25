@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://dpr022m7lcd8d"]
+
+[ext_resource type="Script" uid="uid://dvd3xvednlam1" path="res://scripts/vehicles/vehicle.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cd06w31hfutj5" path="res://assets/Vehicles/Hatchback/Hatchback.blend" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="4"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_sync"]
+properties/0/path = NodePath(".:net_position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:net_yaw")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:net_pitch")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:net_roll")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+properties/4/path = NodePath(".:net_speed")
+properties/4/spawn = true
+properties/4/replication_mode = 1
+properties/5/path = NodePath(".:net_steer")
+properties/5/spawn = true
+properties/5/replication_mode = 1
+properties/6/path = NodePath(".:net_braking")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_fuel")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_stamp")
+properties/8/spawn = true
+properties/8/replication_mode = 1
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_server"]
+properties/0/path = NodePath(".:net_driver")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+properties/1/path = NodePath(".:net_door_fl")
+properties/1/spawn = true
+properties/1/replication_mode = 2
+properties/2/path = NodePath(".:net_door_fr")
+properties/2/spawn = true
+properties/2/replication_mode = 2
+properties/3/path = NodePath(".:net_trunk")
+properties/3/spawn = true
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:net_unlocked")
+properties/4/spawn = true
+properties/4/replication_mode = 2
+properties/5/path = NodePath(".:net_headlights")
+properties/5/spawn = true
+properties/5/replication_mode = 2
+properties/6/path = NodePath(".:net_occupants")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_wrecked")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_mods")
+properties/8/spawn = true
+properties/8/replication_mode = 2
+properties/9/path = NodePath(".:net_owned")
+properties/9/spawn = true
+properties/9/replication_mode = 2
+properties/10/path = NodePath(".:net_buyer")
+properties/10/spawn = true
+properties/10/replication_mode = 2
+properties/11/path = NodePath(".:net_buyer_name")
+properties/11/spawn = true
+properties/11/replication_mode = 2
+
+[node name="Hatchback" type="VehicleBody3D" unique_id=1946665401]
+collision_layer = 128
+collision_mask = 145
+mass = 900.0
+script = ExtResource("1")
+paint_path = "res://assets/Vehicles/Hatchback/Hatchback_Car3_Red.png"
+max_speed = 14.0
+engine_power = 65.0
+reverse_power = 50.0
+steer_degrees = 45.0
+player_steer_boost = 1.1
+player_steer_rate = 1.35
+center_of_mass_at = Vector3(0, 0.03, 0.78)
+trunk_slots = 4
+
+[node name="Model" parent="." unique_id=2141957661 instance=ExtResource("2")]
+
+[node name="Inventory" type="Node" parent="." unique_id=1815786366]
+script = ExtResource("3")
+slot_count = 8
+
+[node name="TrunkStorage" type="Area3D" parent="." unique_id=712004101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, -0.575)
+script = ExtResource("4")
+size = Vector3(1.36, 0.8, 0.75)
+open_faces = 5
+entry_margin = 0.4
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+cabin_wall = true
+
+[node name="LootSockets" type="Node3D" parent="TrunkStorage" unique_id=1745301400]
+
+[node name="Loot1" type="Marker3D" parent="TrunkStorage/LootSockets" unique_id=1745301401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, -0.38, -0.05)
+gizmo_extents = 0.12
+
+[node name="Loot2" type="Marker3D" parent="TrunkStorage/LootSockets" unique_id=1745301402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38, 0.08)
+gizmo_extents = 0.12
+
+[node name="Loot3" type="Marker3D" parent="TrunkStorage/LootSockets" unique_id=1745301403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, -0.38, -0.05)
+gizmo_extents = 0.12
+
+[node name="Sync" type="MultiplayerSynchronizer" parent="." unique_id=157192203]
+replication_interval = 0.05
+delta_interval = 0.05
+replication_config = SubResource("SceneReplicationConfig_sync")
+
+[node name="ServerSync" type="MultiplayerSynchronizer" parent="." unique_id=1403979898]
+replication_interval = 0.1
+delta_interval = 0.1
+replication_config = SubResource("SceneReplicationConfig_server")
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=989983617]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, -0.5330437, 0.7307937, 2.9229927)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=773756213]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, 0.54340446, 0.7307937, 2.9229927)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17

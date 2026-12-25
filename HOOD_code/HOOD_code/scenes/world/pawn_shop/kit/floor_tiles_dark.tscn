@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://jiu4fk36rcjd" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorTiles.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/PawnShop/materials/floor_dark.tres" id="2"]
+
+[node name="floorTiles" unique_id=1772296470 instance=ExtResource("1")]
+
+[node name="floorTiles" parent="." index="0" unique_id=599410306]
+surface_material_override/0 = ExtResource("2")

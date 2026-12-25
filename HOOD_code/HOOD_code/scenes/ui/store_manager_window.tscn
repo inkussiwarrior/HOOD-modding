@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://kj35ppa2i174" path="res://scripts/ui/store_manager_window.gd" id="1"]
+
+[node name="StoreManagerWindow" type="Control" unique_id=1571754412]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"store_manager"
+dither_background = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1598246636]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

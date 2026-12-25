@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://5db1hu64thal"]
+
+[ext_resource type="Script" uid="uid://baw2vp4804frm" path="res://scripts/ui/inventory_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="InventoryWindow" type="Control" unique_id=915354445]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+sheet_y_rot = 15.0
+sheet_screen_shift = Vector2(120, 40)
+window_id = &"inventory"
+panel_path = NodePath("SheetView/Panel")
+
+[node name="SheetFace" type="TextureRect" parent="." unique_id=517284411]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = -252.0
+offset_right = 436.0
+offset_bottom = 252.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HitCatch" type="Control" parent="." unique_id=1385773674]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SheetView" type="SubViewport" parent="." unique_id=489504800]
+unique_name_in_owner = true
+disable_3d = true
+transparent_bg = true
+size = Vector2i(408, 504)
+render_target_update_mode = 0
+
+[node name="Panel" type="PanelContainer" parent="SheetView" unique_id=250075033]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 28.0
+offset_right = -28.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="SheetView/Panel" unique_id=1488005189]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="SheetView/Panel/Margin" unique_id=359558354]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="SheetView/Panel/Margin/VBox" unique_id=209575115]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SheetTitle" type="Label" parent="SheetView/Panel/Margin/VBox/Header" unique_id=518883377]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Inventory"
+
+[node name="TabBar" type="TabBar" parent="SheetView/Panel/Margin/VBox/Header" unique_id=1536734436]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+clip_tabs = false
+scrolling_enabled = false
+
+[node name="DragHandle" type="Control" parent="SheetView/Panel/Margin/VBox/Header" unique_id=1228604630]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="SheetView/Panel/Margin/VBox/Header" unique_id=980960307]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="Sep" type="HSeparator" parent="SheetView/Panel/Margin/VBox" unique_id=1468978523]
+layout_mode = 2
+
+[node name="InventoryBody" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox" unique_id=1318973734]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="SheetTabs" type="TabContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody" unique_id=210537124]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/tab_separation = 2
+current_tab = 0
+use_hidden_tabs_for_min_size = true
+
+[node name="Pockets" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs" unique_id=790204063]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 0
+metadata/_tab_index = 0
+
+[node name="Scroll" type="ScrollContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs/Pockets" unique_id=1069212572]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 0
+
+[node name="SlotColumn" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs/Pockets/Scroll" unique_id=757542756]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Quickbar" type="HBoxContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs/Pockets/Scroll/SlotColumn" unique_id=994795559]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Grid" type="GridContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs/Pockets/Scroll/SlotColumn" unique_id=1783227335]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 5
+
+[node name="Character" type="CenterContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs" unique_id=2026448011]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="WornGrid" type="GridContainer" parent="SheetView/Panel/Margin/VBox/InventoryBody/SheetTabs/Character" unique_id=1046061252]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 12
+columns = 3
+
+[node name="SkillsBody" type="CenterContainer" parent="SheetView/Panel/Margin/VBox" unique_id=365033666]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SkillsHint" type="Label" parent="SheetView/Panel/Margin/VBox/SkillsBody" unique_id=831387194]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 18
+text = "Work in progress"
+horizontal_alignment = 1
+
+[node name="QuestsBody" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox" unique_id=1506348788]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="ActiveQuestsTitle" type="Label" parent="SheetView/Panel/Margin/VBox/QuestsBody" unique_id=381860783]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 14
+text = "Active"
+
+[node name="QuestScroll" type="ScrollContainer" parent="SheetView/Panel/Margin/VBox/QuestsBody" unique_id=1098977405]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ActiveQuests" type="VBoxContainer" parent="SheetView/Panel/Margin/VBox/QuestsBody/QuestScroll" unique_id=1798564591]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="Footer" type="Label" parent="SheetView/Panel/Margin/VBox" unique_id=434856797]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.373, 0.4, 0.454, 1)
+theme_override_font_sizes/font_size = 12
+text = "Left click clothes to wear  |  Left click a quick slot to hold it  |  Right click returns to the phone"
+horizontal_alignment = 1
+autowrap_mode = 3

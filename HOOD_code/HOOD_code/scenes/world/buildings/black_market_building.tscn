@@ -1,0 +1,3081 @@
+[gd_scene format=3 uid="uid://bw6bqb2j6qnqo"]
+
+[ext_resource type="Script" uid="uid://7rpvpx42auao" path="res://scripts/world/interior/building_interior.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dhcxel2jaa5bs" path="res://resources/world/interiors/black_market_layout.tres" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/interior/kit_door_dark.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/interior/kit_door_zakaria.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dg2xrdrvr57i4" path="res://assets/Buildings/Buildings_Interior/Building02.glb" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/flicker_tube.tscn" id="6"]
+[ext_resource type="ArrayMesh" path="res://assets/Fences/Fences/Meshes/metalfence_both_sides_topbar.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://b1ugxa4gkf024" path="res://assets/Furniture/ApartmentFurniturePSX/props/pallet.glb" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/ammo_crate.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/ammo_can.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/artillery_shell.tscn" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://d23yagj1isf43" path="res://assets/Buildings/Physics_Props/prop_barrel_mesh.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://d2swr4mvcor15" path="res://assets/Buildings/Physics_Props/prop_barrel02_mesh.res" id="13"]
+[ext_resource type="PackedScene" uid="uid://btr21ygy1wybc" path="res://assets/Furniture/ApartmentFurniturePSX/props/trashBag.glb" id="14"]
+[ext_resource type="PackedScene" uid="uid://bcq0qurq3rl7t" path="res://assets/Furniture/ApartmentFurniturePSX/props/box2.glb" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://ch7eauifxjeyi" path="res://assets/Buildings/Physics_Props/prop_cardboard_box_mesh.res" id="16"]
+[ext_resource type="PackedScene" uid="uid://cgkylbb3cb4v6" path="res://assets/Furniture/ApartmentFurniturePSX/props/table.glb" id="17"]
+[ext_resource type="PackedScene" uid="uid://fob1go31st7" path="res://assets/Furniture/ApartmentFurniturePSX/props/chair.glb" id="18"]
+[ext_resource type="PackedScene" path="res://scenes/props/shop_radio.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://3saimrdckilh" path="res://assets/Furniture/CASINO/PackOfCigarrettes.glb" id="20"]
+[ext_resource type="PackedScene" uid="uid://b0in63f3hnkq" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle.glb" id="21"]
+[ext_resource type="PackedScene" uid="uid://32qtoq4pgsnc" path="res://assets/Furniture/ApartmentFurniturePSX/props/cup.glb" id="22"]
+[ext_resource type="PackedScene" uid="uid://dc6ljvhphcci2" path="res://assets/Furniture/ApartmentFurniturePSX/props/trashBag2.glb" id="23"]
+[ext_resource type="PackedScene" uid="uid://bgvschj7gjqh3" path="res://assets/Furniture/ApartmentFurniturePSX/props/box3.glb" id="24"]
+[ext_resource type="PackedScene" uid="uid://dqgay5gg8eh1s" path="res://assets/Furniture/ApartmentFurniturePSX/props/paperBag.glb" id="25"]
+[ext_resource type="PackedScene" uid="uid://yyix2u0hux53" path="res://scenes/props/atm.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://d2xgg4u38vh84" path="res://assets/Furniture/ApartmentFurniturePSX/props/box.glb" id="27"]
+[ext_resource type="ArrayMesh" uid="uid://cmqe47ddh5deg" path="res://assets/Buildings/Physics_Props/prop_small_box_mesh.res" id="28"]
+[ext_resource type="Material" path="res://assets/Fences/Materials/rusted_pipe.tres" id="29"]
+[ext_resource type="PackedScene" uid="uid://drgjwm2tnp6tl" path="res://assets/Furniture/OFFICE/desks/desk2_weathered.glb" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/display_pistol.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/display_rifle.tscn" id="32"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/black_market/display_shotgun.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://smnnvnh4hata" path="res://assets/Furniture/CASINO/MoneyStack.glb" id="34"]
+[ext_resource type="Material" path="res://resources/world/underground/sw_metal.tres" id="35"]
+[ext_resource type="PackedScene" uid="uid://bkry0bj30mlr4" path="res://assets/Furniture/Racks/Big_Rack.glb" id="36"]
+[ext_resource type="PackedScene" uid="uid://caqy4m8a26ank" path="res://assets/Furniture/CASINO/Safe.glb" id="37"]
+[ext_resource type="PackedScene" uid="uid://df6etu7pm2rmg" path="res://assets/Furniture/CASINO/Camera.glb" id="38"]
+[ext_resource type="PackedScene" uid="uid://e42lv6sj0ppb" path="res://assets/Furniture/ApartmentFurniturePSX/props/table3.glb" id="39"]
+[ext_resource type="PackedScene" uid="uid://chqah10xoxao5" path="res://assets/Furniture/ApartmentFurniturePSX/props/chair4.glb" id="40"]
+[ext_resource type="PackedScene" uid="uid://d20fdmllx7qjb" path="res://assets/Furniture/CASINO/Whisky.glb" id="41"]
+[ext_resource type="PackedScene" uid="uid://dgkhtc6we60l4" path="res://assets/Furniture/ApartmentFurniturePSX/props/carpet3.glb" id="42"]
+[ext_resource type="PackedScene" uid="uid://byal6ktnpg2w8" path="res://scenes/npc/npc.tscn" id="43"]
+[ext_resource type="PackedScene" path="res://scenes/npc/gang_npc.tscn" id="44"]
+[ext_resource type="PackedScene" path="res://scenes/npc/job_giver_npc.tscn" id="45"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cynil"]
+size = Vector3(17.768, 0.2, 9.038)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_poelt"]
+size = Vector3(8.884, 0.2, 9.038)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8cm05"]
+size = Vector3(5.9229994, 0.2, 7.532)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xhecv"]
+size = Vector3(2.9609995, 0.2, 9.038)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_482jv"]
+albedo_color = Color(0.85, 0.95, 1, 1)
+emission_enabled = true
+emission = Color(0.78, 0.92, 1, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_fm5kr"]
+material = SubResource("StandardMaterial3D_482jv")
+size = Vector3(1.2, 0.05, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mrn1n"]
+material = SubResource("StandardMaterial3D_482jv")
+size = Vector3(1.2, 0.05, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x7pna"]
+material = SubResource("StandardMaterial3D_482jv")
+size = Vector3(1.2, 0.05, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2ifqx"]
+material = SubResource("StandardMaterial3D_482jv")
+size = Vector3(1.2, 0.05, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oh8m4"]
+albedo_color = Color(0.9, 0.08, 0.06, 1)
+emission_enabled = true
+emission = Color(1, 0.06, 0.04, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_fq5gv"]
+material = SubResource("StandardMaterial3D_oh8m4")
+size = Vector3(1.6, 0.05, 0.04)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_isqen"]
+material = ExtResource("29")
+top_radius = 0.09
+bottom_radius = 0.09
+height = 8.6
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_m5hqm"]
+material = ExtResource("29")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 8.6
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hxdmk"]
+albedo_color = Color(0.05, 0.05, 0.05, 1)
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ab5ux"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.3152944
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_plk5d"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.044031
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_jknar"]
+material = SubResource("StandardMaterial3D_oh8m4")
+size = Vector3(0.03, 0.04, 4.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cnylj"]
+material = ExtResource("35")
+size = Vector3(0.04, 3.2, 4.6)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_23jib"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.4560221
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1quos"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 2.9017239
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wsrj6"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.9433979
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rrq1m"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 2.1708295
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_k4y7a"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 3.4234486
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_urb8t"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 2.2203603
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_l2wnv"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 2.3086789
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_evjp7"]
+material = SubResource("StandardMaterial3D_hxdmk")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 2.8284268
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_btc0d"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vixyt"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cry2r"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_socth"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tac6e"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a1tre"]
+material = ExtResource("35")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.8820004
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_37gwv"]
+material = ExtResource("29")
+top_radius = 0.1
+bottom_radius = 0.1
+height = 17.4
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y0v42"]
+material = ExtResource("29")
+top_radius = 0.06
+bottom_radius = 0.06
+height = 17.4
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n7qio"]
+material = ExtResource("29")
+top_radius = 0.08
+bottom_radius = 0.08
+height = 17.4
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_508pu"]
+material = ExtResource("29")
+top_radius = 0.1
+bottom_radius = 0.1
+height = 3.7820005
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_gx540"]
+material = SubResource("StandardMaterial3D_oh8m4")
+size = Vector3(2.2, 0.06, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_c3uf8"]
+material = SubResource("StandardMaterial3D_oh8m4")
+size = Vector3(0.04, 0.06, 1.5)
+
+[node name="BlackMarket" type="Node3D" unique_id=1261313654]
+editor_description = "The black market (moved up from the sewers): a Building02 shell with a two-storey layout. Ground floor: poor fenced storage, the stairs behind the storage with two guards at their foot, out of sight of the street door. First floor: the armory, the dealer (blackmarket_vendor) behind his counter at the west end. Built by tools/black_market_builder.gd; Decor is baked with box collision, Furniture holds the lights."
+script = ExtResource("1")
+layout = ExtResource("2")
+interior_min = Vector3(0.133, 0.1, -9.192)
+interior_max = Vector3(17.901, 8.274, -0.154)
+door_scene = ExtResource("3")
+entry_door_scene = ExtResource("4")
+shell_doors = false
+ceiling_lights = false
+light_switches = false
+finish_tint = Color(0.62, 0.6, 0.58, 1)
+view_distance = 40.0
+occupancy = 0.0
+activation_distance = 40.0
+inside_view_distance = 30.0
+
+[node name="Shell" parent="." unique_id=2056051248 instance=ExtResource("5")]
+metadata/_edit_lock_ = true
+
+[node name="Floors" type="StaticBody3D" parent="." unique_id=1671751547]
+collision_mask = 0
+
+[node name="Slab0" type="CollisionShape3D" parent="Floors" unique_id=324874128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.016999, 0.05099999, -4.6730003)
+shape = SubResource("BoxShape3D_cynil")
+
+[node name="Slab1" type="CollisionShape3D" parent="Floors" unique_id=1441173008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5750003, 4.138, -4.6730003)
+shape = SubResource("BoxShape3D_poelt")
+
+[node name="Slab2" type="CollisionShape3D" parent="Floors" unique_id=1107390896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.9785, 4.138, -3.9199998)
+shape = SubResource("BoxShape3D_8cm05")
+
+[node name="Slab3" type="CollisionShape3D" parent="Floors" unique_id=216368215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.4205, 4.138, -4.6730003)
+shape = SubResource("BoxShape3D_xhecv")
+
+[node name="Furniture" type="Node3D" parent="." unique_id=1707541786]
+
+[node name="TubeStorage" type="Node3D" parent="Furniture" unique_id=1336397691]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 4.06, -4.7)
+
+[node name="Tube" type="MeshInstance3D" parent="Furniture/TubeStorage" unique_id=559046825]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_fm5kr")
+
+[node name="Light" type="OmniLight3D" parent="Furniture/TubeStorage" unique_id=264404119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+light_color = Color(0.78, 0.9, 1, 1)
+light_energy = 0.75
+distance_fade_enabled = true
+omni_range = 8.0
+
+[node name="TubeHall" parent="Furniture" unique_id=1671783099 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, 4.06, -2.6)
+
+[node name="TubeNook" type="Node3D" parent="Furniture" unique_id=1376310704]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.4, 4.06, -6.6)
+
+[node name="Tube" type="MeshInstance3D" parent="Furniture/TubeNook" unique_id=363310014]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_mrn1n")
+
+[node name="Light" type="OmniLight3D" parent="Furniture/TubeNook" unique_id=975683790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+light_color = Color(0.78, 0.9, 1, 1)
+light_energy = 0.4
+distance_fade_enabled = true
+omni_range = 8.0
+
+[node name="RedStairs" type="OmniLight3D" parent="Furniture" unique_id=1661473020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7, 2.5, -8.5)
+light_color = Color(1, 0.12, 0.08, 1)
+light_energy = 0.6
+distance_fade_enabled = true
+omni_range = 4.5
+
+[node name="TubeCounter" type="Node3D" parent="Furniture" unique_id=790399422]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.6, 8.09, -4.65)
+
+[node name="Tube" type="MeshInstance3D" parent="Furniture/TubeCounter" unique_id=1349939788]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_x7pna")
+
+[node name="Light" type="OmniLight3D" parent="Furniture/TubeCounter" unique_id=1674474472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+light_color = Color(0.78, 0.9, 1, 1)
+light_energy = 0.75
+distance_fade_enabled = true
+omni_range = 8.0
+
+[node name="TubeTables" parent="Furniture" unique_id=1830333840 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.4, 8.09, -4.3)
+
+[node name="TubeEast" type="Node3D" parent="Furniture" unique_id=1334210235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.6, 8.09, -3.4)
+
+[node name="Tube" type="MeshInstance3D" parent="Furniture/TubeEast" unique_id=954809511]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_2ifqx")
+
+[node name="Light" type="OmniLight3D" parent="Furniture/TubeEast" unique_id=774624469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+light_color = Color(0.78, 0.9, 1, 1)
+light_energy = 0.55
+distance_fade_enabled = true
+omni_range = 8.0
+
+[node name="RedNeon" type="OmniLight3D" parent="Furniture" unique_id=1661939555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 7.038, -8.4)
+light_color = Color(1, 0.12, 0.08, 1)
+light_energy = 1.3
+distance_fade_enabled = true
+omni_range = 6.5
+
+[node name="CounterRed" type="OmniLight3D" parent="Furniture" unique_id=1066719914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 4.838, -4.65)
+light_color = Color(1, 0.12, 0.08, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+omni_range = 2.8
+
+[node name="Decor" type="Node3D" parent="." unique_id=579508610]
+
+[node name="Ground" type="Node3D" parent="Decor" unique_id=1637620837]
+
+[node name="Cages" type="Node3D" parent="Decor/Ground" unique_id=2114585988]
+
+[node name="Fence1" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=830068033]
+transform = Transform3D(-3.3655333e-08, 0, -0.76994425, 0, 1, 0, 1, 0, -4.371139e-08, 2.9, 0.274, -8.112499)
+mesh = ExtResource("7")
+
+[node name="Fence2" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=242685178]
+transform = Transform3D(-3.3655333e-08, 0, -0.76994425, 0, 1, 0, 1, 0, -4.371139e-08, 2.9, 0.274, -6.0375)
+mesh = ExtResource("7")
+
+[node name="Fence3" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=558009205]
+transform = Transform3D(-3.3655336e-08, 0, -0.76994437, 0, 1, 0, 1, 0, -4.371139e-08, 2.9, 0.274, -3.3625002)
+mesh = ExtResource("7")
+
+[node name="Fence4" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=1802722332]
+transform = Transform3D(-3.3655336e-08, 0, -0.76994437, 0, 1, 0, 1, 0, -4.371139e-08, 2.9, 0.274, -1.2874999)
+mesh = ExtResource("7")
+
+[node name="Fence5" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=1716069622]
+transform = Transform3D(0.5046382, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.274, -4.7)
+mesh = ExtResource("7")
+
+[node name="Fence6" type="MeshInstance3D" parent="Decor/Ground/Cages" unique_id=934329041]
+transform = Transform3D(0.5046382, 0, 0, 0, 1, 0, 0, 0, 1, 2.22, 0.274, -4.7)
+mesh = ExtResource("7")
+
+[node name="CageStock" type="Node3D" parent="Decor/Ground" unique_id=647162447]
+
+[node name="Pallet1" type="Node3D" parent="Decor/Ground/CageStock" unique_id=1832439692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.151, -8.2)
+
+[node name="Pallet" parent="Decor/Ground/CageStock/Pallet1" unique_id=1630480753 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Ground/CageStock/Pallet1" unique_id=1873659857 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Ground/CageStock/Pallet1" unique_id=880562611 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Ground/CageStock/Pallet1" unique_id=1610664594 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Ground/CageStock/Pallet1" unique_id=1314163848 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Ground/CageStock/Pallet1" unique_id=1187479218 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Ground/CageStock/Pallet1" unique_id=2138360680 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Pallet2" type="Node3D" parent="Decor/Ground/CageStock" unique_id=1818555817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.151, -6.2)
+
+[node name="Pallet" parent="Decor/Ground/CageStock/Pallet2" unique_id=1340252804 instance=ExtResource("8")]
+
+[node name="Can0_0_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=770068813 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.5)
+
+[node name="Can0_0_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=942278625 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.5)
+
+[node name="Can0_1_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=1157049182 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.17)
+
+[node name="Can0_1_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=1243211051 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.17)
+
+[node name="Can0_2_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=377351844 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.16)
+
+[node name="Can0_2_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=505446539 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.16)
+
+[node name="Can0_3_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=1632669353 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.49)
+
+[node name="Can0_3_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=2008638611 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.49)
+
+[node name="Can1_0_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=128989764 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.5)
+
+[node name="Can1_0_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=289164179 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.5)
+
+[node name="Can1_1_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=268493650 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.17)
+
+[node name="Can1_1_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=1945177418 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.17)
+
+[node name="Can1_2_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=105257268 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.16)
+
+[node name="Can1_2_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=643688813 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.16)
+
+[node name="Can1_3_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=1460239238 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.49)
+
+[node name="Can1_3_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=1568752451 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.49)
+
+[node name="Can2_0_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=190023438 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.5)
+
+[node name="Can2_1_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=836511703 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, -0.17)
+
+[node name="Can2_1_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=1599147027 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.17)
+
+[node name="Can2_2_0" parent="Decor/Ground/CageStock/Pallet2" unique_id=722765237 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, 0.16)
+
+[node name="Can2_3_1" parent="Decor/Ground/CageStock/Pallet2" unique_id=1524615702 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, 0.49)
+
+[node name="Pallet3" type="Node3D" parent="Decor/Ground/CageStock" unique_id=985044958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.151, -3.5)
+
+[node name="Pallet" parent="Decor/Ground/CageStock/Pallet3" unique_id=2073656003 instance=ExtResource("8")]
+
+[node name="Shell0_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=966653721 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.54)
+
+[node name="Shell0_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=1829929373 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.54)
+
+[node name="Shell0_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1325720185 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.54)
+
+[node name="Shell0_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=1780945385 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.54)
+
+[node name="Shell0_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=97938055 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.54)
+
+[node name="Shell0_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=1081158917 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.54)
+
+[node name="Shell0_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=886325808 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.54)
+
+[node name="Shell1_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=1963623491 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.36)
+
+[node name="Shell1_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=1602355708 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.36)
+
+[node name="Shell1_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1898177294 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.36)
+
+[node name="Shell1_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=1453863959 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.36)
+
+[node name="Shell1_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=699226329 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.36)
+
+[node name="Shell1_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=1806917676 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.36)
+
+[node name="Shell1_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=846780273 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.36)
+
+[node name="Shell2_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=514726331 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.18)
+
+[node name="Shell2_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=1963443416 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.18)
+
+[node name="Shell2_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1558691479 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.18)
+
+[node name="Shell2_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=73285446 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.18)
+
+[node name="Shell2_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=1216141872 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.18)
+
+[node name="Shell2_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=870312756 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.18)
+
+[node name="Shell2_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=259848504 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.18)
+
+[node name="Shell3_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=109480895 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0)
+
+[node name="Shell3_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=1211627688 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0)
+
+[node name="Shell3_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1537060788 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0)
+
+[node name="Shell3_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=894905249 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+
+[node name="Shell3_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=352321201 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0)
+
+[node name="Shell3_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=1158658615 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0)
+
+[node name="Shell3_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=5383895 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0)
+
+[node name="Shell4_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=1557754460 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.18)
+
+[node name="Shell4_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=1123693019 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.18)
+
+[node name="Shell4_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=113105072 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.18)
+
+[node name="Shell4_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=1191858933 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.18)
+
+[node name="Shell4_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=984156796 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.18)
+
+[node name="Shell4_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=596910320 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.18)
+
+[node name="Shell4_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=1064278292 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.18)
+
+[node name="Shell5_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=360009050 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.36)
+
+[node name="Shell5_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=404984161 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.36)
+
+[node name="Shell5_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1781684023 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.36)
+
+[node name="Shell5_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=1648410346 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.36)
+
+[node name="Shell5_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=1062615922 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.36)
+
+[node name="Shell5_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=755950151 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.36)
+
+[node name="Shell5_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=1252028484 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.36)
+
+[node name="Shell6_0" parent="Decor/Ground/CageStock/Pallet3" unique_id=1395263704 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.54)
+
+[node name="Shell6_1" parent="Decor/Ground/CageStock/Pallet3" unique_id=119596577 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.54)
+
+[node name="Shell6_2" parent="Decor/Ground/CageStock/Pallet3" unique_id=1139369384 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.54)
+
+[node name="Shell6_3" parent="Decor/Ground/CageStock/Pallet3" unique_id=2093392059 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.54)
+
+[node name="Shell6_4" parent="Decor/Ground/CageStock/Pallet3" unique_id=612711623 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.54)
+
+[node name="Shell6_5" parent="Decor/Ground/CageStock/Pallet3" unique_id=1599288323 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.54)
+
+[node name="Shell6_6" parent="Decor/Ground/CageStock/Pallet3" unique_id=1090406809 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.54)
+
+[node name="Pallet4" type="Node3D" parent="Decor/Ground/CageStock" unique_id=503375530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.151, -1.4)
+
+[node name="Pallet" parent="Decor/Ground/CageStock/Pallet4" unique_id=1655269478 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Ground/CageStock/Pallet4" unique_id=253447450 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Ground/CageStock/Pallet4" unique_id=1449121594 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Ground/CageStock/Pallet4" unique_id=413653465 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Ground/CageStock/Pallet4" unique_id=1179081566 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Ground/CageStock/Pallet4" unique_id=1433304127 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Ground/CageStock/Pallet4" unique_id=51777574 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Barrel" type="MeshInstance3D" parent="Decor/Ground/CageStock" unique_id=491688267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0.151, -5.4)
+mesh = ExtResource("12")
+
+[node name="Barrel2" type="MeshInstance3D" parent="Decor/Ground/CageStock" unique_id=911999794]
+transform = Transform3D(0.8253356, 0, 0.5646425, 0, 1, 0, -0.5646425, 0, 0.8253356, 2.35, 0.151, -0.75)
+mesh = ExtResource("13")
+
+[node name="Cans7" type="Node3D" parent="Decor/Ground/CageStock" unique_id=337599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.45, 0.151, -2.9)
+
+[node name="Can1" parent="Decor/Ground/CageStock/Cans7" unique_id=1230916282 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Ground/CageStock/Cans7" unique_id=1498094656 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.17)
+
+[node name="Can3" parent="Decor/Ground/CageStock/Cans7" unique_id=1442741264 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.34)
+
+[node name="Aisle" type="Node3D" parent="Decor/Ground" unique_id=1928074119]
+
+[node name="Stack1" type="Node3D" parent="Decor/Ground/Aisle" unique_id=1806131528]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 0.151, -5.4)
+
+[node name="Crate1" parent="Decor/Ground/Aisle/Stack1" unique_id=671036832 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/Aisle/Stack1" unique_id=2026500469 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Crate3" parent="Decor/Ground/Aisle/Stack1" unique_id=1187935879 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, 0.039989334, 0, 1, 0, -0.039989334, 0, 0.9992001, 0, 0.6, 0)
+
+[node name="Stack2" type="Node3D" parent="Decor/Ground/Aisle" unique_id=1137828327]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 0.151, -4.2)
+
+[node name="Crate1" parent="Decor/Ground/Aisle/Stack2" unique_id=109615531 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/Aisle/Stack2" unique_id=551590832 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Cans3" type="Node3D" parent="Decor/Ground/Aisle" unique_id=877805101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 0.151, -3.5)
+
+[node name="Can1" parent="Decor/Ground/Aisle/Cans3" unique_id=106985675 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Aisle/Cans3" unique_id=1689124075 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.205, 0)
+
+[node name="Can3" parent="Decor/Ground/Aisle/Cans3" unique_id=1969782910 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+
+[node name="TrashBag" parent="Decor/Ground/Aisle" unique_id=95073124 instance=ExtResource("14")]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 3.5, 0.151, -0.5)
+
+[node name="Box" parent="Decor/Ground/Aisle" unique_id=1618580937 instance=ExtResource("15")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 3.6, 0.151, -9)
+
+[node name="Cans6" type="Node3D" parent="Decor/Ground/Aisle" unique_id=312640371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.151, -8.6)
+
+[node name="Can1" parent="Decor/Ground/Aisle/Cans6" unique_id=1867570141 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Ground/Aisle/Cans6" unique_id=1230560604 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.36)
+
+[node name="Can3" parent="Decor/Ground/Aisle/Cans6" unique_id=586748654 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.72)
+
+[node name="Can4" parent="Decor/Ground/Aisle/Cans6" unique_id=1224099016 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.08)
+
+[node name="Can5" parent="Decor/Ground/Aisle/Cans6" unique_id=850628791 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.44)
+
+[node name="Can6" parent="Decor/Ground/Aisle/Cans6" unique_id=720802988 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.8000001)
+
+[node name="Can7" parent="Decor/Ground/Aisle/Cans6" unique_id=1018057300 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2.16)
+
+[node name="Can8" parent="Decor/Ground/Aisle/Cans6" unique_id=260459434 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2.52)
+
+[node name="Can9" parent="Decor/Ground/Aisle/Cans6" unique_id=364871566 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2.88)
+
+[node name="Cans7" type="Node3D" parent="Decor/Ground/Aisle" unique_id=1616643157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.356, -8.4)
+
+[node name="Can1" parent="Decor/Ground/Aisle/Cans7" unique_id=2034413464 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Ground/Aisle/Cans7" unique_id=1376449104 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.36)
+
+[node name="Can3" parent="Decor/Ground/Aisle/Cans7" unique_id=154798742 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.72)
+
+[node name="Can4" parent="Decor/Ground/Aisle/Cans7" unique_id=639777125 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.08)
+
+[node name="Can5" parent="Decor/Ground/Aisle/Cans7" unique_id=216427015 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.44)
+
+[node name="Can6" parent="Decor/Ground/Aisle/Cans7" unique_id=2129605476 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.8000001)
+
+[node name="Cans8" type="Node3D" parent="Decor/Ground/Aisle" unique_id=1734306246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.151, -4.1)
+
+[node name="Can1" parent="Decor/Ground/Aisle/Cans8" unique_id=1534359024 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Ground/Aisle/Cans8" unique_id=931857255 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.36)
+
+[node name="Can3" parent="Decor/Ground/Aisle/Cans8" unique_id=1703683761 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.72)
+
+[node name="Can4" parent="Decor/Ground/Aisle/Cans8" unique_id=1371762618 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.08)
+
+[node name="Can5" parent="Decor/Ground/Aisle/Cans8" unique_id=322250788 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.44)
+
+[node name="Stack9" type="Node3D" parent="Decor/Ground/Aisle" unique_id=1039139745]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 0.151, -8.6)
+
+[node name="Crate1" parent="Decor/Ground/Aisle/Stack9" unique_id=807142179 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/Aisle/Stack9" unique_id=1700236754 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Hall" type="Node3D" parent="Decor/Ground" unique_id=261960752]
+
+[node name="Fence1" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=1696858421]
+transform = Transform3D(0.655535, 0, 0, 0, 1, 0, 0, 0, 1, 7.1833334, 0.274, -3.8)
+mesh = ExtResource("7")
+
+[node name="Fence2" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=826001621]
+transform = Transform3D(0.655535, 0, 0, 0, 1, 0, 0, 0, 1, 8.950001, 0.274, -3.8)
+mesh = ExtResource("7")
+
+[node name="Fence3" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=90081133]
+transform = Transform3D(0.655535, 0, 0, 0, 1, 0, 0, 0, 1, 10.716667, 0.274, -3.8)
+mesh = ExtResource("7")
+
+[node name="Pallet4" type="Node3D" parent="Decor/Ground/Hall" unique_id=1693963926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0.151, -5.1)
+
+[node name="Pallet" parent="Decor/Ground/Hall/Pallet4" unique_id=1900984687 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Ground/Hall/Pallet4" unique_id=2025031586 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Ground/Hall/Pallet4" unique_id=1827685365 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Ground/Hall/Pallet4" unique_id=1354982665 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Ground/Hall/Pallet4" unique_id=254672582 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Ground/Hall/Pallet4" unique_id=575990213 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Ground/Hall/Pallet4" unique_id=2100416200 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Pallet5" type="Node3D" parent="Decor/Ground/Hall" unique_id=1873962162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.151, -5.1)
+
+[node name="Pallet" parent="Decor/Ground/Hall/Pallet5" unique_id=959641976 instance=ExtResource("8")]
+
+[node name="Can0_0_0" parent="Decor/Ground/Hall/Pallet5" unique_id=1190454712 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.5)
+
+[node name="Can0_0_1" parent="Decor/Ground/Hall/Pallet5" unique_id=291115710 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.5)
+
+[node name="Can0_1_0" parent="Decor/Ground/Hall/Pallet5" unique_id=1189879129 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.17)
+
+[node name="Can0_1_1" parent="Decor/Ground/Hall/Pallet5" unique_id=2091083419 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.17)
+
+[node name="Can0_2_0" parent="Decor/Ground/Hall/Pallet5" unique_id=443708549 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.16)
+
+[node name="Can0_2_1" parent="Decor/Ground/Hall/Pallet5" unique_id=274536465 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.16)
+
+[node name="Can0_3_0" parent="Decor/Ground/Hall/Pallet5" unique_id=1355787710 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.49)
+
+[node name="Can0_3_1" parent="Decor/Ground/Hall/Pallet5" unique_id=1964960592 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.49)
+
+[node name="Can1_0_0" parent="Decor/Ground/Hall/Pallet5" unique_id=279319487 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.5)
+
+[node name="Can1_0_1" parent="Decor/Ground/Hall/Pallet5" unique_id=1198028137 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.5)
+
+[node name="Can1_1_0" parent="Decor/Ground/Hall/Pallet5" unique_id=1362915513 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.17)
+
+[node name="Can1_1_1" parent="Decor/Ground/Hall/Pallet5" unique_id=560310870 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.17)
+
+[node name="Can1_2_0" parent="Decor/Ground/Hall/Pallet5" unique_id=424634308 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.16)
+
+[node name="Can1_2_1" parent="Decor/Ground/Hall/Pallet5" unique_id=825047997 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.16)
+
+[node name="Can1_3_0" parent="Decor/Ground/Hall/Pallet5" unique_id=664180404 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.49)
+
+[node name="Can1_3_1" parent="Decor/Ground/Hall/Pallet5" unique_id=1638896212 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.49)
+
+[node name="Can2_0_1" parent="Decor/Ground/Hall/Pallet5" unique_id=845799149 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.5)
+
+[node name="Can2_1_0" parent="Decor/Ground/Hall/Pallet5" unique_id=246666248 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, -0.17)
+
+[node name="Can2_1_1" parent="Decor/Ground/Hall/Pallet5" unique_id=1339779817 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.17)
+
+[node name="Can2_2_0" parent="Decor/Ground/Hall/Pallet5" unique_id=485352657 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, 0.16)
+
+[node name="Can2_3_1" parent="Decor/Ground/Hall/Pallet5" unique_id=957843434 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, 0.49)
+
+[node name="Pallet6" type="Node3D" parent="Decor/Ground/Hall" unique_id=2068906425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.8, 0.151, -5.1)
+
+[node name="Pallet" parent="Decor/Ground/Hall/Pallet6" unique_id=317810170 instance=ExtResource("8")]
+
+[node name="Shell0_0" parent="Decor/Ground/Hall/Pallet6" unique_id=1642721883 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.54)
+
+[node name="Shell0_1" parent="Decor/Ground/Hall/Pallet6" unique_id=1240500143 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.54)
+
+[node name="Shell0_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1801898443 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.54)
+
+[node name="Shell0_3" parent="Decor/Ground/Hall/Pallet6" unique_id=388942421 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.54)
+
+[node name="Shell0_4" parent="Decor/Ground/Hall/Pallet6" unique_id=443336621 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.54)
+
+[node name="Shell0_5" parent="Decor/Ground/Hall/Pallet6" unique_id=102200534 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.54)
+
+[node name="Shell0_6" parent="Decor/Ground/Hall/Pallet6" unique_id=747634362 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.54)
+
+[node name="Shell1_0" parent="Decor/Ground/Hall/Pallet6" unique_id=120905881 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.36)
+
+[node name="Shell1_1" parent="Decor/Ground/Hall/Pallet6" unique_id=190286598 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.36)
+
+[node name="Shell1_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1574355694 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.36)
+
+[node name="Shell1_3" parent="Decor/Ground/Hall/Pallet6" unique_id=529386197 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.36)
+
+[node name="Shell1_4" parent="Decor/Ground/Hall/Pallet6" unique_id=656307943 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.36)
+
+[node name="Shell1_5" parent="Decor/Ground/Hall/Pallet6" unique_id=1324994032 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.36)
+
+[node name="Shell1_6" parent="Decor/Ground/Hall/Pallet6" unique_id=1654375715 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.36)
+
+[node name="Shell2_0" parent="Decor/Ground/Hall/Pallet6" unique_id=512776097 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.18)
+
+[node name="Shell2_1" parent="Decor/Ground/Hall/Pallet6" unique_id=103275661 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.18)
+
+[node name="Shell2_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1497519238 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.18)
+
+[node name="Shell2_3" parent="Decor/Ground/Hall/Pallet6" unique_id=632421447 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.18)
+
+[node name="Shell2_4" parent="Decor/Ground/Hall/Pallet6" unique_id=515387023 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.18)
+
+[node name="Shell2_5" parent="Decor/Ground/Hall/Pallet6" unique_id=1554225611 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.18)
+
+[node name="Shell2_6" parent="Decor/Ground/Hall/Pallet6" unique_id=662228836 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.18)
+
+[node name="Shell3_0" parent="Decor/Ground/Hall/Pallet6" unique_id=1036324988 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0)
+
+[node name="Shell3_1" parent="Decor/Ground/Hall/Pallet6" unique_id=1231967090 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0)
+
+[node name="Shell3_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1491073385 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0)
+
+[node name="Shell3_3" parent="Decor/Ground/Hall/Pallet6" unique_id=1026555885 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+
+[node name="Shell3_4" parent="Decor/Ground/Hall/Pallet6" unique_id=255960537 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0)
+
+[node name="Shell3_5" parent="Decor/Ground/Hall/Pallet6" unique_id=414050774 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0)
+
+[node name="Shell3_6" parent="Decor/Ground/Hall/Pallet6" unique_id=1646766878 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0)
+
+[node name="Shell4_0" parent="Decor/Ground/Hall/Pallet6" unique_id=1197627771 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.18)
+
+[node name="Shell4_1" parent="Decor/Ground/Hall/Pallet6" unique_id=308305884 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.18)
+
+[node name="Shell4_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1800091366 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.18)
+
+[node name="Shell4_3" parent="Decor/Ground/Hall/Pallet6" unique_id=1809996414 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.18)
+
+[node name="Shell4_4" parent="Decor/Ground/Hall/Pallet6" unique_id=1274642891 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.18)
+
+[node name="Shell4_5" parent="Decor/Ground/Hall/Pallet6" unique_id=1325494641 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.18)
+
+[node name="Shell4_6" parent="Decor/Ground/Hall/Pallet6" unique_id=670094992 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.18)
+
+[node name="Shell5_0" parent="Decor/Ground/Hall/Pallet6" unique_id=388017036 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.36)
+
+[node name="Shell5_1" parent="Decor/Ground/Hall/Pallet6" unique_id=1961262735 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.36)
+
+[node name="Shell5_2" parent="Decor/Ground/Hall/Pallet6" unique_id=475915247 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.36)
+
+[node name="Shell5_3" parent="Decor/Ground/Hall/Pallet6" unique_id=901090342 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.36)
+
+[node name="Shell5_4" parent="Decor/Ground/Hall/Pallet6" unique_id=1263964328 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.36)
+
+[node name="Shell5_5" parent="Decor/Ground/Hall/Pallet6" unique_id=1303268145 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.36)
+
+[node name="Shell5_6" parent="Decor/Ground/Hall/Pallet6" unique_id=653285133 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.36)
+
+[node name="Shell6_0" parent="Decor/Ground/Hall/Pallet6" unique_id=626399945 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.54)
+
+[node name="Shell6_1" parent="Decor/Ground/Hall/Pallet6" unique_id=683930759 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.54)
+
+[node name="Shell6_2" parent="Decor/Ground/Hall/Pallet6" unique_id=1724555048 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.54)
+
+[node name="Shell6_3" parent="Decor/Ground/Hall/Pallet6" unique_id=297884900 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.54)
+
+[node name="Shell6_4" parent="Decor/Ground/Hall/Pallet6" unique_id=579520858 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.54)
+
+[node name="Shell6_5" parent="Decor/Ground/Hall/Pallet6" unique_id=718311651 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.54)
+
+[node name="Shell6_6" parent="Decor/Ground/Hall/Pallet6" unique_id=438554819 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.54)
+
+[node name="Carton" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=312667041]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 16.9, 0.151, -5.6)
+mesh = ExtResource("16")
+
+[node name="Carton2" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=2118946862]
+transform = Transform3D(0.9800666, 0, -0.19866933, 0, 1, 0, 0.19866933, 0, 0.9800666, 16.9, 0.151, -4.6)
+mesh = ExtResource("16")
+
+[node name="Pallet9" type="Node3D" parent="Decor/Ground/Hall" unique_id=186202078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.3, 0.151, -8.3)
+
+[node name="Pallet" parent="Decor/Ground/Hall/Pallet9" unique_id=233455226 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Ground/Hall/Pallet9" unique_id=1176045561 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Ground/Hall/Pallet9" unique_id=1179334195 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Ground/Hall/Pallet9" unique_id=851688303 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Ground/Hall/Pallet9" unique_id=1222704703 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Ground/Hall/Pallet9" unique_id=784978447 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Ground/Hall/Pallet9" unique_id=629023583 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Barrel" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=1816641211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 0.151, -6.9)
+mesh = ExtResource("12")
+
+[node name="Barrel2" type="MeshInstance3D" parent="Decor/Ground/Hall" unique_id=2031973010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.2, 0.151, -7)
+mesh = ExtResource("13")
+
+[node name="Cans12" type="Node3D" parent="Decor/Ground/Hall" unique_id=1087259462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0.151, -5.7)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans12" unique_id=412078583 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans12" unique_id=2145700302 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans12" unique_id=984004108 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 0, 0)
+
+[node name="Can4" parent="Decor/Ground/Hall/Cans12" unique_id=1815325738 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.02, 0, 0)
+
+[node name="Can5" parent="Decor/Ground/Hall/Cans12" unique_id=740046365 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.36, 0, 0)
+
+[node name="Cans13" type="Node3D" parent="Decor/Ground/Hall" unique_id=148329483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0.151, -5.4)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans13" unique_id=1260997731 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans13" unique_id=683505468 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans13" unique_id=2037456140 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 0, 0)
+
+[node name="Can4" parent="Decor/Ground/Hall/Cans13" unique_id=2065663544 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.02, 0, 0)
+
+[node name="Cans14" type="Node3D" parent="Decor/Ground/Hall" unique_id=1457951689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.95, 0.356, -5.55)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans14" unique_id=803402797 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans14" unique_id=175940527 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans14" unique_id=1629697302 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 0, 0)
+
+[node name="Cans15" type="Node3D" parent="Decor/Ground/Hall" unique_id=1637495649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.151, -3.45)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans15" unique_id=347037206 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans15" unique_id=1520331162 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans15" unique_id=1877643194 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0, 0)
+
+[node name="Can4" parent="Decor/Ground/Hall/Cans15" unique_id=321542584 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0, 0)
+
+[node name="Can5" parent="Decor/Ground/Hall/Cans15" unique_id=1820911147 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.44, 0, 0)
+
+[node name="Can6" parent="Decor/Ground/Hall/Cans15" unique_id=291150764 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8000001, 0, 0)
+
+[node name="Can7" parent="Decor/Ground/Hall/Cans15" unique_id=12716553 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.16, 0, 0)
+
+[node name="Can8" parent="Decor/Ground/Hall/Cans15" unique_id=1435721764 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.52, 0, 0)
+
+[node name="Can9" parent="Decor/Ground/Hall/Cans15" unique_id=288475250 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.88, 0, 0)
+
+[node name="Can10" parent="Decor/Ground/Hall/Cans15" unique_id=1341842344 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2400002, 0, 0)
+
+[node name="Can11" parent="Decor/Ground/Hall/Cans15" unique_id=380515350 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6000001, 0, 0)
+
+[node name="Can12" parent="Decor/Ground/Hall/Cans15" unique_id=313046099 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.96, 0, 0)
+
+[node name="Can13" parent="Decor/Ground/Hall/Cans15" unique_id=1559010939 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.32, 0, 0)
+
+[node name="Cans16" type="Node3D" parent="Decor/Ground/Hall" unique_id=747684507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.151, -3.1)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans16" unique_id=1034460167 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans16" unique_id=2051789592 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 0.36, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans16" unique_id=1592144144 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 0.72, 0, 0)
+
+[node name="Can4" parent="Decor/Ground/Hall/Cans16" unique_id=1305003294 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 1.08, 0, 0)
+
+[node name="Can5" parent="Decor/Ground/Hall/Cans16" unique_id=642081363 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 1.44, 0, 0)
+
+[node name="Can6" parent="Decor/Ground/Hall/Cans16" unique_id=975657499 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 1.8000001, 0, 0)
+
+[node name="Can7" parent="Decor/Ground/Hall/Cans16" unique_id=1842364662 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 2.16, 0, 0)
+
+[node name="Can8" parent="Decor/Ground/Hall/Cans16" unique_id=1269504985 instance=ExtResource("10")]
+transform = Transform3D(0.99680173, 0, 0.07991469, 0, 1, 0, -0.07991469, 0, 0.99680173, 2.52, 0, 0)
+
+[node name="Cans17" type="Node3D" parent="Decor/Ground/Hall" unique_id=244921928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8, 0.356, -3.45)
+
+[node name="Can1" parent="Decor/Ground/Hall/Cans17" unique_id=1648078272 instance=ExtResource("10")]
+
+[node name="Can2" parent="Decor/Ground/Hall/Cans17" unique_id=749580069 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0, 0)
+
+[node name="Can3" parent="Decor/Ground/Hall/Cans17" unique_id=252716571 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0, 0)
+
+[node name="Can4" parent="Decor/Ground/Hall/Cans17" unique_id=153716978 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0, 0)
+
+[node name="Can5" parent="Decor/Ground/Hall/Cans17" unique_id=696932177 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.44, 0, 0)
+
+[node name="Can6" parent="Decor/Ground/Hall/Cans17" unique_id=361907423 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8000001, 0, 0)
+
+[node name="Can7" parent="Decor/Ground/Hall/Cans17" unique_id=1142965134 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.16, 0, 0)
+
+[node name="Stack18" type="Node3D" parent="Decor/Ground/Hall" unique_id=1473131217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.9, 0.151, -4.4)
+
+[node name="Crate1" parent="Decor/Ground/Hall/Stack18" unique_id=778067322 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/Hall/Stack18" unique_id=1173774092 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="LookoutTable" parent="Decor/Ground/Hall" unique_id=1262653536 instance=ExtResource("17")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.6, 0.151, -1.6)
+
+[node name="LookoutChair" parent="Decor/Ground/Hall" unique_id=818135181 instance=ExtResource("18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.4, 0.151, -2.7)
+
+[node name="ShopRadio" parent="Decor/Ground/Hall" unique_id=590292993 instance=ExtResource("19")]
+transform = Transform3D(-0.92106104, 0, -0.3894183, 0, 1, 0, 0.3894183, 0, -0.92106104, 16.75, 0.871, -1.2)
+
+[node name="Smokes" parent="Decor/Ground/Hall" unique_id=1274445034 instance=ExtResource("20")]
+transform = Transform3D(0.7648422, 0, 0.64421767, 0, 1, 0, -0.64421767, 0, 0.7648422, 16.5, 0.871, -1.9)
+
+[node name="Bottle" parent="Decor/Ground/Hall" unique_id=695524933 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.8, 0.871, -2.1)
+
+[node name="Cup" parent="Decor/Ground/Hall" unique_id=1570806917 instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.35, 0.871, -1.45)
+
+[node name="TrashBag" parent="Decor/Ground/Hall" unique_id=970548622 instance=ExtResource("23")]
+transform = Transform3D(0.5403023, 0, 0.84147096, 0, 1, 0, -0.84147096, 0, 0.5403023, 7, 0.151, -0.55)
+
+[node name="TrashBag2" parent="Decor/Ground/Hall" unique_id=1445614202 instance=ExtResource("14")]
+transform = Transform3D(0.8253356, 0, -0.5646425, 0, 1, 0, 0.5646425, 0, 0.8253356, 7.7, 0.151, -0.5)
+
+[node name="Box" parent="Decor/Ground/Hall" unique_id=473942672 instance=ExtResource("24")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 10.6, 0.151, -0.5)
+
+[node name="PaperBag" parent="Decor/Ground/Hall" unique_id=52576204 instance=ExtResource("25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0.151, -0.45)
+
+[node name="ATM" parent="Decor/Ground/Hall" unique_id=1749263051 instance=ExtResource("26")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9, 0.151, -0.68)
+
+[node name="FlightRoom" type="Node3D" parent="Decor/Ground" unique_id=1163364755]
+
+[node name="Stack1" type="Node3D" parent="Decor/Ground/FlightRoom" unique_id=1223971790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0.151, -6.75)
+
+[node name="Crate1" parent="Decor/Ground/FlightRoom/Stack1" unique_id=2035508674 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/FlightRoom/Stack1" unique_id=1936121990 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Crate3" parent="Decor/Ground/FlightRoom/Stack1" unique_id=252707303 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, 0.039989334, 0, 1, 0, -0.039989334, 0, 0.9992001, 0, 0.6, 0)
+
+[node name="Stack2" type="Node3D" parent="Decor/Ground/FlightRoom" unique_id=2146557295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.2, 0.151, -6.75)
+
+[node name="Crate1" parent="Decor/Ground/FlightRoom/Stack2" unique_id=246317738 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Ground/FlightRoom/Stack2" unique_id=524173455 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Pallet3" type="Node3D" parent="Decor/Ground/FlightRoom" unique_id=926885751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.9, 0.151, -6.95)
+
+[node name="Pallet" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1597136471 instance=ExtResource("8")]
+
+[node name="Can0_0_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1126172348 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.5)
+
+[node name="Can0_0_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=46182455 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.5)
+
+[node name="Can0_1_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1997668083 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.17)
+
+[node name="Can0_1_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1204315688 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.17)
+
+[node name="Can0_2_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=107975573 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.16)
+
+[node name="Can0_2_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1257488875 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.16)
+
+[node name="Can0_3_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1753143243 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.49)
+
+[node name="Can0_3_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1029385121 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.49)
+
+[node name="Can1_0_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=410887069 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.5)
+
+[node name="Can1_0_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1088975306 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.5)
+
+[node name="Can1_1_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1677409228 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.17)
+
+[node name="Can1_1_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=913499589 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.17)
+
+[node name="Can1_2_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1857562815 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.16)
+
+[node name="Can1_2_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1458245137 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.16)
+
+[node name="Can1_3_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=799022112 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.49)
+
+[node name="Can1_3_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1513797117 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.49)
+
+[node name="Can2_0_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1379848629 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.5)
+
+[node name="Can2_1_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1440973580 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, -0.17)
+
+[node name="Can2_1_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1923626899 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.17)
+
+[node name="Can2_2_0" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1007762894 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, 0.16)
+
+[node name="Can2_3_1" parent="Decor/Ground/FlightRoom/Pallet3" unique_id=1568458971 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, 0.49)
+
+[node name="Box" parent="Decor/Ground/FlightRoom" unique_id=559717543 instance=ExtResource("27")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 6.5, 0.151, -6.55)
+
+[node name="SmallBox" type="MeshInstance3D" parent="Decor/Ground/FlightRoom" unique_id=1288236076]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 9.9, 0.151, -6.6)
+mesh = ExtResource("28")
+
+[node name="Neon" type="MeshInstance3D" parent="Decor/Ground/FlightRoom" unique_id=1341623351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6, 2.75, -9.12)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_fq5gv")
+
+[node name="Pipe" type="MeshInstance3D" parent="Decor/Ground/FlightRoom" unique_id=333920905]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 10.5, 3.85, -9)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_isqen")
+
+[node name="Pipe2" type="MeshInstance3D" parent="Decor/Ground/FlightRoom" unique_id=1935453761]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 10.5, 3.7, -9.02)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_m5hqm")
+
+[node name="Cable" type="Node3D" parent="Decor/Ground/FlightRoom" unique_id=1848429468]
+
+[node name="Run1" type="MeshInstance3D" parent="Decor/Ground/FlightRoom/Cable" unique_id=486709950]
+transform = Transform3D(0, 0.9883717, -0.15205707, 1, 0, 0, 0, -0.15205707, -0.9883717, 6.95, 0.176, -6.5)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_ab5ux")
+
+[node name="Run2" type="MeshInstance3D" parent="Decor/Ground/FlightRoom/Cable" unique_id=307037053]
+transform = Transform3D(0, 0.9578264, 0.2873475, 1, 0, 0, 0, 0.2873475, -0.9578264, 8.1, 0.176, -6.45)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_plk5d")
+
+[node name="Armory" type="Node3D" parent="Decor" unique_id=1110606184]
+
+[node name="Counter" type="Node3D" parent="Decor/Armory" unique_id=1863042916]
+
+[node name="Desk1" parent="Decor/Armory/Counter" unique_id=1392113721 instance=ExtResource("30")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.6, 4.238, -5.75)
+
+[node name="Desk2" parent="Decor/Armory/Counter" unique_id=1353371356 instance=ExtResource("30")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.6, 4.238, -3.55)
+
+[node name="RedStrip" type="MeshInstance3D" parent="Decor/Armory/Counter" unique_id=942870156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.17, 5.098, -4.65)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_jknar")
+
+[node name="Stack4" type="Node3D" parent="Decor/Armory/Counter" unique_id=985200911]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 4.238, -7.5)
+
+[node name="Crate1" parent="Decor/Armory/Counter/Stack4" unique_id=2106900758 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Armory/Counter/Stack4" unique_id=1947108470 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Crate3" parent="Decor/Armory/Counter/Stack4" unique_id=2086490427 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, 0.039989334, 0, 1, 0, -0.039989334, 0, 0.9992001, 0, 0.6, 0)
+
+[node name="Stack5" type="Node3D" parent="Decor/Armory/Counter" unique_id=2055981663]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6, 4.238, -1.8)
+
+[node name="Crate1" parent="Decor/Armory/Counter/Stack5" unique_id=99423624 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Armory/Counter/Stack5" unique_id=1945149922 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="CounterPistol" parent="Decor/Armory/Counter" unique_id=208324352 instance=ExtResource("31")]
+transform = Transform3D(0.921061, -0.38941833, -1.7022016e-08, 0, -4.371139e-08, 1, -0.38941833, -0.921061, -4.0260854e-08, 3.8, 5.148, -6.1)
+
+[node name="CounterPistol2" parent="Decor/Armory/Counter" unique_id=766122532 instance=ExtResource("31")]
+transform = Transform3D(0.9553365, 0.29552022, 1.29175985e-08, 0, -4.371139e-08, 1, 0.29552022, -0.9553365, -4.1759087e-08, 3.75, 5.148, -5.6)
+
+[node name="CounterRifle" parent="Decor/Armory/Counter" unique_id=1191405600 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 3.7, 5.168, -3.4)
+
+[node name="CounterShotgun" parent="Decor/Armory/Counter" unique_id=357041455 instance=ExtResource("33")]
+transform = Transform3D(-0.09983336, -0.9950042, -4.3493014e-08, 0, -4.371139e-08, 1, -0.9950042, 0.09983336, 4.363855e-09, 3.55, 5.158, -2.9)
+
+[node name="CounterCan" parent="Decor/Armory/Counter" unique_id=267492415 instance=ExtResource("10")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 3.5, 5.128, -4.2)
+
+[node name="CounterCan2" parent="Decor/Armory/Counter" unique_id=395701886 instance=ExtResource("10")]
+transform = Transform3D(0.9950042, 0, -0.09983342, 0, 1, 0, 0.09983342, 0, 0.9950042, 3.5, 5.128, -5)
+
+[node name="Cash1" parent="Decor/Armory/Counter" unique_id=681689749 instance=ExtResource("34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3, 5.158, -4.6)
+
+[node name="Cash2" parent="Decor/Armory/Counter" unique_id=1651251216 instance=ExtResource("34")]
+transform = Transform3D(0.9950042, 0, 0.09983342, 0, 1, 0, -0.09983342, 0, 0.9950042, 3.37, 5.158, -4.58)
+
+[node name="Cash3" parent="Decor/Armory/Counter" unique_id=988513187 instance=ExtResource("34")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 3.3, 5.218, -4.56)
+
+[node name="Cash4" parent="Decor/Armory/Counter" unique_id=39626878 instance=ExtResource("34")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 3.37, 5.218, -4.54)
+
+[node name="Cash5" parent="Decor/Armory/Counter" unique_id=1491085694 instance=ExtResource("34")]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 3.3, 5.278, -4.52)
+
+[node name="Cash6" parent="Decor/Armory/Counter" unique_id=926117251 instance=ExtResource("34")]
+transform = Transform3D(0.87758255, 0, 0.47942555, 0, 1, 0, -0.47942555, 0, 0.87758255, 3.37, 5.278, -4.5)
+
+[node name="GunWall" type="Node3D" parent="Decor/Armory" unique_id=197982439]
+
+[node name="Board" type="MeshInstance3D" parent="Decor/Armory/GunWall" unique_id=410417580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 6.238, -4.65)
+mesh = SubResource("BoxMesh_cnylj")
+
+[node name="WallGun0_0" parent="Decor/Armory/GunWall" unique_id=124193708 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -6.65)
+
+[node name="WallGun0_1" parent="Decor/Armory/GunWall" unique_id=1731575011 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -6.29)
+
+[node name="WallGun0_2" parent="Decor/Armory/GunWall" unique_id=964932340 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -5.93)
+
+[node name="WallGun0_3" parent="Decor/Armory/GunWall" unique_id=211241653 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -5.57)
+
+[node name="WallGun0_4" parent="Decor/Armory/GunWall" unique_id=1939976200 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -5.21)
+
+[node name="WallGun0_5" parent="Decor/Armory/GunWall" unique_id=1928640774 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -4.85)
+
+[node name="WallGun0_6" parent="Decor/Armory/GunWall" unique_id=1364882787 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -4.49)
+
+[node name="WallGun0_7" parent="Decor/Armory/GunWall" unique_id=1878956745 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -4.13)
+
+[node name="WallGun0_8" parent="Decor/Armory/GunWall" unique_id=316933065 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -3.77)
+
+[node name="WallGun0_9" parent="Decor/Armory/GunWall" unique_id=908435964 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -3.41)
+
+[node name="WallGun0_10" parent="Decor/Armory/GunWall" unique_id=630782653 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -3.05)
+
+[node name="WallGun0_11" parent="Decor/Armory/GunWall" unique_id=1388376648 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 5.288, -2.69)
+
+[node name="WallGun1_0" parent="Decor/Armory/GunWall" unique_id=1761524811 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -6.65)
+
+[node name="WallGun1_1" parent="Decor/Armory/GunWall" unique_id=1503691019 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -6.29)
+
+[node name="WallGun1_2" parent="Decor/Armory/GunWall" unique_id=477053824 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -5.93)
+
+[node name="WallGun1_3" parent="Decor/Armory/GunWall" unique_id=1062762337 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -5.57)
+
+[node name="WallGun1_4" parent="Decor/Armory/GunWall" unique_id=981660843 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -5.21)
+
+[node name="WallGun1_5" parent="Decor/Armory/GunWall" unique_id=1084807130 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -4.85)
+
+[node name="WallGun1_6" parent="Decor/Armory/GunWall" unique_id=1718122679 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -4.49)
+
+[node name="WallGun1_7" parent="Decor/Armory/GunWall" unique_id=876919738 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -4.13)
+
+[node name="WallGun1_8" parent="Decor/Armory/GunWall" unique_id=1778620570 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -3.77)
+
+[node name="WallGun1_9" parent="Decor/Armory/GunWall" unique_id=357318816 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -3.41)
+
+[node name="WallGun1_10" parent="Decor/Armory/GunWall" unique_id=393466494 instance=ExtResource("33")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -3.05)
+
+[node name="WallGun1_11" parent="Decor/Armory/GunWall" unique_id=1381343901 instance=ExtResource("32")]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0.33, 6.588, -2.69)
+
+[node name="RackN" type="Node3D" parent="Decor/Armory/GunWall" unique_id=224341141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 4.238, -8.3)
+
+[node name="Rack" parent="Decor/Armory/GunWall/RackN" unique_id=2121978291 instance=ExtResource("36")]
+
+[node name="Pistol0_0" parent="Decor/Armory/GunWall/RackN" unique_id=10320418 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, -0.55)
+
+[node name="Pistol0_1" parent="Decor/Armory/GunWall/RackN" unique_id=322602685 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, -0.18)
+
+[node name="Pistol0_2" parent="Decor/Armory/GunWall/RackN" unique_id=427149332 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, 0.19)
+
+[node name="Pistol0_3" parent="Decor/Armory/GunWall/RackN" unique_id=117434293 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, 0.56)
+
+[node name="Rifle1_0" parent="Decor/Armory/GunWall/RackN" unique_id=1093208085 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 0.875, 0)
+
+[node name="Rifle1_1" parent="Decor/Armory/GunWall/RackN" unique_id=48742948 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.875, 0)
+
+[node name="Rifle1_2" parent="Decor/Armory/GunWall/RackN" unique_id=1371703875 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 0.875, 0)
+
+[node name="Pistol2_0" parent="Decor/Armory/GunWall/RackN" unique_id=23984623 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, -0.55)
+
+[node name="Pistol2_1" parent="Decor/Armory/GunWall/RackN" unique_id=1482436281 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, -0.18)
+
+[node name="Pistol2_2" parent="Decor/Armory/GunWall/RackN" unique_id=1547895277 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, 0.19)
+
+[node name="Pistol2_3" parent="Decor/Armory/GunWall/RackN" unique_id=1399471618 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, 0.56)
+
+[node name="Rifle3_0" parent="Decor/Armory/GunWall/RackN" unique_id=40535737 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 1.715, 0)
+
+[node name="Rifle3_1" parent="Decor/Armory/GunWall/RackN" unique_id=1439762950 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.715, 0)
+
+[node name="Rifle3_2" parent="Decor/Armory/GunWall/RackN" unique_id=434501077 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 1.715, 0)
+
+[node name="Pistol4_0" parent="Decor/Armory/GunWall/RackN" unique_id=568891298 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, -0.55)
+
+[node name="Pistol4_1" parent="Decor/Armory/GunWall/RackN" unique_id=346985238 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, -0.18)
+
+[node name="Pistol4_2" parent="Decor/Armory/GunWall/RackN" unique_id=1466767370 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, 0.19)
+
+[node name="Pistol4_3" parent="Decor/Armory/GunWall/RackN" unique_id=14473612 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, 0.56)
+
+[node name="RackS" type="Node3D" parent="Decor/Armory/GunWall" unique_id=1577220349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 4.238, -1)
+
+[node name="Rack" parent="Decor/Armory/GunWall/RackS" unique_id=277233036 instance=ExtResource("36")]
+
+[node name="Can0_0_0" parent="Decor/Armory/GunWall/RackS" unique_id=784042272 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.6)
+
+[node name="Can0_0_1" parent="Decor/Armory/GunWall/RackS" unique_id=2112075215 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.6)
+
+[node name="Can0_1_0" parent="Decor/Armory/GunWall/RackS" unique_id=1450154730 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.2)
+
+[node name="Can0_1_1" parent="Decor/Armory/GunWall/RackS" unique_id=593706703 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.2)
+
+[node name="Can0_2_0" parent="Decor/Armory/GunWall/RackS" unique_id=259278688 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.2)
+
+[node name="Can0_2_1" parent="Decor/Armory/GunWall/RackS" unique_id=747307988 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.2)
+
+[node name="Can0_3_0" parent="Decor/Armory/GunWall/RackS" unique_id=949766879 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.6)
+
+[node name="Can0_3_1" parent="Decor/Armory/GunWall/RackS" unique_id=624535195 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.6)
+
+[node name="Can1_0_0" parent="Decor/Armory/GunWall/RackS" unique_id=766103754 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.6)
+
+[node name="Can1_0_1" parent="Decor/Armory/GunWall/RackS" unique_id=1309902452 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.6)
+
+[node name="Can1_1_0" parent="Decor/Armory/GunWall/RackS" unique_id=2137880207 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.2)
+
+[node name="Can1_1_1" parent="Decor/Armory/GunWall/RackS" unique_id=1878399036 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.2)
+
+[node name="Can1_2_0" parent="Decor/Armory/GunWall/RackS" unique_id=1720631741 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.2)
+
+[node name="Can1_2_1" parent="Decor/Armory/GunWall/RackS" unique_id=792738292 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.2)
+
+[node name="Can1_3_0" parent="Decor/Armory/GunWall/RackS" unique_id=1314204641 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.6)
+
+[node name="Can1_3_1" parent="Decor/Armory/GunWall/RackS" unique_id=1660234088 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.6)
+
+[node name="Can2_0_0" parent="Decor/Armory/GunWall/RackS" unique_id=1852548541 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.6)
+
+[node name="Can2_0_1" parent="Decor/Armory/GunWall/RackS" unique_id=977457700 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.6)
+
+[node name="Can2_1_0" parent="Decor/Armory/GunWall/RackS" unique_id=1402720396 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.2)
+
+[node name="Can2_1_1" parent="Decor/Armory/GunWall/RackS" unique_id=2083666023 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.2)
+
+[node name="Can2_2_0" parent="Decor/Armory/GunWall/RackS" unique_id=331003403 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.2)
+
+[node name="Can2_2_1" parent="Decor/Armory/GunWall/RackS" unique_id=2063401127 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.2)
+
+[node name="Can2_3_0" parent="Decor/Armory/GunWall/RackS" unique_id=300069624 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.6)
+
+[node name="Can2_3_1" parent="Decor/Armory/GunWall/RackS" unique_id=1438922433 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.6)
+
+[node name="Can3_0_0" parent="Decor/Armory/GunWall/RackS" unique_id=1758052406 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.6)
+
+[node name="Can3_0_1" parent="Decor/Armory/GunWall/RackS" unique_id=1366143266 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.6)
+
+[node name="Can3_1_0" parent="Decor/Armory/GunWall/RackS" unique_id=1820616910 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.2)
+
+[node name="Can3_1_1" parent="Decor/Armory/GunWall/RackS" unique_id=1769390676 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.2)
+
+[node name="Can3_2_0" parent="Decor/Armory/GunWall/RackS" unique_id=488530914 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.2)
+
+[node name="Can3_2_1" parent="Decor/Armory/GunWall/RackS" unique_id=1117319885 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.2)
+
+[node name="Can3_3_0" parent="Decor/Armory/GunWall/RackS" unique_id=247775178 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.6)
+
+[node name="Can3_3_1" parent="Decor/Armory/GunWall/RackS" unique_id=1966412552 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.6)
+
+[node name="Can4_0_0" parent="Decor/Armory/GunWall/RackS" unique_id=481187713 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.6)
+
+[node name="Can4_0_1" parent="Decor/Armory/GunWall/RackS" unique_id=1894533642 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.6)
+
+[node name="Can4_1_0" parent="Decor/Armory/GunWall/RackS" unique_id=931531928 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.2)
+
+[node name="Can4_1_1" parent="Decor/Armory/GunWall/RackS" unique_id=1521904967 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.2)
+
+[node name="Can4_2_0" parent="Decor/Armory/GunWall/RackS" unique_id=1688466113 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.2)
+
+[node name="Can4_2_1" parent="Decor/Armory/GunWall/RackS" unique_id=399318531 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.2)
+
+[node name="Can4_3_0" parent="Decor/Armory/GunWall/RackS" unique_id=1360484401 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.6)
+
+[node name="Can4_3_1" parent="Decor/Armory/GunWall/RackS" unique_id=1350189743 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.6)
+
+[node name="Safe" parent="Decor/Armory/GunWall" unique_id=231482004 instance=ExtResource("37")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.75, 4.778, -2.3)
+
+[node name="Camera" parent="Decor/Armory/GunWall" unique_id=763648623 instance=ExtResource("38")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0.4, 7.92, -9)
+
+[node name="Camera2" parent="Decor/Armory/GunWall" unique_id=864755792 instance=ExtResource("38")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 17.6, 7.92, -0.4)
+
+[node name="NorthRacks" type="Node3D" parent="Decor/Armory" unique_id=540331831]
+
+[node name="Rack1" type="Node3D" parent="Decor/Armory/NorthRacks" unique_id=1655748643]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.4, 4.238, -8.85)
+
+[node name="Rack" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1647964165 instance=ExtResource("36")]
+
+[node name="Can0_0_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1783914010 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.6)
+
+[node name="Can0_0_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=595340604 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.6)
+
+[node name="Can0_1_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=309779597 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.2)
+
+[node name="Can0_1_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1477379807 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.2)
+
+[node name="Can0_2_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=930009119 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.2)
+
+[node name="Can0_2_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1493770355 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.2)
+
+[node name="Can0_3_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1177573020 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.6)
+
+[node name="Can0_3_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=656336726 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.6)
+
+[node name="Can1_0_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1901717927 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.6)
+
+[node name="Can1_0_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=578657083 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.6)
+
+[node name="Can1_1_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1693772127 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.2)
+
+[node name="Can1_1_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=184891101 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.2)
+
+[node name="Can1_2_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=835484639 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.2)
+
+[node name="Can1_2_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1718766229 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.2)
+
+[node name="Can1_3_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=468376292 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.6)
+
+[node name="Can1_3_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=455661308 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.6)
+
+[node name="Can2_0_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=2043757415 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.6)
+
+[node name="Can2_0_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=893416238 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.6)
+
+[node name="Can2_1_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=987978840 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.2)
+
+[node name="Can2_1_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=231928038 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.2)
+
+[node name="Can2_2_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=2083467079 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.2)
+
+[node name="Can2_2_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=2036892704 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.2)
+
+[node name="Can2_3_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=633275872 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.6)
+
+[node name="Can2_3_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1679967317 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.6)
+
+[node name="Can3_0_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=175092145 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.6)
+
+[node name="Can3_0_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1173451680 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.6)
+
+[node name="Can3_1_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=2091050494 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.2)
+
+[node name="Can3_1_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=942674018 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.2)
+
+[node name="Can3_2_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1157523474 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.2)
+
+[node name="Can3_2_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1744985420 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.2)
+
+[node name="Can3_3_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1542513299 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.6)
+
+[node name="Can3_3_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=802606952 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.6)
+
+[node name="Can4_0_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1073128238 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.6)
+
+[node name="Can4_0_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=576830136 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.6)
+
+[node name="Can4_1_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1771714232 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.2)
+
+[node name="Can4_1_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1153115826 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.2)
+
+[node name="Can4_2_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1206173253 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.2)
+
+[node name="Can4_2_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=1571430239 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.2)
+
+[node name="Can4_3_0" parent="Decor/Armory/NorthRacks/Rack1" unique_id=124273251 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.6)
+
+[node name="Can4_3_1" parent="Decor/Armory/NorthRacks/Rack1" unique_id=439059997 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.6)
+
+[node name="Rack2" type="Node3D" parent="Decor/Armory/NorthRacks" unique_id=62605734]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.05, 4.238, -8.85)
+
+[node name="Rack" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1874549452 instance=ExtResource("36")]
+
+[node name="Pistol0_0" parent="Decor/Armory/NorthRacks/Rack2" unique_id=2086196313 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, -0.55)
+
+[node name="Pistol0_1" parent="Decor/Armory/NorthRacks/Rack2" unique_id=832730553 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, -0.18)
+
+[node name="Pistol0_2" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1971893736 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, 0.19)
+
+[node name="Pistol0_3" parent="Decor/Armory/NorthRacks/Rack2" unique_id=213352108 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, 0.56)
+
+[node name="Rifle1_0" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1605282883 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 0.875, 0)
+
+[node name="Rifle1_1" parent="Decor/Armory/NorthRacks/Rack2" unique_id=177937268 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.875, 0)
+
+[node name="Rifle1_2" parent="Decor/Armory/NorthRacks/Rack2" unique_id=773213225 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 0.875, 0)
+
+[node name="Pistol2_0" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1013390044 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, -0.55)
+
+[node name="Pistol2_1" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1789261843 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, -0.18)
+
+[node name="Pistol2_2" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1250430958 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, 0.19)
+
+[node name="Pistol2_3" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1524328693 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, 0.56)
+
+[node name="Rifle3_0" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1523644845 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 1.715, 0)
+
+[node name="Rifle3_1" parent="Decor/Armory/NorthRacks/Rack2" unique_id=2006412697 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.715, 0)
+
+[node name="Rifle3_2" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1647136844 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 1.715, 0)
+
+[node name="Pistol4_0" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1532955955 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, -0.55)
+
+[node name="Pistol4_1" parent="Decor/Armory/NorthRacks/Rack2" unique_id=239224601 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, -0.18)
+
+[node name="Pistol4_2" parent="Decor/Armory/NorthRacks/Rack2" unique_id=1859158178 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, 0.19)
+
+[node name="Pistol4_3" parent="Decor/Armory/NorthRacks/Rack2" unique_id=2141939400 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, 0.56)
+
+[node name="Rack3" type="Node3D" parent="Decor/Armory/NorthRacks" unique_id=1535654886]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.7, 4.238, -8.85)
+
+[node name="Rack" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1311049984 instance=ExtResource("36")]
+
+[node name="Can0_0_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1373332704 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.6)
+
+[node name="Can0_0_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=432285277 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.6)
+
+[node name="Can0_1_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=164797780 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.2)
+
+[node name="Can0_1_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1635518616 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.2)
+
+[node name="Can0_2_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=38450352 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.2)
+
+[node name="Can0_2_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1246371831 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.2)
+
+[node name="Can0_3_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=2093577651 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.6)
+
+[node name="Can0_3_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1026434552 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.6)
+
+[node name="Can1_0_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=772263598 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.6)
+
+[node name="Can1_0_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1541529163 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.6)
+
+[node name="Can1_1_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=525814294 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.2)
+
+[node name="Can1_1_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1249158549 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.2)
+
+[node name="Can1_2_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=425218245 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.2)
+
+[node name="Can1_2_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=494867902 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.2)
+
+[node name="Can1_3_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1497586272 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.6)
+
+[node name="Can1_3_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=88794591 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.6)
+
+[node name="Can2_0_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=576766305 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.6)
+
+[node name="Can2_0_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=52223685 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.6)
+
+[node name="Can2_1_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1040641200 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.2)
+
+[node name="Can2_1_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1811251522 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.2)
+
+[node name="Can2_2_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1836455297 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.2)
+
+[node name="Can2_2_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=2124999270 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.2)
+
+[node name="Can2_3_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1548990473 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.6)
+
+[node name="Can2_3_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=2012577594 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.6)
+
+[node name="Can3_0_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1731637727 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.6)
+
+[node name="Can3_0_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=443073641 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.6)
+
+[node name="Can3_1_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=629575404 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.2)
+
+[node name="Can3_1_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1356101472 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.2)
+
+[node name="Can3_2_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1663078490 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.2)
+
+[node name="Can3_2_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=785468254 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.2)
+
+[node name="Can3_3_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=2137583530 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.6)
+
+[node name="Can3_3_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=982419053 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.6)
+
+[node name="Can4_0_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=2052027105 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.6)
+
+[node name="Can4_0_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=38456161 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.6)
+
+[node name="Can4_1_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1841884135 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.2)
+
+[node name="Can4_1_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1615995260 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.2)
+
+[node name="Can4_2_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=454930356 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.2)
+
+[node name="Can4_2_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1703429728 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.2)
+
+[node name="Can4_3_0" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1377977007 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.6)
+
+[node name="Can4_3_1" parent="Decor/Armory/NorthRacks/Rack3" unique_id=1364902054 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.6)
+
+[node name="Rack4" type="Node3D" parent="Decor/Armory/NorthRacks" unique_id=2079307875]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.35, 4.238, -8.85)
+
+[node name="Rack" parent="Decor/Armory/NorthRacks/Rack4" unique_id=980567202 instance=ExtResource("36")]
+
+[node name="Pistol0_0" parent="Decor/Armory/NorthRacks/Rack4" unique_id=1456981518 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, -0.55)
+
+[node name="Pistol0_1" parent="Decor/Armory/NorthRacks/Rack4" unique_id=170321182 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, -0.18)
+
+[node name="Pistol0_2" parent="Decor/Armory/NorthRacks/Rack4" unique_id=1569399379 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, 0.19)
+
+[node name="Pistol0_3" parent="Decor/Armory/NorthRacks/Rack4" unique_id=185939262 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, 0.56)
+
+[node name="Rifle1_0" parent="Decor/Armory/NorthRacks/Rack4" unique_id=613810861 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 0.875, 0)
+
+[node name="Rifle1_1" parent="Decor/Armory/NorthRacks/Rack4" unique_id=1369150139 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.875, 0)
+
+[node name="Rifle1_2" parent="Decor/Armory/NorthRacks/Rack4" unique_id=827528629 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 0.875, 0)
+
+[node name="Pistol2_0" parent="Decor/Armory/NorthRacks/Rack4" unique_id=441349002 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, -0.55)
+
+[node name="Pistol2_1" parent="Decor/Armory/NorthRacks/Rack4" unique_id=183414355 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, -0.18)
+
+[node name="Pistol2_2" parent="Decor/Armory/NorthRacks/Rack4" unique_id=71410090 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, 0.19)
+
+[node name="Pistol2_3" parent="Decor/Armory/NorthRacks/Rack4" unique_id=754991648 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, 0.56)
+
+[node name="Rifle3_0" parent="Decor/Armory/NorthRacks/Rack4" unique_id=391197101 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 1.715, 0)
+
+[node name="Rifle3_1" parent="Decor/Armory/NorthRacks/Rack4" unique_id=430661723 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.715, 0)
+
+[node name="Rifle3_2" parent="Decor/Armory/NorthRacks/Rack4" unique_id=935048192 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 1.715, 0)
+
+[node name="Pistol4_0" parent="Decor/Armory/NorthRacks/Rack4" unique_id=354634554 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, -0.55)
+
+[node name="Pistol4_1" parent="Decor/Armory/NorthRacks/Rack4" unique_id=1896470131 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, -0.18)
+
+[node name="Pistol4_2" parent="Decor/Armory/NorthRacks/Rack4" unique_id=872500184 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, 0.19)
+
+[node name="Pistol4_3" parent="Decor/Armory/NorthRacks/Rack4" unique_id=1349080219 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, 0.56)
+
+[node name="EastRacks" type="Node3D" parent="Decor/Armory" unique_id=912981227]
+
+[node name="Rack1" type="Node3D" parent="Decor/Armory/EastRacks" unique_id=1249569878]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.55, 4.238, -6.2)
+
+[node name="Rack" parent="Decor/Armory/EastRacks/Rack1" unique_id=801821647 instance=ExtResource("36")]
+
+[node name="Can0_0_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=701286988 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.6)
+
+[node name="Can0_0_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1678670657 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.6)
+
+[node name="Can0_1_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1055459558 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, -0.2)
+
+[node name="Can0_1_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1126747264 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, -0.2)
+
+[node name="Can0_2_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=755752375 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.2)
+
+[node name="Can0_2_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1739082929 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.2)
+
+[node name="Can0_3_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1153155418 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0, 0.6)
+
+[node name="Can0_3_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1220335632 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0, 0.6)
+
+[node name="Can1_0_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=392209802 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.6)
+
+[node name="Can1_0_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=794731968 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.6)
+
+[node name="Can1_1_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1187741438 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, -0.2)
+
+[node name="Can1_1_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=433727054 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, -0.2)
+
+[node name="Can1_2_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=512625466 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.2)
+
+[node name="Can1_2_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1256078932 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.2)
+
+[node name="Can1_3_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=936306750 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 0.845, 0.6)
+
+[node name="Can1_3_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1604084485 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 0.845, 0.6)
+
+[node name="Can2_0_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=259163510 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.6)
+
+[node name="Can2_0_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1627067977 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.6)
+
+[node name="Can2_1_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1183490751 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, -0.2)
+
+[node name="Can2_1_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=872582332 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, -0.2)
+
+[node name="Can2_2_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1176857403 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.2)
+
+[node name="Can2_2_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1539385566 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.2)
+
+[node name="Can2_3_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=947346893 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.265, 0.6)
+
+[node name="Can2_3_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=464154229 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.265, 0.6)
+
+[node name="Can3_0_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1976870508 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.6)
+
+[node name="Can3_0_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=2121142574 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.6)
+
+[node name="Can3_1_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1307388316 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, -0.2)
+
+[node name="Can3_1_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=259404326 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, -0.2)
+
+[node name="Can3_2_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=253540713 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.2)
+
+[node name="Can3_2_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=2116176010 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.2)
+
+[node name="Can3_3_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=574314883 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 1.685, 0.6)
+
+[node name="Can3_3_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=751797178 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 1.685, 0.6)
+
+[node name="Can4_0_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1946342325 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.6)
+
+[node name="Can4_0_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1249715293 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.6)
+
+[node name="Can4_1_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=649923557 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, -0.2)
+
+[node name="Can4_1_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=656918277 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, -0.2)
+
+[node name="Can4_2_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1491852365 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.2)
+
+[node name="Can4_2_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1307682242 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.2)
+
+[node name="Can4_3_0" parent="Decor/Armory/EastRacks/Rack1" unique_id=1775419128 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14, 2.105, 0.6)
+
+[node name="Can4_3_1" parent="Decor/Armory/EastRacks/Rack1" unique_id=1636752729 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.14, 2.105, 0.6)
+
+[node name="Rack2" type="Node3D" parent="Decor/Armory/EastRacks" unique_id=1128286638]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.55, 4.238, -4.55)
+
+[node name="Rack" parent="Decor/Armory/EastRacks/Rack2" unique_id=55349411 instance=ExtResource("36")]
+
+[node name="Pistol0_0" parent="Decor/Armory/EastRacks/Rack2" unique_id=636926534 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, -0.55)
+
+[node name="Pistol0_1" parent="Decor/Armory/EastRacks/Rack2" unique_id=373807841 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, -0.18)
+
+[node name="Pistol0_2" parent="Decor/Armory/EastRacks/Rack2" unique_id=583116066 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.02, 0.19)
+
+[node name="Pistol0_3" parent="Decor/Armory/EastRacks/Rack2" unique_id=1802190066 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 0.02, 0.56)
+
+[node name="Rifle1_0" parent="Decor/Armory/EastRacks/Rack2" unique_id=1367902964 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 0.875, 0)
+
+[node name="Rifle1_1" parent="Decor/Armory/EastRacks/Rack2" unique_id=1034412697 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.875, 0)
+
+[node name="Rifle1_2" parent="Decor/Armory/EastRacks/Rack2" unique_id=69350370 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 0.875, 0)
+
+[node name="Pistol2_0" parent="Decor/Armory/EastRacks/Rack2" unique_id=1509900673 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, -0.55)
+
+[node name="Pistol2_1" parent="Decor/Armory/EastRacks/Rack2" unique_id=188898046 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, -0.18)
+
+[node name="Pistol2_2" parent="Decor/Armory/EastRacks/Rack2" unique_id=1209115807 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.285, 0.19)
+
+[node name="Pistol2_3" parent="Decor/Armory/EastRacks/Rack2" unique_id=391285268 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 1.285, 0.56)
+
+[node name="Rifle3_0" parent="Decor/Armory/EastRacks/Rack2" unique_id=241642252 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, -0.15, 1.715, 0)
+
+[node name="Rifle3_1" parent="Decor/Armory/EastRacks/Rack2" unique_id=1199908195 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 1.715, 0)
+
+[node name="Rifle3_2" parent="Decor/Armory/EastRacks/Rack2" unique_id=1861978800 instance=ExtResource("32")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0.15, 1.715, 0)
+
+[node name="Pistol4_0" parent="Decor/Armory/EastRacks/Rack2" unique_id=635718986 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, -0.55)
+
+[node name="Pistol4_1" parent="Decor/Armory/EastRacks/Rack2" unique_id=1222683842 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, -0.18)
+
+[node name="Pistol4_2" parent="Decor/Armory/EastRacks/Rack2" unique_id=1539076395 instance=ExtResource("31")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 2.125, 0.19)
+
+[node name="Pistol4_3" parent="Decor/Armory/EastRacks/Rack2" unique_id=284394253 instance=ExtResource("31")]
+transform = Transform3D(-0.1986693, -0.9800666, -4.284007e-08, 0, -4.371139e-08, 1, -0.9800666, 0.1986693, 8.684111e-09, 0, 2.125, 0.56)
+
+[node name="SouthStock" type="Node3D" parent="Decor/Armory" unique_id=1909985028]
+
+[node name="Pallet1" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=925793125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 4.238, -0.9)
+
+[node name="Pallet" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1752163798 instance=ExtResource("8")]
+
+[node name="Shell0_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1564226703 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.54)
+
+[node name="Shell0_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1618231323 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.54)
+
+[node name="Shell0_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1997647503 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.54)
+
+[node name="Shell0_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1789222492 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.54)
+
+[node name="Shell0_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=716063891 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.54)
+
+[node name="Shell0_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=938326156 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.54)
+
+[node name="Shell0_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1164841903 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.54)
+
+[node name="Shell1_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=9574413 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.36)
+
+[node name="Shell1_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=834977755 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.36)
+
+[node name="Shell1_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=566013061 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.36)
+
+[node name="Shell1_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1691653278 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.36)
+
+[node name="Shell1_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1809955261 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.36)
+
+[node name="Shell1_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1379567587 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.36)
+
+[node name="Shell1_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1265804987 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.36)
+
+[node name="Shell2_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1688554139 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.18)
+
+[node name="Shell2_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1655609845 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.18)
+
+[node name="Shell2_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=2097752206 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.18)
+
+[node name="Shell2_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1163454274 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.18)
+
+[node name="Shell2_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=742294629 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.18)
+
+[node name="Shell2_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1969416056 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.18)
+
+[node name="Shell2_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1403067657 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.18)
+
+[node name="Shell3_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=681456578 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0)
+
+[node name="Shell3_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=27938031 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0)
+
+[node name="Shell3_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=965803142 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0)
+
+[node name="Shell3_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1075299701 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+
+[node name="Shell3_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=2047700116 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0)
+
+[node name="Shell3_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1448883039 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0)
+
+[node name="Shell3_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=20683444 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0)
+
+[node name="Shell4_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=870229696 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.18)
+
+[node name="Shell4_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=237089182 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.18)
+
+[node name="Shell4_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1894725947 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.18)
+
+[node name="Shell4_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1695509190 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.18)
+
+[node name="Shell4_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1150735543 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.18)
+
+[node name="Shell4_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1907902272 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.18)
+
+[node name="Shell4_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=983420911 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.18)
+
+[node name="Shell5_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1113799397 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.36)
+
+[node name="Shell5_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=816259040 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.36)
+
+[node name="Shell5_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1756619155 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.36)
+
+[node name="Shell5_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1456999709 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.36)
+
+[node name="Shell5_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1869642500 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.36)
+
+[node name="Shell5_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=813015988 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.36)
+
+[node name="Shell5_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=41723877 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.36)
+
+[node name="Shell6_0" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1696559971 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.54)
+
+[node name="Shell6_1" parent="Decor/Armory/SouthStock/Pallet1" unique_id=336687969 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.54)
+
+[node name="Shell6_2" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1683413290 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.54)
+
+[node name="Shell6_3" parent="Decor/Armory/SouthStock/Pallet1" unique_id=367896777 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.54)
+
+[node name="Shell6_4" parent="Decor/Armory/SouthStock/Pallet1" unique_id=966256818 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.54)
+
+[node name="Shell6_5" parent="Decor/Armory/SouthStock/Pallet1" unique_id=2104485880 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.54)
+
+[node name="Shell6_6" parent="Decor/Armory/SouthStock/Pallet1" unique_id=1828509548 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.54)
+
+[node name="Pallet2" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=69946719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 4.238, -0.9)
+
+[node name="Pallet" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1364538759 instance=ExtResource("8")]
+
+[node name="Shell0_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1075461210 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.54)
+
+[node name="Shell0_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2006592037 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.54)
+
+[node name="Shell0_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=288199816 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.54)
+
+[node name="Shell0_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=150797940 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.54)
+
+[node name="Shell0_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1416045306 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.54)
+
+[node name="Shell0_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=417337794 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.54)
+
+[node name="Shell0_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1809475461 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.54)
+
+[node name="Shell1_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1179275341 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.36)
+
+[node name="Shell1_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=837121702 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.36)
+
+[node name="Shell1_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1479890076 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.36)
+
+[node name="Shell1_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1609723873 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.36)
+
+[node name="Shell1_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1535655228 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.36)
+
+[node name="Shell1_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=143072367 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.36)
+
+[node name="Shell1_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1015208887 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.36)
+
+[node name="Shell2_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=585564792 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, -0.18)
+
+[node name="Shell2_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2122581223 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, -0.18)
+
+[node name="Shell2_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1498826791 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, -0.18)
+
+[node name="Shell2_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2146410296 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.18)
+
+[node name="Shell2_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=937950576 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, -0.18)
+
+[node name="Shell2_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1344780212 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, -0.18)
+
+[node name="Shell2_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1261976194 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, -0.18)
+
+[node name="Shell3_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=707097185 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0)
+
+[node name="Shell3_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1852355485 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0)
+
+[node name="Shell3_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1795327348 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0)
+
+[node name="Shell3_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1799935164 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+
+[node name="Shell3_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1218207761 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0)
+
+[node name="Shell3_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2117586654 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0)
+
+[node name="Shell3_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1585655633 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0)
+
+[node name="Shell4_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=790839303 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.18)
+
+[node name="Shell4_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=955024742 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.18)
+
+[node name="Shell4_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1470588209 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.18)
+
+[node name="Shell4_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=983319519 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.18)
+
+[node name="Shell4_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1633749932 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.18)
+
+[node name="Shell4_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2105664308 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.18)
+
+[node name="Shell4_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=738482262 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.18)
+
+[node name="Shell5_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=338418242 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.36)
+
+[node name="Shell5_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=833340200 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.36)
+
+[node name="Shell5_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=263627638 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.36)
+
+[node name="Shell5_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1113432933 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.36)
+
+[node name="Shell5_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=359068451 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.36)
+
+[node name="Shell5_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=306566007 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.36)
+
+[node name="Shell5_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1216821969 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.36)
+
+[node name="Shell6_0" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1073260124 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.17, 0.54)
+
+[node name="Shell6_1" parent="Decor/Armory/SouthStock/Pallet2" unique_id=887323842 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.17, 0.54)
+
+[node name="Shell6_2" parent="Decor/Armory/SouthStock/Pallet2" unique_id=2018748537 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.17, 0.54)
+
+[node name="Shell6_3" parent="Decor/Armory/SouthStock/Pallet2" unique_id=884496335 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.54)
+
+[node name="Shell6_4" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1615735835 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.17, 0.54)
+
+[node name="Shell6_5" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1490827515 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.17, 0.54)
+
+[node name="Shell6_6" parent="Decor/Armory/SouthStock/Pallet2" unique_id=1109924772 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.17, 0.54)
+
+[node name="Pallet3" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=583021302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 4.238, -0.9)
+
+[node name="Pallet" parent="Decor/Armory/SouthStock/Pallet3" unique_id=616317680 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Armory/SouthStock/Pallet3" unique_id=1995067475 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Armory/SouthStock/Pallet3" unique_id=1110888208 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Armory/SouthStock/Pallet3" unique_id=190173744 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Armory/SouthStock/Pallet3" unique_id=531807201 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Armory/SouthStock/Pallet3" unique_id=305473848 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Armory/SouthStock/Pallet3" unique_id=1404253016 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Pallet4" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=1656999806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.4, 4.238, -0.9)
+
+[node name="Pallet" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1951794582 instance=ExtResource("8")]
+
+[node name="Can0_0_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1930660458 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.5)
+
+[node name="Can0_0_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1899235707 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.5)
+
+[node name="Can0_1_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1655430483 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, -0.17)
+
+[node name="Can0_1_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=205176638 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, -0.17)
+
+[node name="Can0_2_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=284312725 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.16)
+
+[node name="Can0_2_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=125551675 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.16)
+
+[node name="Can0_3_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1747527942 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.17, 0.49)
+
+[node name="Can0_3_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=207647976 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.17, 0.49)
+
+[node name="Can1_0_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=492911426 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.5)
+
+[node name="Can1_0_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1497456773 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.5)
+
+[node name="Can1_1_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=2060886724 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, -0.17)
+
+[node name="Can1_1_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=2087751523 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, -0.17)
+
+[node name="Can1_2_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1686800967 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.16)
+
+[node name="Can1_2_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=634750634 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.16)
+
+[node name="Can1_3_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=327162039 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.375, 0.49)
+
+[node name="Can1_3_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1597319176 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.375, 0.49)
+
+[node name="Can2_0_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=59679978 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.5)
+
+[node name="Can2_1_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=938062460 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, -0.17)
+
+[node name="Can2_1_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=2136886180 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, -0.17)
+
+[node name="Can2_2_0" parent="Decor/Armory/SouthStock/Pallet4" unique_id=2081599196 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.58, 0.16)
+
+[node name="Can2_3_1" parent="Decor/Armory/SouthStock/Pallet4" unique_id=1932469928 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.58, 0.49)
+
+[node name="Pallet5" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=1444773927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.238, -0.9)
+
+[node name="Pallet" parent="Decor/Armory/SouthStock/Pallet5" unique_id=1535267415 instance=ExtResource("8")]
+
+[node name="Crate0_0" parent="Decor/Armory/SouthStock/Pallet5" unique_id=201116281 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.3)
+
+[node name="Crate0_1" parent="Decor/Armory/SouthStock/Pallet5" unique_id=890240434 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.3)
+
+[node name="Crate1_0" parent="Decor/Armory/SouthStock/Pallet5" unique_id=1686948094 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, -0.3)
+
+[node name="Crate1_1" parent="Decor/Armory/SouthStock/Pallet5" unique_id=1182054901 instance=ExtResource("9")]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.47, 0.3)
+
+[node name="Crate2_0" parent="Decor/Armory/SouthStock/Pallet5" unique_id=1313791983 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, -0.3)
+
+[node name="Crate2_1" parent="Decor/Armory/SouthStock/Pallet5" unique_id=1688672475 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0.3)
+
+[node name="Stack6" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=904826849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.7, 4.238, -0.55)
+
+[node name="Crate1" parent="Decor/Armory/SouthStock/Stack6" unique_id=1052603348 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Armory/SouthStock/Stack6" unique_id=677497882 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Crate3" parent="Decor/Armory/SouthStock/Stack6" unique_id=1528131063 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, 0.039989334, 0, 1, 0, -0.039989334, 0, 0.9992001, 0, 0.6, 0)
+
+[node name="Crate4" parent="Decor/Armory/SouthStock/Stack6" unique_id=1269598158 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0.9, 0)
+
+[node name="Stack7" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=2005373522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.7, 4.238, -1.05)
+
+[node name="Crate1" parent="Decor/Armory/SouthStock/Stack7" unique_id=1986333278 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, -0.039989334, 0, 1, 0, 0.039989334, 0, 0.9992001, 0, 0, 0)
+
+[node name="Crate2" parent="Decor/Armory/SouthStock/Stack7" unique_id=485274936 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Crate3" parent="Decor/Armory/SouthStock/Stack7" unique_id=788281356 instance=ExtResource("9")]
+transform = Transform3D(0.9992001, 0, 0.039989334, 0, 1, 0, -0.039989334, 0, 0.9992001, 0, 0.6, 0)
+
+[node name="Barrel" type="MeshInstance3D" parent="Decor/Armory/SouthStock" unique_id=998908165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.238, -0.6)
+mesh = ExtResource("12")
+
+[node name="Cans9" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=95960455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 4.238, -1.5)
+
+[node name="Can1" parent="Decor/Armory/SouthStock/Cans9" unique_id=97843920 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Armory/SouthStock/Cans9" unique_id=388437010 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.18)
+
+[node name="Can3" parent="Decor/Armory/SouthStock/Cans9" unique_id=359887488 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.36)
+
+[node name="Can4" parent="Decor/Armory/SouthStock/Cans9" unique_id=412268100 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.54)
+
+[node name="Cans10" type="Node3D" parent="Decor/Armory/SouthStock" unique_id=1725044579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 4.238, -1.5)
+
+[node name="Can1" parent="Decor/Armory/SouthStock/Cans10" unique_id=2078906234 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Can2" parent="Decor/Armory/SouthStock/Cans10" unique_id=1108925051 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.18)
+
+[node name="Can3" parent="Decor/Armory/SouthStock/Cans10" unique_id=1180515469 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.36)
+
+[node name="Can4" parent="Decor/Armory/SouthStock/Cans10" unique_id=1421628255 instance=ExtResource("10")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.54)
+
+[node name="BrokerTable" type="Node3D" parent="Decor/Armory" unique_id=153292526]
+
+[node name="Table" parent="Decor/Armory/BrokerTable" unique_id=679221346 instance=ExtResource("39")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.3, 4.238, -1.25)
+
+[node name="Chair" parent="Decor/Armory/BrokerTable" unique_id=235616847 instance=ExtResource("40")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 17.25, 4.238, -1.25)
+
+[node name="Whisky" parent="Decor/Armory/BrokerTable" unique_id=674174883 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.1, 4.958, -1.05)
+
+[node name="Smokes" parent="Decor/Armory/BrokerTable" unique_id=1719318317 instance=ExtResource("20")]
+transform = Transform3D(0.87758255, 0, 0.47942555, 0, 1, 0, -0.47942555, 0, 0.87758255, 16.5, 4.958, -1.55)
+
+[node name="Cash1" parent="Decor/Armory/BrokerTable" unique_id=1611233730 instance=ExtResource("34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.3, 4.988, -1.35)
+
+[node name="Cash2" parent="Decor/Armory/BrokerTable" unique_id=563265617 instance=ExtResource("34")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 16.38, 4.988, -1.35)
+
+[node name="Cash3" parent="Decor/Armory/BrokerTable" unique_id=774160568 instance=ExtResource("34")]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 16.3, 5.048, -1.35)
+
+[node name="Cash4" parent="Decor/Armory/BrokerTable" unique_id=727077764 instance=ExtResource("34")]
+transform = Transform3D(0.8253356, 0, 0.5646425, 0, 1, 0, -0.5646425, 0, 0.8253356, 16.38, 5.048, -1.35)
+
+[node name="Tables" type="Node3D" parent="Decor/Armory" unique_id=1238272597]
+
+[node name="Table1" parent="Decor/Armory/Tables" unique_id=1261475538 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.238, -4.7)
+
+[node name="Rifle1" parent="Decor/Armory/Tables" unique_id=434104353 instance=ExtResource("32")]
+transform = Transform3D(0.99875027, -0.04997917, -2.184659e-09, 0, -4.371139e-08, 1, -0.04997917, -0.99875027, -4.365676e-08, 7.7, 4.968, -4.8999996)
+
+[node name="Shotgun1" parent="Decor/Armory/Tables" unique_id=742851153 instance=ExtResource("33")]
+transform = Transform3D(0.99680173, 0.07991469, 3.493182e-09, 0, -4.371139e-08, 1, 0.07991469, -0.99680173, -4.357159e-08, 8.1, 4.968, -4.45)
+
+[node name="Pistol1" parent="Decor/Armory/Tables" unique_id=702933017 instance=ExtResource("31")]
+transform = Transform3D(0.8253356, -0.5646425, -2.4681308e-08, 0, -4.371139e-08, 1, -0.5646425, -0.8253356, -3.6076568e-08, 8.55, 4.968, -4.95)
+
+[node name="PistolB1" parent="Decor/Armory/Tables" unique_id=1921425619 instance=ExtResource("31")]
+transform = Transform3D(0.921061, 0.38941833, 1.7022016e-08, 0, -4.371139e-08, 1, 0.38941833, -0.921061, -4.0260854e-08, 7.4, 4.968, -4.3999996)
+
+[node name="Can1" parent="Decor/Armory/Tables" unique_id=896759536 instance=ExtResource("10")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 8.6, 4.9579997, -4.45)
+
+[node name="Table2" parent="Decor/Armory/Tables" unique_id=1648346814 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.9, 4.238, -4.7)
+
+[node name="Rifle2" parent="Decor/Armory/Tables" unique_id=122312911 instance=ExtResource("32")]
+transform = Transform3D(0.99875027, -0.04997917, -2.184659e-09, 0, -4.371139e-08, 1, -0.04997917, -0.99875027, -4.365676e-08, 10.599999, 4.968, -4.8999996)
+
+[node name="Shotgun2" parent="Decor/Armory/Tables" unique_id=683148051 instance=ExtResource("33")]
+transform = Transform3D(0.99680173, 0.07991469, 3.493182e-09, 0, -4.371139e-08, 1, 0.07991469, -0.99680173, -4.357159e-08, 11, 4.968, -4.45)
+
+[node name="Pistol2" parent="Decor/Armory/Tables" unique_id=473678346 instance=ExtResource("31")]
+transform = Transform3D(0.8253356, -0.5646425, -2.4681308e-08, 0, -4.371139e-08, 1, -0.5646425, -0.8253356, -3.6076568e-08, 11.45, 4.968, -4.95)
+
+[node name="PistolB2" parent="Decor/Armory/Tables" unique_id=28699916 instance=ExtResource("31")]
+transform = Transform3D(0.921061, 0.38941833, 1.7022016e-08, 0, -4.371139e-08, 1, 0.38941833, -0.921061, -4.0260854e-08, 10.299999, 4.968, -4.3999996)
+
+[node name="Can2" parent="Decor/Armory/Tables" unique_id=1100968403 instance=ExtResource("10")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 11.5, 4.9579997, -4.45)
+
+[node name="Table3" parent="Decor/Armory/Tables" unique_id=1336897543 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8, 4.238, -4.7)
+
+[node name="Rifle3" parent="Decor/Armory/Tables" unique_id=1927678983 instance=ExtResource("32")]
+transform = Transform3D(0.99875027, -0.04997917, -2.184659e-09, 0, -4.371139e-08, 1, -0.04997917, -0.99875027, -4.365676e-08, 13.5, 4.968, -4.8999996)
+
+[node name="Shotgun3" parent="Decor/Armory/Tables" unique_id=1588795666 instance=ExtResource("33")]
+transform = Transform3D(0.99680173, 0.07991469, 3.493182e-09, 0, -4.371139e-08, 1, 0.07991469, -0.99680173, -4.357159e-08, 13.900001, 4.968, -4.45)
+
+[node name="Pistol3" parent="Decor/Armory/Tables" unique_id=1285082214 instance=ExtResource("31")]
+transform = Transform3D(0.8253356, -0.5646425, -2.4681308e-08, 0, -4.371139e-08, 1, -0.5646425, -0.8253356, -3.6076568e-08, 14.35, 4.968, -4.95)
+
+[node name="PistolB3" parent="Decor/Armory/Tables" unique_id=1485419523 instance=ExtResource("31")]
+transform = Transform3D(0.921061, 0.38941833, 1.7022016e-08, 0, -4.371139e-08, 1, 0.38941833, -0.921061, -4.0260854e-08, 13.2, 4.968, -4.3999996)
+
+[node name="Can3" parent="Decor/Armory/Tables" unique_id=105348075 instance=ExtResource("10")]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 14.400001, 4.9579997, -4.45)
+
+[node name="Rug" parent="Decor/Armory" unique_id=514573539 instance=ExtResource("42")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.6, 4.243, -4.65)
+
+[node name="Cable" type="Node3D" parent="Decor/Armory" unique_id=319659025]
+
+[node name="Run1" type="MeshInstance3D" parent="Decor/Armory/Cable" unique_id=1406140859]
+transform = Transform3D(0, 0.9615239, -0.27472118, 1, 0, 0, 0, -0.27472118, -0.9615239, 4.8999996, 4.263, -7.1000004)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_23jib")
+
+[node name="Run2" type="MeshInstance3D" parent="Decor/Armory/Cable" unique_id=651113164]
+transform = Transform3D(0, 0.999406, 0.034462404, 1, 0, 0, 0, 0.034462404, -0.999406, 7.05, 4.263, -7.25)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_1quos")
+
+[node name="Run3" type="MeshInstance3D" parent="Decor/Armory/Cable" unique_id=60928471]
+transform = Transform3D(0, 0.5299991, 0.8479982, 1, 0, 0, 0, 0.8479982, -0.5299991, 8.75, 4.263, -6.8)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_wsrj6")
+
+[node name="Cable2" type="Node3D" parent="Decor/Armory" unique_id=2026480649]
+
+[node name="Run1" type="MeshInstance3D" parent="Decor/Armory/Cable2" unique_id=1419193648]
+transform = Transform3D(0, 0.99040484, 0.13819599, 1, 0, 0, 0, 0.13819599, -0.99040484, 5.325, 4.263, -2.35)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_rrq1m")
+
+[node name="Run2" type="MeshInstance3D" parent="Decor/Armory/Cable2" unique_id=729690214]
+transform = Transform3D(0, 0.99315065, -0.116841204, 1, 0, 0, 0, -0.116841204, -0.99315065, 8.1, 4.263, -2.4)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_k4y7a")
+
+[node name="Run3" type="MeshInstance3D" parent="Decor/Armory/Cable2" unique_id=1675350882]
+transform = Transform3D(0, 0.9908301, 0.13511318, 1, 0, 0, 0, 0.13511318, -0.9908301, 10.9, 4.263, -2.4499998)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_urb8t")
+
+[node name="Cable3" type="Node3D" parent="Decor/Armory" unique_id=701641163]
+
+[node name="Run1" type="MeshInstance3D" parent="Decor/Armory/Cable3" unique_id=1531530680]
+transform = Transform3D(0, 0.9962406, 0.08662965, 1, 0, 0, 0, 0.08662965, -0.9962406, 5.45, 4.263, -2.6)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_l2wnv")
+
+[node name="Run2" type="MeshInstance3D" parent="Decor/Armory/Cable3" unique_id=1743580033]
+transform = Transform3D(0, 0.98994946, -0.14142141, 1, 0, 0, 0, -0.14142141, -0.98994946, 8, 4.263, -2.7)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_evjp7")
+
+[node name="Hanging" type="Node3D" parent="Decor/Armory" unique_id=914553283]
+
+[node name="Gun1" parent="Decor/Armory/Hanging" unique_id=659498775 instance=ExtResource("32")]
+transform = Transform3D(1.2897043, 0, -0.3989523, 0, 1.35, 0, 0.3989523, 0, 1.2897043, 8, 6.388, -4.9)
+
+[node name="Chain1L" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=1108201627]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7.636972, 7.3290005, -5.0122976)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_btc0d")
+
+[node name="Chain1R" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=1197594411]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8.363028, 7.3290005, -4.7877026)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_vixyt")
+
+[node name="Gun2" parent="Decor/Armory/Hanging" unique_id=1821566808 instance=ExtResource("33")]
+transform = Transform3D(1.35, 0, 0, 0, 1.35, 0, 0, 0, 1.35, 10.9, 6.388, -4.4)
+
+[node name="Chain2L" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=1530687381]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 10.5199995, 7.3290005, -4.4)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_cry2r")
+
+[node name="Chain2R" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=696669356]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 11.28, 7.3290005, -4.4)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_socth")
+
+[node name="Gun3" parent="Decor/Armory/Hanging" unique_id=352901410 instance=ExtResource("32")]
+transform = Transform3D(1.2897043, 0, 0.3989523, 0, 1.35, 0, -0.3989523, 0, 1.2897043, 13.8, 6.388, -4.9)
+
+[node name="Chain3L" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=1423726416]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 13.436973, 7.3290005, -4.7877026)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_tac6e")
+
+[node name="Chain3R" type="MeshInstance3D" parent="Decor/Armory/Hanging" unique_id=1572145087]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 14.163028, 7.3290005, -5.0122976)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_a1tre")
+
+[node name="Pipes" type="Node3D" parent="Decor/Armory" unique_id=938788424]
+
+[node name="Main" type="MeshInstance3D" parent="Decor/Armory/Pipes" unique_id=1284927021]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 8.999999, 8.02, -8.9)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_37gwv")
+
+[node name="Main2" type="MeshInstance3D" parent="Decor/Armory/Pipes" unique_id=201432111]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 8.999999, 7.87, -8.75)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_y0v42")
+
+[node name="South" type="MeshInstance3D" parent="Decor/Armory/Pipes" unique_id=2085113033]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 8.999999, 7.97, -0.45)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_n7qio")
+
+[node name="Drop" type="MeshInstance3D" parent="Decor/Armory/Pipes" unique_id=96358097]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 17.6, 6.129, -8.9)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_508pu")
+
+[node name="Neon" type="MeshInstance3D" parent="Decor/Armory" unique_id=390271517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0511475, 6.610627, -9.12)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_gx540")
+
+[node name="Neon2" type="MeshInstance3D" parent="Decor/Armory" unique_id=1416015989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 7.8731565, -4.7588396)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_c3uf8")
+
+[node name="People" type="Node3D" parent="." unique_id=2058227133]
+editor_description = "Map-placed NPCs (NetInterest adopts them), same archetypes as the old sewer market. Guards: gang_npc.tscn, no faction, archetype blackmarket_guard (pistol out, calm until a shot or swing near them): two at the foot of the stairs, one by the counter. Dealer: blackmarket_vendor (ShopWindow) behind the counter. Buyers: blackmarket_patron. Broker: Lenny, job_giver_npc.tscn with serves hitman."
+
+[node name="Dealer" parent="People" unique_id=2112468829 instance=ExtResource("43")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.4, 4.238, -4.65)
+archetype = &"blackmarket_vendor"
+wander_radius = 0.0
+pinned = true
+
+[node name="GuardFoot" parent="People" unique_id=413182436 instance=ExtResource("44")]
+transform = Transform3D(0.34202015, 0, 0.9396926, 0, 1, 0, -0.9396926, 0, 0.34202015, 8.45, 0.151, -6.65)
+leash_range = 30.0
+melee_chance = 0.0
+archetype = &"blackmarket_guard"
+wander_radius = 0.0
+pinned = true
+
+[node name="GuardFoot2" parent="People" unique_id=1534533185 instance=ExtResource("44")]
+transform = Transform3D(-0.81915206, 0, 0.57357645, 0, 1, 0, -0.57357645, 0, -0.81915206, 6.75, 0.151, -8.75)
+leash_range = 30.0
+melee_chance = 0.0
+archetype = &"blackmarket_guard"
+wander_radius = 0.0
+pinned = true
+
+[node name="GuardFloor" parent="People" unique_id=1534750891 instance=ExtResource("44")]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 4.9, 4.238, -2.3)
+leash_range = 30.0
+melee_chance = 0.0
+archetype = &"blackmarket_guard"
+wander_radius = 0.0
+pinned = true
+
+[node name="Buyer" parent="People" unique_id=147532025 instance=ExtResource("43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.4, 4.238, -3.5)
+archetype = &"blackmarket_patron"
+wander_radius = 2.0
+
+[node name="Buyer2" parent="People" unique_id=1844849984 instance=ExtResource("43")]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 12.3, 4.238, -3.6)
+archetype = &"blackmarket_patron"
+wander_radius = 2.0
+
+[node name="Buyer3" parent="People" unique_id=1436042187 instance=ExtResource("43")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 4.238, -5.75)
+archetype = &"blackmarket_patron"
+wander_radius = 0.0
+pinned = true
+
+[node name="Broker" parent="People" unique_id=1017873107 instance=ExtResource("45")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.2, 4.238, -2.7)
+serves = &"hitman"
+archetype = &"blackmarket_broker"

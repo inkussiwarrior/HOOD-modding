@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://da352imy1i2d7" path="res://assets/Furniture/ApartmentFurniturePSX/props/tableSmall.glb" id="2"]
+
+[node name="TableSmall" type="StaticBody3D" unique_id=1685997959]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"table_small"
+furniture_name = "Small Table"
+
+[node name="Model" parent="." unique_id=525081282 instance=ExtResource("2")]

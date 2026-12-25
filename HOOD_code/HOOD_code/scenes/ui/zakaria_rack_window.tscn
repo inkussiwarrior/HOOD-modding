@@ -1,0 +1,145 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bklwuqj54fwb7" path="res://scripts/ui/zakaria_rack_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="ZakariaRackWindow" type="Control" unique_id=1052607169]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"zakaria_rack"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1822696088]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=184973290]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -175.0
+offset_right = 420.0
+offset_bottom = 175.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=564142202]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=2133164427]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1589301339]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Panel/Margin/VBox/Header" unique_id=161590246]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 22
+text = "ZAKARIA'S RACK"
+
+[node name="Spacer" type="Control" parent="Panel/Margin/VBox/Header" unique_id=918199399]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=1148384896]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="HintLabel" type="Label" parent="Panel/Margin/VBox" unique_id=2002747458]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 13
+text = "Drop boards, sheet metal, scrap, paper, and wires. Queue a printer. Ready in 90 seconds."
+autowrap_mode = 3
+
+[node name="JobLabel" type="Label" parent="Panel/Margin/VBox" unique_id=124945873]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.498, 0.82, 0.541, 1)
+theme_override_font_sizes/font_size = 14
+text = "No job running."
+
+[node name="Columns" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1324332860]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="BagCol" type="VBoxContainer" parent="Panel/Margin/VBox/Columns" unique_id=992663820]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="BagLabel" type="Label" parent="Panel/Margin/VBox/Columns/BagCol" unique_id=1972067251]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Your bag"
+
+[node name="BagGrid" type="GridContainer" parent="Panel/Margin/VBox/Columns/BagCol" unique_id=1070523672]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 6
+
+[node name="BoxCol" type="VBoxContainer" parent="Panel/Margin/VBox/Columns" unique_id=1090824377]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BoxLabel" type="Label" parent="Panel/Margin/VBox/Columns/BoxCol" unique_id=1295221576]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Parts"
+
+[node name="BoxGrid" type="GridContainer" parent="Panel/Margin/VBox/Columns/BoxCol" unique_id=2043882830]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 4
+
+[node name="JobCol" type="VBoxContainer" parent="Panel/Margin/VBox/Columns" unique_id=1896862321]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="JobHeader" type="Label" parent="Panel/Margin/VBox/Columns/JobCol" unique_id=1734588081]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Build"
+
+[node name="Scroll" type="ScrollContainer" parent="Panel/Margin/VBox/Columns/JobCol" unique_id=66469584]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="RecipeList" type="VBoxContainer" parent="Panel/Margin/VBox/Columns/JobCol/Scroll" unique_id=1901694253]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10

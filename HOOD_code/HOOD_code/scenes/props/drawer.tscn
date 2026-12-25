@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c8fgnkd4ycf5c"]
+
+[ext_resource type="Script" uid="uid://ccxbin4d8txx6" path="res://scripts/props/drawer.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dqcp488dol8l5" path="res://assets/Furniture/ApartmentFurniturePSX/props/sideboard2.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[node name="Drawer" type="StaticBody3D" unique_id=930679557]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+refund_item_id = &"drawer"
+storage_label = "Drawer"
+
+[node name="Model" parent="." unique_id=1900789139 instance=ExtResource("2")]
+
+[node name="Inventory" type="Node" parent="." unique_id=1533884949]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1115843312]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Drawer"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")

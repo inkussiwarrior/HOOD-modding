@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Props/FireEscape/fire_escape_platform.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Props/FireEscape/fire_escape_stair.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_etomk"]
+size = Vector3(4.8, 0.08, 0.73)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t2mnr"]
+size = Vector3(1.3500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_osr4g"]
+size = Vector3(1.6500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tx1io"]
+size = Vector3(4.8, 1, 0.059999943)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_phowr"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2aal6"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62cbr"]
+size = Vector3(1.05, 1, 0.050000012)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4jfma"]
+size = Vector3(0.050000012, 1, 0.59000003)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xj7ow"]
+points = PackedVector3Array(1.9, 0, 0.75, 1.9, 0.08, 0.75, -0.97279996, 3.5, 0.75, -1.04, 3.5, 0.75, -1.04, 3.2, 0.75, 1.9, -0.3, 0.75, 1.9, 0, 1.35, 1.9, 0.08, 1.35, -0.97279996, 3.5, 1.35, -1.04, 3.5, 1.35, -1.04, 3.2, 1.35, 1.9, -0.3, 1.35)
+
+[node name="FireEscapeStorey" type="StaticBody3D" unique_id=221953875]
+editor_description = "Fire escape, storey. Back face on the wall at local z 0, sticks out along +Z (1.4 m); origin = platform floor at the wall. Platform 4.8 m wide; stair (if any) climbs 3.5 m from this platform to the next one's hatch. Built by tools/city_props_builder.gd."
+collision_mask = 0
+metadata/cb_stack_height = 3.5
+
+[node name="Platform" type="MeshInstance3D" parent="." unique_id=274337792]
+visibility_range_end = 150.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("1")
+
+[node name="Stair" type="MeshInstance3D" parent="." unique_id=383606490]
+visibility_range_end = 150.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2")
+
+[node name="Floor" type="CollisionShape3D" parent="." unique_id=1650180379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FloorWest" type="CollisionShape3D" parent="." unique_id=79905570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.725, -0.04, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FloorEast" type="CollisionShape3D" parent="." unique_id=922577536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.575, -0.04, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="RailFront" type="CollisionShape3D" parent="." unique_id=1536960689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="RailEnd" type="CollisionShape3D" parent="." unique_id=78434665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0.5, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="RailEnd2" type="CollisionShape3D" parent="." unique_id=1258730307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0.5, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="HatchGuard" type="CollisionShape3D" parent="." unique_id=565195314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.225, 0.5, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=1975208406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.775, 0.5, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="StairRamp" type="CollisionShape3D" parent="." unique_id=2132899510]
+shape = SubResource("ConvexPolygonShape3D_xj7ow")

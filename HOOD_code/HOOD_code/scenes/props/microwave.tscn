@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://b0qvpovwgd6n4"]
+
+[ext_resource type="Script" uid="uid://b5o6txgvrnmnv" path="res://scripts/props/kitchen/microwave.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://lb0hjpdo3ejo" path="res://assets/Furniture/KITCHEN/microwave.glb" id="2"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.52, 0.32, 0.42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(0.6, 0.4, 0.52)
+
+[node name="Microwave" type="StaticBody3D" unique_id=843228121]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+
+[node name="Model" parent="." unique_id=848296801 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1310330640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Storage" type="Area3D" parent="." unique_id=1450608228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0.16, 0)
+script = ExtResource("3")
+size = Vector3(0.3, 0.26, 0.34)
+open_faces = 2
+entry_margin = 0.28
+wall_thickness = 0.02
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+
+[node name="Interactable" type="Area3D" parent="." unique_id=136942888]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Microwave"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1689518617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0.02)
+shape = SubResource("BoxShape3D_use")

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/items/police_baton.tscn" id="1"]
+
+[node name="PoliceBatonHeld" type="Node3D" unique_id=1420789296]
+editor_description = "First-person police baton (ItemData.hand_scene): the shared police_baton.tscn with the grip at the hand, the tip up, forward and a little left. Sized by the item's hand_scale."
+
+[node name="Model" parent="." unique_id=1496952988 instance=ExtResource("1")]
+transform = Transform3D(0.409852, 0.868243, -0.279598, -0.717242, 0.496139, 0.489296, 0.563547, 0, 0.826084, 0.0629, -0.0537, -0.0869)

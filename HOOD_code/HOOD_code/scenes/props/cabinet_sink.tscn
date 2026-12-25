@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b4k6l2hsn47c" path="res://scripts/props/storage_furniture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bt5e0nkjjt13g" path="res://assets/Furniture/ApartmentFurniturePSX/props/cabinetSink.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[node name="CabinetSink" type="StaticBody3D" unique_id=1512801647]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+front = Vector3(1, 0, 0)
+water_tap = true
+refund_item_id = &"cabinet_sink"
+storage_label = "Sink Cabinet"
+physical = true
+house_loot = &"kitchen"
+
+[node name="Model" parent="." unique_id=1720419724 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5076, -0.05, 0)
+
+[node name="Inventory" type="Node" parent="." unique_id=2054014795]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=650723773]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Sink Cabinet"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="StorageNear" type="Area3D" parent="." unique_id=1272774751]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0064, 0.345, -0.235)
+script = ExtResource("5")
+size = Vector3(0.43, 0.58, 0.72)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("001")
+
+[node name="StorageFar" type="Area3D" parent="." unique_id=534372910]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0064, 0.345, 0.235)
+script = ExtResource("5")
+size = Vector3(0.43, 0.58, 0.72)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("002")

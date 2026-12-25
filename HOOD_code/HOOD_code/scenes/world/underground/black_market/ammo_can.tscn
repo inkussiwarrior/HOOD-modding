@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://resources/world/underground/sw_door.tres" id="1"]
+[ext_resource type="Material" path="res://resources/world/underground/sw_metal.tres" id="2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+material = ExtResource("1")
+size = Vector3(0.3, 0.17, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lid"]
+material = ExtResource("2")
+size = Vector3(0.31, 0.03, 0.15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_band"]
+albedo_color = Color(0.72, 0.6, 0.16, 1)
+roughness = 0.8
+
+[sub_resource type="BoxMesh" id="BoxMesh_band"]
+material = SubResource("StandardMaterial3D_band")
+size = Vector3(0.12, 0.035, 0.142)
+
+[sub_resource type="BoxMesh" id="BoxMesh_handle"]
+material = ExtResource("2")
+size = Vector3(0.12, 0.015, 0.02)
+
+[node name="AmmoCan" type="Node3D" unique_id=1443779444]
+editor_description = "Black market decor: a green steel ammo can (0.31 x 0.2 x 0.15 m), origin on the floor under its middle, long side on X. Script-free, no collision (BuildingInterior decor gets a box at runtime). Stack them in rows on pallets, racks and floors."
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1214462217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.085, 0)
+mesh = SubResource("BoxMesh_body")
+
+[node name="Lid" type="MeshInstance3D" parent="." unique_id=922254457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.185, 0)
+mesh = SubResource("BoxMesh_lid")
+
+[node name="Band" type="MeshInstance3D" parent="." unique_id=1085248839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.11, 0)
+mesh = SubResource("BoxMesh_band")
+
+[node name="Handle" type="MeshInstance3D" parent="." unique_id=1914654184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.207, 0)
+mesh = SubResource("BoxMesh_handle")

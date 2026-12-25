@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://detwp10jw81jg"]
+
+[ext_resource type="Script" uid="uid://bl06t85kv41ik" path="res://scripts/props/drill.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://64iockg6e1ix" path="res://assets/Tools/Drill.glb" id="2"]
+
+[node name="PlacedDrill" type="Node3D" unique_id=1258377469]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=2141223378 instance=ExtResource("2")]
+
+[node name="Exhaust" type="Marker3D" parent="." unique_id=615938153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45058033, 1.2247161, -0.41545346)
+gizmo_extents = 0.12
+
+[node name="Meter" type="Marker3D" parent="." unique_id=22513643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2880998, 0)
+gizmo_extents = 0.12

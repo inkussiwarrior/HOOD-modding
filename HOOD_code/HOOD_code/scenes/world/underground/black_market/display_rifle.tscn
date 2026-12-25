@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/weapons/rifle_model.tscn" id="1"]
+
+[node name="DisplayRifle" type="Node3D" unique_id=1588208733]
+editor_description = "Decor only: the arm-free rifle model (rifle_model.tscn), no script, no pickup. Origin is the gun's middle, barrel +X, grip -Y, flat side facing Z."
+
+[node name="Model" parent="." unique_id=482797998 instance=ExtResource("1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.385, 0.08, -0.15)

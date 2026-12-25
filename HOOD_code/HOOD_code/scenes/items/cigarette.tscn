@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://ctu6bvyqmsfto" path="res://scripts/items/cigarette.gd" id="1"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_stick"]
+top_radius = 0.0036
+bottom_radius = 0.0036
+height = 0.068
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_paper"]
+albedo_color = Color(0.93, 0.88, 0.78, 1)
+roughness = 0.86
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_filter"]
+top_radius = 0.0038
+bottom_radius = 0.0038
+height = 0.016
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_filter"]
+albedo_color = Color(0.82, 0.52, 0.22, 1)
+roughness = 0.78
+
+[sub_resource type="SphereMesh" id="SphereMesh_ember"]
+radius = 0.0042
+height = 0.0084
+radial_segments = 8
+rings = 4
+
+[sub_resource type="StandardMaterial3D" id="Mat_ember"]
+albedo_color = Color(1, 0.38, 0.08, 1)
+emission_enabled = true
+emission = Color(1, 0.32, 0.04, 1)
+emission_energy_multiplier = 2.4
+
+[node name="Cigarette" type="Node3D" unique_id=1557230471]
+script = ExtResource("1")
+
+[node name="Stick" type="MeshInstance3D" parent="." unique_id=269877978]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -0.026)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_stick")
+surface_material_override/0 = SubResource("Mat_paper")
+
+[node name="Filter" type="MeshInstance3D" parent="." unique_id=31507872]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.016)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_filter")
+surface_material_override/0 = SubResource("Mat_filter")
+
+[node name="Ember" type="MeshInstance3D" parent="." unique_id=722618431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06)
+visible = false
+cast_shadow = 0
+mesh = SubResource("SphereMesh_ember")
+surface_material_override/0 = SubResource("Mat_ember")
+
+[node name="Tip" type="Marker3D" parent="." unique_id=1605329890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06)
+gizmo_extents = 0.04

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://uhuoo1x3223f" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/doorWood3.glb" id="2"]
+
+[node name="HarbourStreetDoor" type="Node3D" unique_id=1403827474]
+script = ExtResource("1")
+display_name = "Harbour Door"
+start_locked = true
+panel_names = PackedStringArray("doorWood3_002")
+strip_leaf_handle = true
+whole_leaf_e = true
+lockpick_only = true
+
+[node name="Model" parent="." unique_id=450883233 instance=ExtResource("2")]

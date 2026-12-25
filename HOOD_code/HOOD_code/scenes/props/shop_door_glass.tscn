@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b7f5pbtvrc6v3" path="res://assets/Furniture/GasStation/door_shop.glb" id="2"]
+
+[node name="ShopDoorGlass" type="Node3D" unique_id=857185622]
+script = ExtResource("1")
+display_name = "Glass Door"
+panel_names = PackedStringArray("door_shop_l")
+strip_leaf_handle = true
+whole_leaf_e = true
+pair_path = NodePath("RightLeaf")
+latch_names = PackedStringArray()
+
+[node name="Model" parent="." unique_id=387750114 instance=ExtResource("2")]
+
+[node name="RightLeaf" type="Node3D" parent="." unique_id=589083958]
+script = ExtResource("1")
+display_name = "Glass Door"
+model_path = NodePath("../Model")
+panel_names = PackedStringArray("door_shop_r")
+strip_leaf_handle = true
+whole_leaf_e = true
+pair_path = NodePath("..")
+latch_names = PackedStringArray()

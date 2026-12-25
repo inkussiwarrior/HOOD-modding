@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://jcgbo085spw4" path="res://scripts/props/irrigation/water_pump.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dto0ewran8y50" path="res://assets/Props/Irrigation/Water_Pump.glb" id="2"]
+[ext_resource type="Script" uid="uid://doypwqxg43ohk" path="res://scripts/props/circuit_node.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape_body"]
+size = Vector3(1.246, 0.861, 0.665)
+
+[node name="WaterPump" type="StaticBody3D" unique_id=2101632264]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=281481314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4305, 0)
+shape = SubResource("BoxShape_body")
+
+[node name="Model" parent="." unique_id=1539306020 instance=ExtResource("2")]
+
+[node name="PowerInlet" type="StaticBody3D" parent="." unique_id=1855034411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2002, 0.112, 0.3003)
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("3")
+kind = &"load"
+port_count = 1
+item_id = &"water_pump"
+port_path = NodePath("../Model/CableEnd")
+world_fixture = true
+
+[node name="WaterPort" type="StaticBody3D" parent="." unique_id=351173303]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("3")
+kind = &"water"
+item_id = &"water_pump"
+port_height = 0.8624
+port_path = NodePath("../Model/Outlet")
+world_fixture = true
+water_source = true
+
+[node name="Shape" type="CollisionShape3D" parent="WaterPort" unique_id=1265721328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4305, 0)
+shape = SubResource("BoxShape_body")

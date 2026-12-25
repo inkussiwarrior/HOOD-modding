@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c6icvyssp5aj4"]
+
+[ext_resource type="Script" uid="uid://duo27d0icnfwr" path="res://scripts/props/couch.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cai1juexuc0eq" path="res://assets/Furniture/OFFICE/couches/couch_blue.glb" id="2"]
+
+[node name="Couch" type="StaticBody3D" unique_id=20690477]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+
+[node name="Model" parent="." unique_id=1063112534 instance=ExtResource("2")]
+
+[node name="SitPoints" type="Node3D" parent="." unique_id=1344752936]
+
+[node name="Sit_0" type="Marker3D" parent="SitPoints" unique_id=2016054315]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.348, 0.62638474, 0.22044708)
+gizmo_extents = 0.28
+
+[node name="Sit_1" type="Marker3D" parent="SitPoints" unique_id=1585002642]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.348, 0.62638474, 0.22044708)
+gizmo_extents = 0.28
+
+[node name="Stand" type="Marker3D" parent="SitPoints" unique_id=2071948549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.097)
+gizmo_extents = 0.18

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cs2o6mocfpxg8" path="res://scripts/props/switch_prop.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cyvdgjpyeein1" path="res://assets/Furniture/ApartmentFurniturePSX/props/radio.glb" id="2"]
+
+[node name="Radio" type="StaticBody3D" unique_id=585355455]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"radio"
+furniture_name = "Radio"
+light_color = Color(0.55, 0.9, 0.62, 1)
+light_energy = 0.55
+light_range = 1.6
+light_height_ratio = 0.62
+starts_on = false
+plays_music = true
+
+[node name="Model" parent="." unique_id=237675613 instance=ExtResource("2")]

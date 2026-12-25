@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://4sx144hofvor" path="res://assets/Furniture/CASINO/Casino_Chair1.glb" id="1"]
+
+[node name="CasinoChairModel" type="Node3D" unique_id=1730512101]
+editor_description = "Casino_Chair1.glb turned 90 degrees clockwise (seen from above): the Blender export faces -X, this faces -Z (backrest on +Z), the way a seat marker's sitter faces. Use this scene, not the GLB, for casino chairs."
+
+[node name="Casino_Chair1" parent="." unique_id=1730512102 instance=ExtResource("1")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)

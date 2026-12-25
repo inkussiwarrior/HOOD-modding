@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://jqmda5v3y61l"]
+
+[ext_resource type="Script" uid="uid://burfnor1e10vi" path="res://scripts/stores/store_shelf.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dik6r88f4phua" path="res://assets/Furniture/KITCHEN/Fridge_Drinks.glb" id="2"]
+[ext_resource type="Script" uid="uid://b85nwk8fkkh7c" path="res://scripts/stores/shelf_socket.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="Shape_back"]
+size = Vector3(1.5, 2.29, 0.46050292)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4nh4g"]
+size = Vector3(1.5, 0.34984374, 0.91762936)
+
+[sub_resource type="BoxShape3D" id="Shape_board"]
+size = Vector3(1.4, 0.022, 0.63)
+
+[node name="DrinksFridge" type="Node3D" unique_id=1499487044]
+script = ExtResource("1")
+model = ExtResource("2")
+items = [&"energy_drink", &"soda_can", &"orangus_can", &"zbrite", &"water_bottle"]
+kit_item = &"store_drinks_fridge"
+board_heights = PackedFloat32Array(0.507, 0.902, 1.322, 1.741)
+width = 1.4
+depth = 0.6
+
+[node name="Sockets" type="Node3D" parent="." unique_id=1106037412]
+
+[node name="Socket0" type="Marker3D" parent="Sockets" unique_id=640788427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.467, 1.741, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"energy_drink"
+fit_size = Vector3(0.44, 0.3, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket1" type="Marker3D" parent="Sockets" unique_id=1396760381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.741, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"energy_drink"
+fit_size = Vector3(0.44, 0.3, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket2" type="Marker3D" parent="Sockets" unique_id=1447973617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.467, 1.741, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"zbrite"
+fit_size = Vector3(0.44, 0.3, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket3" type="Marker3D" parent="Sockets" unique_id=1320248146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.467, 1.322, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"soda_can"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket4" type="Marker3D" parent="Sockets" unique_id=1618797032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.322, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"soda_can"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket5" type="Marker3D" parent="Sockets" unique_id=1609440946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.467, 1.322, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"orangus_can"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket6" type="Marker3D" parent="Sockets" unique_id=779521949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.467, 0.902, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"orangus_can"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket7" type="Marker3D" parent="Sockets" unique_id=951877998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.902, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"zbrite"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket8" type="Marker3D" parent="Sockets" unique_id=2835539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.467, 0.902, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"soda_can"
+fit_size = Vector3(0.44, 0.38, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket9" type="Marker3D" parent="Sockets" unique_id=1976295501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.467, 0.507, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"water_bottle"
+fit_size = Vector3(0.44, 0.36, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket10" type="Marker3D" parent="Sockets" unique_id=529993596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.507, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"water_bottle"
+fit_size = Vector3(0.44, 0.36, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Socket11" type="Marker3D" parent="Sockets" unique_id=1098937574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.467, 0.507, 0.03)
+gizmo_extents = 0.1
+script = ExtResource("3")
+item = &"water_bottle"
+fit_size = Vector3(0.44, 0.36, 0.58)
+pack_max = Vector3i(4, 1, 5)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1910508228]
+collision_mask = 0
+
+[node name="Body" type="CollisionShape3D" parent="Body" unique_id=1199678307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.26, -0.18974853)
+shape = SubResource("Shape_back")
+
+[node name="Body2" type="CollisionShape3D" parent="Body" unique_id=1709733749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28992188, 0.03881471)
+shape = SubResource("BoxShape3D_4nh4g")
+
+[node name="Board1" type="CollisionShape3D" parent="Body" unique_id=1450806428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.891, 0.033)
+shape = SubResource("Shape_board")
+
+[node name="Board2" type="CollisionShape3D" parent="Body" unique_id=1407011813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.311, 0.033)
+shape = SubResource("Shape_board")
+
+[node name="Board3" type="CollisionShape3D" parent="Body" unique_id=67334100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.73, 0.033)
+shape = SubResource("Shape_board")

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b7odk33hyb3tw" path="res://assets/Furniture/ApartmentFurniturePSX/props/table2.glb" id="2"]
+
+[node name="Table2" type="StaticBody3D" unique_id=389125810]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"table_2"
+furniture_name = "Long Table"
+
+[node name="Model" parent="." unique_id=938012738 instance=ExtResource("2")]

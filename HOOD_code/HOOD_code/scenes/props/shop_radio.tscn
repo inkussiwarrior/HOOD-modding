@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/props/radio.tscn" id="1"]
+
+[node name="ShopRadio" unique_id=1785484058 instance=ExtResource("1")]
+editor_description = "The radio prop as shops dress it: on from the start and heard through the shop and out by the door (music_range = RadioSpeaker.SHOP_RANGE). One per business interior, on a counter, desk or shelf; players switch it like any radio. No glow light (light_energy 0), so it never costs a shop a light off its 8-light budget."
+light_energy = 0.0
+starts_on = true
+music_range = 24.0

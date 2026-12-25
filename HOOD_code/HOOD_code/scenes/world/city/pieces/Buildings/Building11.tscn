@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bfdpfy0v23gg" path="res://assets/Buildings/Buildings_Urban/Building11.glb" id="1"]
+
+[node name="Building11" type="Node3D" unique_id=1223074640]
+
+[node name="Model" parent="." unique_id=608647376 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.824946e-07, 0)

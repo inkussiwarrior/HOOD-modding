@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://jsuh72uyr8se" path="res://scripts/props/cash_safe.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://caqy4m8a26ank" path="res://assets/Furniture/CASINO/Safe.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="Box_body"]
+size = Vector3(0.82, 1.09, 0.8)
+
+[sub_resource type="BoxMesh" id="Mesh_shelf"]
+size = Vector3(0.65, 0.02, 0.6)
+
+[sub_resource type="BoxShape3D" id="Box_use"]
+size = Vector3(0.9, 1.12, 0.9)
+
+[node name="CashSafe" type="StaticBody3D" unique_id=1852704272]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+refund_item_id = &"cash_safe"
+storage_label = "Safe"
+house_loot = &""
+
+[node name="Model" parent="." unique_id=1572659978 instance=ExtResource("2")]
+editor_description = "Safe.glb is centred on its origin with the door on its -X: turned so the door faces +Z, lifted half its height so it stands on the scene origin."
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.5434, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=729367154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5434, 0)
+shape = SubResource("Box_body")
+
+[node name="Shelf1" type="MeshInstance3D" parent="." unique_id=2114611226]
+editor_description = "Cash stacks stand on the safe floor and on every Shelf* plate (CashSafe.stack_spots)."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, -0.004)
+mesh = SubResource("Mesh_shelf")
+
+[node name="Shelf2" type="MeshInstance3D" parent="." unique_id=1238700255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69, -0.004)
+mesh = SubResource("Mesh_shelf")
+
+[node name="Inventory" type="Node" parent="." unique_id=2057124214]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1135932443]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Safe"
+verb = "Open"
+opens_window = &"inventory"
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=178953380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5434, 0.03)
+shape = SubResource("Box_use")

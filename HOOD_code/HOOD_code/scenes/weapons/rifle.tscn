@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cx826ywptdisq" path="res://scripts/weapons/held_pistol.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/rifle_model.tscn" id="2"]
+
+[node name="Rifle" type="Node3D" unique_id=420436070]
+transform = Transform3D(-0.9833227, -0.1036618, -0.14943507, -0.103955805, 0.9945647, -0.005863555, 0.14923066, 0.009768888, -0.9887542, 0.0084498115, 0.018830452, 0.31494805)
+script = ExtResource("1")
+albedo_path = "res://assets/FirstPersonAnims/Rifle/textures/Rifle_01_Albedo.png"
+flash_scale = 1.35
+
+[node name="Model" parent="." unique_id=969400625 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.153, 0.089, -0.29)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1456613693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.088, 0.5)
+gizmo_extents = 0.08

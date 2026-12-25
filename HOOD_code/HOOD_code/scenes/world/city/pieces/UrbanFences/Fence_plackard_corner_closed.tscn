@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/Fences/Fences/Meshes/plackard_corner_closed.res" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xk8sp"]
+size = Vector3(0.20000005, 2.5, 0.20000005)
+
+[node name="Fence_plackard_corner_closed" type="StaticBody3D" unique_id=270029445]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1544863092]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=294034080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+shape = SubResource("BoxShape3D_xk8sp")

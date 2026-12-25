@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cxu3xmfgs5ohm" path="res://scripts/props/clothing_shop_display.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ruhayydyejcn" path="res://assets/Clothing/Body/SuitJacketNavy.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://bc6mneoc5n4ww" path="res://assets/Clothing/Pants/SuitPantsNavy.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://d4cuuqffjexbe" path="res://assets/Clothing/Boots/DressShoesBlack.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://dujga5652t8cn" path="res://assets/Clothing/Gloves/LeatherBlack.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://bju8f86o3iswi" path="res://assets/Clothing/Hats/Fedora.glb" id="6"]
+[ext_resource type="ArrayMesh" path="res://assets/Props/ClothingShop/display_plinth.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://cr2c75cayhaog" path="res://assets/Characters/BaseCharacterPSX.glb" id="8"]
+[ext_resource type="Material" path="res://assets/Props/ClothingShop/materials/mannequin.tres" id="9"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0k8gk"]
+radius = 0.42
+
+[node name="Mannequin" type="Node3D" unique_id=697729371]
+script = ExtResource("1")
+pieces = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")]
+layout = 1
+
+[node name="Plinth" type="MeshInstance3D" parent="." unique_id=1288873443]
+mesh = ExtResource("7")
+
+[node name="Figure" parent="." unique_id=611141377 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+
+[node name="BaseCharacter" parent="Figure/Armature/Skeleton3D" parent_id_path=PackedInt32Array(611141377, 1516856875) index="0" unique_id=1440115389]
+material_override = ExtResource("9")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1587706779]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1224140945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CylinderShape3D_0k8gk")
+
+[editable path="Figure"]

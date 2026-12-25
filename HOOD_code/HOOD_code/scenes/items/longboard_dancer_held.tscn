@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://ihmc7m2rhlo5" path="res://assets/items/Skateboard/Boards/Longboard_Dancer.glb" id="1"]
+
+[node name="LongboardDancerHeld" type="Node3D" unique_id=841981702]
+
+[node name="Model" parent="." unique_id=575299567 instance=ExtResource("1")]
+transform = Transform3D(0.86538, -0.434966, 0.248844, -0.276356, 0, 0.961055, -0.418026, -0.900447, -0.120205, 0.05, -0.18, 0)

@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://uqm07stxgnqo" path="res://scripts/props/printer_table.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b7odk33hyb3tw" path="res://assets/Furniture/ApartmentFurniturePSX/props/table2.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_table"]
+size = Vector3(1.93, 0.832, 1.27)
+
+[node name="PrinterTable" type="StaticBody3D" unique_id=1754566336]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1468406168 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=793149716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.416, 0)
+shape = SubResource("BoxShape3D_table")
+
+[node name="KitSpot" type="Marker3D" parent="." unique_id=371617711]
+editor_description = "Where Zakaria sets down the rack, splitter and wires when the talker's bag is full (PrinterTable.server_set_down). Items go one after the other along +X, each on what is under it: a printer lying here, else the table top."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.832, -0.27)
+gizmo_extents = 0.15
+
+[node name="Sockets" type="Node3D" parent="." unique_id=2084486646]
+editor_description = "One Marker3D per printer. Origin = where the printer's bottom rests, -Z/+Z = its long side. Slots fill top to bottom of this list: table top first, stacked ones after."
+
+[node name="PrinterSlot1" type="Marker3D" parent="Sockets" unique_id=1856295703]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.832, -0.27)
+gizmo_extents = 0.3
+
+[node name="PrinterSlot2" type="Marker3D" parent="Sockets" unique_id=729727126]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.832, 0.27)
+gizmo_extents = 0.3
+
+[node name="PrinterSlot3Stacked" type="Marker3D" parent="Sockets" unique_id=763258301]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 1.2, -0.27)
+gizmo_extents = 0.3
+
+[node name="PrinterSlot4Stacked" type="Marker3D" parent="Sockets" unique_id=71509058]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 1.2, 0.27)
+gizmo_extents = 0.3

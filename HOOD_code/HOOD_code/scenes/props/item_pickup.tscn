@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://tl3huh3q8t8f" path="res://scripts/props/item_pickup.gd" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pickup"]
+size = Vector3(0.16, 0.16, 0.16)
+
+[node name="ItemPickup" type="RigidBody3D" unique_id=964302825]
+collision_layer = 64
+collision_mask = 83
+mass = 0.6
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1311066687]
+shape = SubResource("BoxShape3D_pickup")

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dywxnoacoeqei" path="res://scripts/weapons/rifle_viewmodel.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c1r8cr2ru05yb" path="res://assets/FirstPersonAnims/Rifle/Base_Rifle.glb" id="2"]
+
+[node name="RifleView" type="Node3D" unique_id=659798967]
+script = ExtResource("1")
+flash_scale = 1.35
+
+[node name="Model" parent="." unique_id=1602236019 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=814962394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.153, 0, -0.81)
+gizmo_extents = 0.08

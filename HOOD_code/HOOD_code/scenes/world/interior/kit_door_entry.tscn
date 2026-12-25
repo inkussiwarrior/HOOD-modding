@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://3ujmvq8x6lyi" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/doorWood2.glb" id="2"]
+
+[node name="KitDoorEntry" type="Node3D" unique_id=200696607]
+script = ExtResource("1")
+panel_names = PackedStringArray("doorWood2_001")
+strip_leaf_handle = true
+whole_leaf_e = true
+
+[node name="Model" parent="." unique_id=1835605990 instance=ExtResource("2")]

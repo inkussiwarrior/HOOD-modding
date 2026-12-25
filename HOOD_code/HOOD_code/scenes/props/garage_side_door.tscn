@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ckpyjenbpvcc6" path="res://assets/Buildings/Interactibles_Doors.blend" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_frame"]
+albedo_color = Color(0.16, 0.17, 0.18, 1)
+metallic = 0.6
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="Mesh_post"]
+material = SubResource("Mat_frame")
+size = Vector3(0.3, 2.7, 0.22)
+
+[sub_resource type="BoxMesh" id="Mesh_head"]
+material = SubResource("Mat_frame")
+size = Vector3(1.84, 0.26, 0.22)
+
+[sub_resource type="BoxShape3D" id="Shape_post"]
+size = Vector3(0.3, 2.7, 0.22)
+
+[sub_resource type="BoxShape3D" id="Shape_head"]
+size = Vector3(1.84, 0.26, 0.22)
+
+[node name="GarageSideDoor" type="Node3D" unique_id=849419319]
+script = ExtResource("1")
+display_name = "Side Door"
+panel_names = PackedStringArray("basedoor_apt")
+handle_height = 1.22
+whole_leaf_e = true
+
+[node name="Model" parent="." unique_id=1358120127 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, 0)
+
+[node name="Frame" type="StaticBody3D" parent="." unique_id=1467545971]
+collision_mask = 0
+
+[node name="PostLeft" type="MeshInstance3D" parent="Frame" unique_id=234469512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77, 1.35, 0)
+mesh = SubResource("Mesh_post")
+
+[node name="PostRight" type="MeshInstance3D" parent="Frame" unique_id=877710792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.77, 1.35, 0)
+mesh = SubResource("Mesh_post")
+
+[node name="Head" type="MeshInstance3D" parent="Frame" unique_id=1801024470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.57, 0)
+mesh = SubResource("Mesh_head")
+
+[node name="PostLeftShape" type="CollisionShape3D" parent="Frame" unique_id=1246322001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77, 1.35, 0)
+shape = SubResource("Shape_post")
+
+[node name="PostRightShape" type="CollisionShape3D" parent="Frame" unique_id=292507629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.77, 1.35, 0)
+shape = SubResource("Shape_post")
+
+[node name="HeadShape" type="CollisionShape3D" parent="Frame" unique_id=1661806233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.57, 0)
+shape = SubResource("Shape_head")

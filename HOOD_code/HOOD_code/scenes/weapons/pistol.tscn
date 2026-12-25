@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ce3u1tivpva34"]
+
+[ext_resource type="Script" uid="uid://cx826ywptdisq" path="res://scripts/weapons/held_pistol.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cyamv6xk7hnq2" path="res://assets/Weapons/Pistol.glb" id="2"]
+
+[node name="Pistol" type="Node3D" unique_id=368122728]
+transform = Transform3D(-0.9833227, -0.1036618, -0.14943507, -0.103955805, 0.9945647, -0.005863555, 0.14923066, 0.009768888, -0.9887542, 0.0084498115, 0.018830452, 0.31494805)
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=298318769 instance=ExtResource("2")]
+transform = Transform3D(-4.3711387e-10, 0, -0.01, 0, 0.01, 0, 0.01, 0, -4.3711387e-10, 0, 0, 0)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1787699990]
+transform = Transform3D(1, 4.656613e-09, 0, -3.7252903e-09, 1.0000004, 2.9802322e-08, 4.4703484e-08, 0, 1.0000004, 0.00031288736, 0.12108235, 0.19075036)
+gizmo_extents = 0.08

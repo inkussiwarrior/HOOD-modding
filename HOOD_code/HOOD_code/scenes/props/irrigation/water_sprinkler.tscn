@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cxeogdso3iky1" path="res://scripts/props/irrigation/water_sprinkler.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d2itxt81mvol2" path="res://assets/Props/Irrigation/Sprinkler_Frame.glb" id="2"]
+[ext_resource type="Script" uid="uid://doypwqxg43ohk" path="res://scripts/props/circuit_node.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape_bar_x"]
+size = Vector3(0.865, 0.025, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape_bar_z"]
+size = Vector3(0.025, 0.025, 0.815)
+
+[sub_resource type="BoxShape3D" id="BoxShape_post"]
+size = Vector3(0.025, 0.16, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape_inlet"]
+size = Vector3(0.045, 0.045, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_x"]
+size = Vector3(0.9, 0.065, 0.065)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_z"]
+size = Vector3(0.065, 0.065, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_post"]
+size = Vector3(0.065, 0.25, 0.065)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_head_x"]
+size = Vector3(0.22, 0.21, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_head_z"]
+size = Vector3(0.07, 0.21, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use_inlet"]
+size = Vector3(0.1, 0.1, 0.24)
+
+[node name="WaterSprinkler" type="StaticBody3D" unique_id=1655212172]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1887437961 instance=ExtResource("2")]
+
+[node name="TopFront" type="CollisionShape3D" parent="." unique_id=2120685862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.185, -0.42)
+shape = SubResource("BoxShape_bar_x")
+
+[node name="TopBack" type="CollisionShape3D" parent="." unique_id=781698065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.185, 0.42)
+shape = SubResource("BoxShape_bar_x")
+
+[node name="TopLeft" type="CollisionShape3D" parent="." unique_id=596795180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.185, 0)
+shape = SubResource("BoxShape_bar_z")
+
+[node name="TopRight" type="CollisionShape3D" parent="." unique_id=661852746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.185, 0)
+shape = SubResource("BoxShape_bar_z")
+
+[node name="BottomFront" type="CollisionShape3D" parent="." unique_id=2045007010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.42)
+shape = SubResource("BoxShape_bar_x")
+
+[node name="BottomBack" type="CollisionShape3D" parent="." unique_id=1284920534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42)
+shape = SubResource("BoxShape_bar_x")
+
+[node name="BottomLeft" type="CollisionShape3D" parent="." unique_id=232724761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0, 0)
+shape = SubResource("BoxShape_bar_z")
+
+[node name="BottomRight" type="CollisionShape3D" parent="." unique_id=729740486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0, 0)
+shape = SubResource("BoxShape_bar_z")
+
+[node name="PostFL" type="CollisionShape3D" parent="." unique_id=96828383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.0925, -0.42)
+shape = SubResource("BoxShape_post")
+
+[node name="PostFR" type="CollisionShape3D" parent="." unique_id=861837493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.0925, -0.42)
+shape = SubResource("BoxShape_post")
+
+[node name="PostBL" type="CollisionShape3D" parent="." unique_id=118920546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.0925, 0.42)
+shape = SubResource("BoxShape_post")
+
+[node name="PostBR" type="CollisionShape3D" parent="." unique_id=323608346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.0925, 0.42)
+shape = SubResource("BoxShape_post")
+
+[node name="WaterPort" type="StaticBody3D" parent="." unique_id=51639173]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("3")
+kind = &"water"
+item_id = &"water_sprinkler"
+port_height = 0.185
+port_path = NodePath("../Model/PipeInlet")
+world_fixture = true
+
+[node name="Shape" type="CollisionShape3D" parent="WaterPort" unique_id=538897398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.185, 0.51)
+shape = SubResource("BoxShape_inlet")
+
+[node name="Interactable" type="Area3D" parent="WaterPort" unique_id=1890546497]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+interact_priority = 1
+
+[node name="TopFront" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1328250246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.185, -0.42)
+shape = SubResource("BoxShape_use_x")
+
+[node name="TopBack" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=309282470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.185, 0.42)
+shape = SubResource("BoxShape_use_x")
+
+[node name="TopLeft" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=724935703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.185, 0)
+shape = SubResource("BoxShape_use_z")
+
+[node name="TopRight" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1292357886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.185, 0)
+shape = SubResource("BoxShape_use_z")
+
+[node name="BottomFront" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1627272394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.42)
+shape = SubResource("BoxShape_use_x")
+
+[node name="BottomBack" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=910360751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42)
+shape = SubResource("BoxShape_use_x")
+
+[node name="BottomLeft" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1364666954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0, 0)
+shape = SubResource("BoxShape_use_z")
+
+[node name="BottomRight" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1228481716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0, 0)
+shape = SubResource("BoxShape_use_z")
+
+[node name="PostFL" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=937876482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.0925, -0.42)
+shape = SubResource("BoxShape_use_post")
+
+[node name="PostFR" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=352746316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.0925, -0.42)
+shape = SubResource("BoxShape_use_post")
+
+[node name="PostBL" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1287091021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.0925, 0.42)
+shape = SubResource("BoxShape_use_post")
+
+[node name="PostBR" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=507667592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.0925, 0.42)
+shape = SubResource("BoxShape_use_post")
+
+[node name="HeadRight" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=43713549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.339, 0.07, 0)
+shape = SubResource("BoxShape_use_head_x")
+
+[node name="HeadLeft" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1446559243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.339, 0.07, 0)
+shape = SubResource("BoxShape_use_head_x")
+
+[node name="HeadBack" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=914783023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0.339)
+shape = SubResource("BoxShape_use_head_z")
+
+[node name="HeadFront" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1134554626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, -0.339)
+shape = SubResource("BoxShape_use_head_z")
+
+[node name="Inlet" type="CollisionShape3D" parent="WaterPort/Interactable" unique_id=1898347349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.185, 0.53)
+shape = SubResource("BoxShape_use_inlet")

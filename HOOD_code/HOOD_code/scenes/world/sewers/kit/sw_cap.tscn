@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_wall.tscn" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a33on"]
+size = Vector3(4, 4, 0.2)
+
+[node name="Cap" type="StaticBody3D" unique_id=1413618482]
+editor_description = "Seals a sewer chunk opening (child of its Conn marker, inside = +Z). The City Builder hides it and drops it from physics (process_mode disabled) when a chunk joins the opening."
+collision_mask = 0
+
+[node name="Wall" parent="." unique_id=2145678557 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 1.91)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1999140686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.11)
+shape = SubResource("BoxShape3D_a33on")

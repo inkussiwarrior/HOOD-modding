@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cp24gyglbnqy1" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/ceilingPlaster.glb" id="1"]
+[ext_resource type="Material" path="res://resources/world/underground/casino/casino_ceiling.tres" id="2"]
+
+[node name="ceilingPlaster" unique_id=489344159 instance=ExtResource("1")]
+
+[node name="ceilingPlaster" parent="." index="0" unique_id=1843932740]
+surface_material_override/0 = ExtResource("2")

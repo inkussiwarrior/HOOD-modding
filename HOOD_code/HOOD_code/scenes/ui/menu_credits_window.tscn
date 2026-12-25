@@ -1,0 +1,89 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cyukxhjawwi1p" path="res://scripts/ui/menu_credits_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="MenuCreditsWindow" type="Control" unique_id=386290438]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"menu_credits"
+exclusive = false
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1378458099]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1113192386]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -300.0
+offset_right = 310.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=133180900]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=1593166120]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CreditsTitle" type="Label" parent="Panel/Margin/VBox" unique_id=1948895515]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 24
+text = "CREDITS"
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="Panel/Margin/VBox" unique_id=171114725]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Room" type="MarginContainer" parent="Panel/Margin/VBox/Scroll" unique_id=1860039309]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 8
+
+[node name="Body" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Room" unique_id=1487266830]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CreditLine" type="Label" parent="Panel/Margin/VBox/Scroll/Room/Body" unique_id=686719705]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Developed and Designed by AOZ
+Music by Ogi Feel The Beat
+Shaped and Tested by the community :)"
+horizontal_alignment = 1
+
+[node name="BackButton" type="Button" parent="Panel/Margin/VBox" unique_id=217823131]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Back"
+script = ExtResource("2")

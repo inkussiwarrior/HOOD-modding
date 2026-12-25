@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dymji1gh3aguc" path="res://assets/Buildings/Buildings_Urban/Advert_Board.glb" id="1"]
+
+[node name="AdvertBoard" type="Node3D" unique_id=2096339777]
+
+[node name="Model" parent="." unique_id=221773198 instance=ExtResource("1")]

@@ -1,0 +1,495 @@
+[gd_scene format=3 uid="uid://bh7kraw6k0ndi"]
+
+[ext_resource type="Script" uid="uid://7rpvpx42auao" path="res://scripts/world/interior/building_interior.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/ContrabandOffice.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/ContrabandOffice_2.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Contraband_Facility.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Glass.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Industrial02_4.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Industrial_Floor.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/MetalFence01_15.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/MetalFence01_16.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Plane_19.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Plane_20.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Racks.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/STREET_WIRE.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Stairs_001.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/StoreContainer_6.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/Interiors/Vert.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://chedujk27d0wj" path="res://scenes/props/money_printer_rack_large.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://cgkylbb3cb4v6" path="res://assets/Furniture/ApartmentFurniturePSX/props/table.glb" id="18"]
+[ext_resource type="PackedScene" uid="uid://brh0w4pjlomxk" path="res://scenes/props/chair_3.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://b1ugxa4gkf024" path="res://assets/Furniture/ApartmentFurniturePSX/props/pallet.glb" id="20"]
+[ext_resource type="PackedScene" uid="uid://jw0pergtcmhx" path="res://assets/Buildings/Physics_Props/prop_cardboard_box.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://c1fkw3wx6fq4q" path="res://assets/Buildings/Physics_Props/prop_barrel.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://drltbwjjgfqsr" path="res://assets/Buildings/Physics_Props/prop_barrel02.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://5orbyxgmgq1t" path="res://scenes/world/city/pieces/Buildings/StoreContainer.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://jrgw83ebud4o" path="res://scenes/props/metal_door.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://diqhx3kha003t" path="res://assets/Furniture/OFFICE/desks/desk1_weathered.glb" id="26"]
+[ext_resource type="PackedScene" uid="uid://dr8g5qrpg6nin" path="res://scenes/props/conference_chair.tscn" id="27"]
+[ext_resource type="PackedScene" path="res://scenes/props/money_printer_small.tscn" id="28"]
+[ext_resource type="PackedScene" path="res://scenes/props/money_printer_medium.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://dxb2id1hxdnsr" path="res://scenes/props/industrial_door.tscn" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/props/bank_safe.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://scenes/props/table_2.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://gpo5sxgxofr2" path="res://assets/items/Money_Bag.glb" id="33"]
+[ext_resource type="PackedScene" path="res://assets/Buildings/Physics_Props/prop_trash_bag_psx.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://dxl3pcxhs2det" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle2.glb" id="35"]
+[ext_resource type="PackedScene" uid="uid://dqgay5gg8eh1s" path="res://assets/Furniture/ApartmentFurniturePSX/props/paperBag.glb" id="36"]
+[ext_resource type="PackedScene" uid="uid://35covd4ggro1" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle1.glb" id="37"]
+[ext_resource type="PackedScene" uid="uid://bxem64cx2gfg4" path="res://assets/Furniture/OFFICE/computers/computer_monitor.glb" id="38"]
+[ext_resource type="PackedScene" uid="uid://brgdo4bt33t2t" path="res://assets/Furniture/OFFICE/computers/computer_keyboard.glb" id="39"]
+[ext_resource type="Script" uid="uid://dbueks5wbuog7" path="res://scripts/world/heist_site.gd" id="40"]
+[ext_resource type="PackedScene" path="res://scenes/props/money_stack.tscn" id="41"]
+[ext_resource type="PackedScene" path="res://scenes/npc/npc_stationary_group.tscn" id="42"]
+[ext_resource type="PackedScene" path="res://scenes/npc/npc_group_point.tscn" id="43"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yaavt"]
+size = Vector3(1.6726952, 0.72033787, 1.0959036)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1pvfi"]
+size = Vector3(1.6726952, 0.72033787, 1.0959036)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iumn1"]
+size = Vector3(1.6726952, 0.72033787, 1.0959036)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ev8mw"]
+size = Vector3(2.2051916, 0.89111036, 1.0917884)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5lcoq"]
+size = Vector3(2.2051916, 0.89111036, 1.0917884)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_18ome"]
+size = Vector3(14.95, 10, 47)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_strong"]
+size = Vector3(6, 4.8, 5.6)
+
+[node name="HarbourWarehouse" type="Node3D" unique_id=139538741]
+script = ExtResource("1")
+interior_min = Vector3(-8, -0.3, -4.2)
+interior_max = Vector3(8.5, 16.5, 47.8)
+shell_doors = false
+fixture_piece = "props/ceilingLight3"
+light_color = Color(1, 0.74, 0.5, 1)
+light_energy = 0.65
+light_fade_distance = 15.0
+finish_tint = Color(0.46, 0.43, 0.42, 1)
+view_distance = 40.0
+walkable_clutter = true
+occupancy = 0.0
+activation_distance = 30.0
+
+[node name="Shell" type="Node3D" parent="." unique_id=1389837312]
+
+[node name="ContrabandOffice" parent="Shell" unique_id=2096079712 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34817505, 7.746333, 4.8690186)
+
+[node name="ContrabandOffice_001" parent="Shell" unique_id=123702457 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2817383, 8.48877, 1.5432739)
+
+[node name="Contraband_Facility" parent="Shell" unique_id=1845248509 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07133484, 7.275333, 35.700165)
+
+[node name="Glass" parent="Shell" unique_id=1250138678 instance=ExtResource("5")]
+transform = Transform3D(1.9774393, 0, 0, 0, 0, -2.420641, 0, 1, 0, 3.4552002, 9.482933, 6.683655)
+
+[node name="Industrial02_003" parent="Shell" unique_id=672236650 instance=ExtResource("6")]
+transform = Transform3D(0, 0, -0.54845625, 0, 0.5263649, 0, 0.5263649, 0, 0, 8.387604, -0.24402142, 24.425568)
+
+[node name="Industrial_Floor" parent="Shell" unique_id=1538565718 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.837082, 6.7396, 7.619446)
+
+[node name="MetalFence01_029" parent="Shell" unique_id=1362184785 instance=ExtResource("8")]
+transform = Transform3D(5.3644186e-07, 0, -1, 0, 0.45725638, 0, 1, 0, 5.3644186e-07, -3.7099915, 6.835592, 6.8671265)
+
+[node name="MetalFence01_030" parent="Shell" unique_id=987675589 instance=ExtResource("9")]
+transform = Transform3D(-0.99956375, 0, 0.029535443, 0, 0.45725638, 0, -0.029535443, 0, -0.99956375, -3.7099915, 6.835592, 42.691895)
+
+[node name="Plane_013" parent="Shell" unique_id=802057015 instance=ExtResource("10")]
+transform = Transform3D(2.2039566, 0, 0, 0, 0, -1, 0, 1, 0, 2.9167328, 9.5004425, 1.5836182)
+
+[node name="Plane_014" parent="Shell" unique_id=390778000 instance=ExtResource("11")]
+transform = Transform3D(2.2630641, 0, -0.12787421, 0, 1.2710216, 0, 0.22884215, 0, 1.2645727, -1.8592834, -0.037836075, 37.999603)
+
+[node name="Plane_015" parent="Shell" unique_id=1550880688 instance=ExtResource("11")]
+transform = Transform3D(2.2099912, 0, 0.30079564, 0, 1.2710216, 0, -0.5383002, 0, 1.2349163, -1.0339203, -0.037836075, 30.876312)
+
+[node name="Plane_016" parent="Shell" unique_id=951324672 instance=ExtResource("11")]
+transform = Transform3D(2.2655902, 0, -0.11304866, 0, 1.2710216, 0, 0.20231053, 0, 1.2659842, -0.3783722, -0.037836075, 20.819214)
+
+[node name="Plane_017" parent="Shell" unique_id=1886614422 instance=ExtResource("11")]
+transform = Transform3D(2.2655902, 0, -0.11304866, 0, 1.2710216, 0, 0.20231053, 0, 1.2659842, 4.48732, 6.829442, 4.07251)
+
+[node name="Plane_018" parent="Shell" unique_id=1490853225 instance=ExtResource("11")]
+transform = Transform3D(2.2743793, 0, 0.017913632, 0, 1.2710216, 0, -0.032058023, 0, 1.2708954, -0.6835022, 6.829442, 3.9104614)
+
+[node name="Plane_019" parent="Shell" unique_id=158596731 instance=ExtResource("10")]
+transform = Transform3D(0, 1, 0, 0, 0, -1, -2.2039566, 0, 0, -6.756439, 9.948251, 4.28421)
+
+[node name="Racks" parent="Shell" unique_id=98594159 instance=ExtResource("12")]
+transform = Transform3D(0, 3.7065686e-08, -0.621859, -0.621859, 3.7065686e-08, 2.209287e-15, 3.7065686e-08, 0.621859, 3.7065682e-08, -5.437622, 0.30986118, 41.18756)
+
+[node name="STREET_WIRE_015" parent="Shell" unique_id=73472536 instance=ExtResource("13")]
+transform = Transform3D(3.2260388e-07, 0, -1, 0, 1, 0, 0.5412395, 0, 5.9604645e-07, -0.5818939, 7.3308725, 8.619202)
+
+[node name="Stairs_001_001" parent="Shell" unique_id=6503280 instance=ExtResource("14")]
+transform = Transform3D(0.266949, 0, 0, 0, 1, 0, 0, 0, 1, 5.432358, 6.8905916, 6.5704346)
+
+[node name="StoreContainer_075" parent="Shell" unique_id=1113733166 instance=ExtResource("15")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.06414795, 7.398318, 43.300323)
+
+[node name="Vert_001" parent="Shell" unique_id=608344255 instance=ExtResource("16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6081543, -0.100073814, 37.309845)
+
+[node name="Furniture" type="Node3D" parent="." unique_id=1714836552]
+
+[node name="PrinterRack" parent="Furniture" unique_id=1006355554 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 14)
+starter_slots = PackedStringArray("medium", "small", "", "medium", "small", "large")
+
+[node name="PrinterRack2" parent="Furniture" unique_id=412383820 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 16.5)
+starter_slots = PackedStringArray("", "small", "large", "medium", "", "large")
+
+[node name="PrinterRack3" parent="Furniture" unique_id=1251353198 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 21.5)
+starter_slots = PackedStringArray("large", "", "small", "large", "medium", "")
+
+[node name="PrinterRack4" parent="Furniture" unique_id=1021649150 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 24)
+starter_slots = PackedStringArray("", "large", "medium", "small", "", "medium")
+
+[node name="PrinterRack5" parent="Furniture" unique_id=1980502951 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 29)
+starter_slots = PackedStringArray("medium", "", "large", "medium", "small", "")
+
+[node name="PrinterRack6" parent="Furniture" unique_id=1525594949 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 31.5)
+starter_slots = PackedStringArray("medium", "small", "large", "", "small", "large")
+
+[node name="PrinterRack7" parent="Furniture" unique_id=328639204 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 34)
+starter_slots = PackedStringArray("large", "medium", "", "large", "medium", "small")
+
+[node name="PrinterRack8" parent="Furniture" unique_id=1345143694 instance=ExtResource("17")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.05, 0, 36.5)
+starter_slots = PackedStringArray("", "medium", "small", "large", "", "small")
+
+[node name="PackingTable" type="StaticBody3D" parent="Furniture" unique_id=600771203]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.8, 0, 30)
+collision_mask = 0
+
+[node name="Model" parent="Furniture/PackingTable" unique_id=1262653536 instance=ExtResource("18")]
+
+[node name="Shape" type="CollisionShape3D" parent="Furniture/PackingTable" unique_id=1806515137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3841858e-07, 0.36016938, -8.34465e-07)
+shape = SubResource("BoxShape3D_yaavt")
+
+[node name="Chair3" parent="Furniture" unique_id=179244310 instance=ExtResource("19")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9, 0, 30)
+
+[node name="PackingTable2" type="StaticBody3D" parent="Furniture" unique_id=1556509559]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.8, 0, 33.2)
+collision_mask = 0
+
+[node name="Model" parent="Furniture/PackingTable2" unique_id=2002395381 instance=ExtResource("18")]
+
+[node name="Shape" type="CollisionShape3D" parent="Furniture/PackingTable2" unique_id=1637342987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3841858e-07, 0.36016938, -8.34465e-07)
+shape = SubResource("BoxShape3D_1pvfi")
+
+[node name="Chair32" parent="Furniture" unique_id=1508170974 instance=ExtResource("19")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9, 0, 33.2)
+
+[node name="PackingTable3" type="StaticBody3D" parent="Furniture" unique_id=2097688149]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.8, 0, 36.4)
+collision_mask = 0
+
+[node name="Model" parent="Furniture/PackingTable3" unique_id=53974327 instance=ExtResource("18")]
+
+[node name="Shape" type="CollisionShape3D" parent="Furniture/PackingTable3" unique_id=417871290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3841858e-07, 0.36016938, -8.34465e-07)
+shape = SubResource("BoxShape3D_iumn1")
+
+[node name="Chair33" parent="Furniture" unique_id=2039095894 instance=ExtResource("19")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9, 0, 36.4)
+
+[node name="Pallet" parent="Furniture" unique_id=1630480753 instance=ExtResource("20")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, 1, 0, 15)
+
+[node name="Pallet2" parent="Furniture" unique_id=956861445 instance=ExtResource("20")]
+transform = Transform3D(0.9961947, 0, -0.08715574, 0, 1, 0, 0.08715574, 0, 0.9961947, 1, 0.17, 15.1)
+
+[node name="PropCardboardBox" parent="Furniture" unique_id=1792547460 instance=ExtResource("21")]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.9, 0.34, 14.9)
+
+[node name="PropBarrel" parent="Furniture" unique_id=729765947 instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0, 23)
+
+[node name="PropBarrel02" parent="Furniture" unique_id=2117560097 instance=ExtResource("23")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 0, 37.8)
+
+[node name="Crate" parent="Furniture" unique_id=1873610783 instance=ExtResource("24")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 1.4, 1, 21.6)
+
+[node name="CageDoor" parent="Furniture" unique_id=987807959 instance=ExtResource("25")]
+editor_description = "The strongroom door: the drilled metal door in the doorway from the office deck into the small room behind it (doorway x -4.29..-2.28, floor 6.83, head 10.2). Scaled to fill the opening; keeps the CageDoor name so old saves' drill rows still find its DrillSocket."
+transform = Transform3D(0, 0, 1.142045, 0, 0.927, 0, -1.142045, 0, 0, -4.265, 6.84, 1.52)
+display_name = "Vault Door"
+drill_seconds = 60.0
+heist_site_id = &"industrial_warehouse"
+
+[node name="DeckDesk" type="StaticBody3D" parent="Furniture" unique_id=1551028175]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.6, 6.8, 4.6)
+collision_mask = 0
+
+[node name="Model" parent="Furniture/DeckDesk" unique_id=1040414459 instance=ExtResource("26")]
+
+[node name="Shape" type="CollisionShape3D" parent="Furniture/DeckDesk" unique_id=2130983680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44555494, -0.0026407838)
+shape = SubResource("BoxShape3D_ev8mw")
+
+[node name="DeckDesk2" type="StaticBody3D" parent="Furniture" unique_id=492038402]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.8, 6.8, 4.6)
+collision_mask = 0
+
+[node name="Model" parent="Furniture/DeckDesk2" unique_id=629392595 instance=ExtResource("26")]
+
+[node name="Shape" type="CollisionShape3D" parent="Furniture/DeckDesk2" unique_id=1476521011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44555494, -0.0026407838)
+shape = SubResource("BoxShape3D_5lcoq")
+
+[node name="ConferenceChair" parent="Furniture" unique_id=405871716 instance=ExtResource("27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 6.8, 3.5)
+
+[node name="ConferenceChair2" parent="Furniture" unique_id=126923126 instance=ExtResource("27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 6.8, 3.5)
+
+[node name="LoosePrinter_PackingTable" parent="Furniture" unique_id=1116894506 instance=ExtResource("28")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 0.8, 0.72033834, 30)
+
+[node name="LoosePrinter_PackingTable3" parent="Furniture" unique_id=1292969746 instance=ExtResource("29")]
+transform = Transform3D(0.921061, 0, -0.38941833, 0, 1, 0, 0.38941833, 0, 0.921061, 0.8, 0.72033834, 36.4)
+
+[node name="EntranceDoor" parent="Furniture" unique_id=1952099019 instance=ExtResource("30")]
+editor_description = "The loading door: drill-only slide-up door in the 9.45 x 5 m street opening on the east wall (z 37.58..47.03). Its DrillSocket faces the street."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, 0, 42.3)
+display_name = "Loading Door"
+heist_site_id = &"industrial_warehouse"
+
+[node name="Strongroom" type="Node3D" parent="Furniture" unique_id=2137822335]
+editor_description = "The small room behind the office deck (x -6.23..-0.59, z -3.81..1.45, floor 6.83), shut by Furniture/CageDoor. Two drill safes against the back wall, a long table on the east wall. Keep the door's swing (2 m round x -4.27, z 1.52) clear."
+
+[node name="Safe1" parent="Furniture/Strongroom" unique_id=992695476 instance=ExtResource("31")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 6.83, -3.39)
+
+[node name="Safe2" parent="Furniture/Strongroom" unique_id=382947329 instance=ExtResource("31")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.55, 6.83, -3.39)
+
+[node name="Table" parent="Furniture/Strongroom" unique_id=161098808 instance=ExtResource("32")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -1.3, 6.83, -2.2)
+
+[node name="Decor" type="Node3D" parent="." unique_id=577096715]
+
+[node name="MoneyBag" parent="Decor" unique_id=1600888430 instance=ExtResource("33")]
+transform = Transform3D(-0.034899, 0, -0.999391, 0, 1, 0, 0.999391, 0, -0.034899, -5.92, 7.07, -0.4)
+
+[node name="MoneyBag2" parent="Decor" unique_id=115359264 instance=ExtResource("33")]
+transform = Transform3D(0.104528, 0, -0.994522, 0, 1, 0, 0.994522, 0, 0.104528, -5.37, 7.07, -0.45)
+
+[node name="MoneyBag3" parent="Decor" unique_id=1621585754 instance=ExtResource("33")]
+transform = Transform3D(-0.121869, 0, -0.992546, 0, 1, 0, 0.992546, 0, -0.121869, -5.92, 7.07, 0.75)
+
+[node name="TrashBag" parent="Decor" unique_id=95073124 instance=ExtResource("34")]
+transform = Transform3D(0.98769975, 0, 0.15636232, 0, 1, 0, -0.15636232, 0, 0.98769975, 4.6, 0, 28)
+
+[node name="Bottle2" parent="Decor" unique_id=942623324 instance=ExtResource("35")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2999997, 0, 28.3)
+
+[node name="PaperBag" parent="Decor" unique_id=52576204 instance=ExtResource("36")]
+transform = Transform3D(0.8832971, 0, -0.46881372, 0, 1, 0, 0.46881372, 0, 0.8832971, 4.1, 0, 28.6)
+
+[node name="TrashBag2" parent="Decor" unique_id=161143479 instance=ExtResource("34")]
+transform = Transform3D(-0.44638145, 0, 0.8948428, 0, 1, 0, -0.8948428, 0, -0.44638145, 5, 0, 13)
+
+[node name="Bottle1" parent="Decor" unique_id=2046014973 instance=ExtResource("37")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7, 0, 13.3)
+
+[node name="PaperBag2" parent="Decor" unique_id=233665701 instance=ExtResource("36")]
+transform = Transform3D(0.8558276, 0, 0.5172611, 0, 1, 0, -0.5172611, 0, 0.8558276, 4.5, 0, 13.6)
+
+[node name="MoneyBag4" parent="Decor" unique_id=313163046 instance=ExtResource("33")]
+transform = Transform3D(0.034899, 0, -0.999391, 0, 1, 0, 0.999391, 0, 0.034899, -5.37, 7.07, 0.72)
+
+[node name="MoneyBag5" parent="Decor" unique_id=602505761 instance=ExtResource("33")]
+transform = Transform3D(0.173648, 0, -0.984808, 0, 1, 0, 0.984808, 0, 0.173648, -5.66, 7.47, -0.35)
+
+[node name="MoneyBag6" parent="Decor" unique_id=1151684691 instance=ExtResource("33")]
+transform = Transform3D(-0.190809, 0, -0.981627, 0, 1, 0, 0.981627, 0, -0.190809, -5.64, 7.47, 0.7)
+
+[node name="MoneyBag7" parent="Decor" unique_id=1749784544 instance=ExtResource("33")]
+transform = Transform3D(-0.052336, 0, -0.99863, 0, 1, 0, 0.99863, 0, -0.052336, -1, 7.07, -0.55)
+
+[node name="MoneyBag8" parent="Decor" unique_id=204509354 instance=ExtResource("33")]
+transform = Transform3D(0.069756, 0, -0.997564, 0, 1, 0, 0.997564, 0, 0.069756, -1.55, 7.07, -0.52)
+
+[node name="MoneyBag9" parent="Decor" unique_id=1087526773 instance=ExtResource("33")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -1, 7.07, 0.6)
+
+[node name="MoneyBag10" parent="Decor" unique_id=1835191349 instance=ExtResource("33")]
+transform = Transform3D(-0.087156, 0, -0.996195, 0, 1, 0, 0.996195, 0, -0.087156, -1.55, 7.07, 0.62)
+
+[node name="MoneyBag11" parent="Decor" unique_id=1825161031 instance=ExtResource("33")]
+transform = Transform3D(0.121869, 0, -0.992546, 0, 1, 0, 0.992546, 0, 0.121869, -1.28, 7.47, -0.48)
+
+[node name="MoneyBag12" parent="Decor" unique_id=1397431074 instance=ExtResource("33")]
+transform = Transform3D(-0.156434, 0, -0.987688, 0, 1, 0, 0.987688, 0, -0.156434, -1.3, 7.47, 0.58)
+
+[node name="MoneyBag13" parent="Decor" unique_id=684704746 instance=ExtResource("33")]
+transform = Transform3D(0.034899, 0, -0.999391, 0, 1, 0, 0.999391, 0, 0.034899, -1.25, 7.87, 0.05)
+
+[node name="Light" type="OmniLight3D" parent="Decor" unique_id=743069126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 18)
+light_color = Color(1, 0.74, 0.5, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Light2" type="OmniLight3D" parent="Decor" unique_id=472926137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 33)
+light_color = Color(1, 0.74, 0.5, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Light3" type="OmniLight3D" parent="Decor" unique_id=1601818619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 44.5)
+light_color = Color(1, 0.74, 0.5, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="ComputerMonitor" parent="Decor" unique_id=1360164601 instance=ExtResource("38")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.6, 7.69, 4.8)
+
+[node name="ComputerKeyboard" parent="Decor" unique_id=781295145 instance=ExtResource("39")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.6, 7.69, 4.3)
+
+[node name="ComputerMonitor2" parent="Decor" unique_id=1664851809 instance=ExtResource("38")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.8, 7.69, 4.8)
+
+[node name="ComputerKeyboard2" parent="Decor" unique_id=1994147138 instance=ExtResource("39")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.8, 7.69, 4.3)
+
+[node name="Light4" type="OmniLight3D" parent="Decor" unique_id=1506956145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 9.2, 4)
+light_color = Color(1, 0.74, 0.5, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Light5" type="OmniLight3D" parent="Decor" unique_id=1424107815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 10.4, -1.2)
+light_color = Color(1, 0.74, 0.5, 1)
+omni_range = 6.0
+
+[node name="HeistSite" type="Area3D" parent="." unique_id=1940051017]
+script = ExtResource("40")
+site_id = &"industrial_warehouse"
+rival_radius = 48.0
+
+[node name="Shape" type="CollisionShape3D" parent="HeistSite" unique_id=953272745]
+editor_description = "The hall and the office deck. Ends at x 7.75, inside the loading door, so nobody breaches from the street."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 5, 24.5)
+shape = SubResource("BoxShape3D_18ome")
+
+[node name="ShapeStrongroom" type="CollisionShape3D" parent="HeistSite" unique_id=938085127]
+editor_description = "The strongroom behind the office deck (it sticks out past the hall's north wall)."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 8.9, -1.2)
+shape = SubResource("BoxShape3D_strong")
+
+[node name="Door" type="Marker3D" parent="HeistSite" unique_id=998397136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.4, 0, 42.3)
+
+[node name="CameraFocus" type="Marker3D" parent="HeistSite" unique_id=2059152731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 25)
+
+[node name="Loot" type="Node3D" parent="HeistSite" unique_id=1981418812]
+
+[node name="MoneyStack1" parent="HeistSite/Loot" unique_id=1588345055 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.72, 30.3)
+
+[node name="MoneyStack2" parent="HeistSite/Loot" unique_id=58853957 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.72, 33)
+
+[node name="MoneyStack3" parent="HeistSite/Loot" unique_id=1776089942 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.72, 36.8)
+
+[node name="MoneyStack4" parent="HeistSite/Loot" unique_id=2065469042 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 7.69, 4.9)
+
+[node name="MoneyStack5" parent="HeistSite/Loot" unique_id=1250554982 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 7.69, 4.9)
+
+[node name="MoneyStack6" parent="HeistSite/Loot" unique_id=228406008 instance=ExtResource("41")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -1.3, 7.66, -2.65)
+
+[node name="MoneyStack7" parent="HeistSite/Loot" unique_id=218762979 instance=ExtResource("41")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -1.3, 7.66, -1.75)
+
+[node name="MoneyStack8" parent="HeistSite/Loot" unique_id=1035226898 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3, 6.83, -3.3)
+
+[node name="MoneyStack9" parent="HeistSite/Loot" unique_id=913788856 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 7.09, -3.39)
+rows = 1
+
+[node name="MoneyStack10" parent="HeistSite/Loot" unique_id=789317830 instance=ExtResource("41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.55, 7.09, -3.39)
+rows = 1
+
+[node name="RivalSpawns" type="Node3D" parent="HeistSite" unique_id=1238148518]
+
+[node name="Spawn1" type="Marker3D" parent="HeistSite/RivalSpawns" unique_id=1493180437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 36)
+
+[node name="Spawn2" type="Marker3D" parent="HeistSite/RivalSpawns" unique_id=440515237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 44)
+
+[node name="Spawn3" type="Marker3D" parent="HeistSite/RivalSpawns" unique_id=646198426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 40)
+
+[node name="Crowds" type="Node3D" parent="." unique_id=1296921539]
+
+[node name="HarbourGuards" parent="Crowds" unique_id=996941105 instance=ExtResource("42")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 40.5)
+group_type = 1
+spread = 1.4
+npc_count = 3
+activate_range = 30.0
+cull_range = 34.0
+
+[node name="HarbourPatrol" parent="Crowds" unique_id=1615402175 instance=ExtResource("43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 30)
+crowd = 1
+wander_radius = 5.0
+activate_range = 30.0
+cull_range = 34.0
+walk_speed = 1.1
+despawn_per_tick = 6
+
+[node name="HarbourPatrol2" parent="Crowds" unique_id=846452037 instance=ExtResource("43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 18)
+crowd = 1
+npc_count = 1
+wander_radius = 3.0
+activate_range = 26.0
+cull_range = 30.0
+walk_speed = 1.1
+despawn_per_tick = 6
+
+[node name="HarbourPatrol3" parent="Crowds" unique_id=109149808 instance=ExtResource("43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.8, 4)
+crowd = 1
+npc_count = 1
+wander_radius = 2.0
+activate_range = 24.0
+walk_speed = 1.1
+despawn_per_tick = 6

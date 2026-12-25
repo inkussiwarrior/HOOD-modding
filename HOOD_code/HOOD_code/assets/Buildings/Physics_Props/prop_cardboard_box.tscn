@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://jw0pergtcmhx"]
+
+[ext_resource type="Script" uid="uid://dxaopeuaaucof" path="res://scripts/props/world_prop.gd" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://ch7eauifxjeyi" path="res://assets/Buildings/Physics_Props/prop_cardboard_box_mesh.res" id="2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_w0y4j"]
+points = PackedVector3Array(0.4007213, 1.060635, -0.61905634, 0.41149998, 0.0025458364, 0.40423927, -0.4038399, 0.015435196, -0.41149998, -0.42102078, 1.0607548, -0.61905634, -0.41149998, 0.004292757, 0.40298393, 0.40264067, 0.015435196, -0.41149998, -0.42102078, 1.2136563, 0.54667604, 0.4199005, 1.1753411, 0.56593096, 0.4199005, 1.060635, -0.61905634, 0.4199005, 1.2136563, 0.52765316, -0.42102078, 1.1753411, 0.56593096, -0.4019239, 1.2136563, 0.52765316, 0.41149998, 0.24626675, -0.1763874)
+
+[node name="Prop_CardboardBox" type="RigidBody3D" unique_id=1792547460]
+collision_layer = 16
+collision_mask = 83
+script = ExtResource("1")
+display_name = "Cardboard Box"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=249336174]
+mesh = ExtResource("2")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1687076241]
+shape = SubResource("ConvexPolygonShape3D_w0y4j")

@@ -1,0 +1,164 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bxcve67hiy1nx" path="res://scripts/ui/shop_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="ShopWindow" type="Control" unique_id=785968327]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"shop"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1001972672]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2011332244]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -240.0
+offset_right = 350.0
+offset_bottom = 240.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=573921445]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=959499965]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=2116271902]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox/Header" unique_id=533028590]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 16
+text = "SHOP"
+
+[node name="MoneyLabel" type="Label" parent="Panel/Margin/VBox/Header" unique_id=1746712952]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.498, 0.82, 0.541, 1)
+theme_override_font_sizes/font_size = 13
+text = "$0"
+vertical_alignment = 1
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=1660222217]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 24)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="Sep" type="HSeparator" parent="Panel/Margin/VBox" unique_id=1583769164]
+layout_mode = 2
+
+[node name="HintLabel" type="Label" parent="Panel/Margin/VBox" unique_id=145619]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 14
+text = "Cash only."
+
+[node name="Body" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=552866197]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="Scroll" type="ScrollContainer" parent="Panel/Margin/VBox/Body" unique_id=1007062730]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.6
+horizontal_scroll_mode = 0
+
+[node name="StockList" type="GridContainer" parent="Panel/Margin/VBox/Body/Scroll" unique_id=788708682]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 4
+
+[node name="BasketCol" type="VBoxContainer" parent="Panel/Margin/VBox/Body" unique_id=1108551688]
+custom_minimum_size = Vector2(188, 0)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BasketTitle" type="Label" parent="Panel/Margin/VBox/Body/BasketCol" unique_id=756409640]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 14
+text = "CART"
+
+[node name="BasketEmpty" type="Label" parent="Panel/Margin/VBox/Body/BasketCol" unique_id=1322528882]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 12
+text = "Add items from the shelf."
+autowrap_mode = 3
+
+[node name="BasketScroll" type="ScrollContainer" parent="Panel/Margin/VBox/Body/BasketCol" unique_id=1330822066]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="BasketList" type="VBoxContainer" parent="Panel/Margin/VBox/Body/BasketCol/BasketScroll" unique_id=1920740172]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="BasketTotal" type="Label" parent="Panel/Margin/VBox/Body/BasketCol" unique_id=155943249]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.498, 0.82, 0.541, 1)
+theme_override_font_sizes/font_size = 13
+text = "Total $0"
+horizontal_alignment = 2
+
+[node name="BasketActions" type="HBoxContainer" parent="Panel/Margin/VBox/Body/BasketCol" unique_id=2037036721]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ClearBasketButton" type="Button" parent="Panel/Margin/VBox/Body/BasketCol/BasketActions" unique_id=1964625241]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CLEAR"
+script = ExtResource("2")
+
+[node name="CheckoutButton" type="Button" parent="Panel/Margin/VBox/Body/BasketCol/BasketActions" unique_id=1743961172]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Purchase"
+script = ExtResource("2")

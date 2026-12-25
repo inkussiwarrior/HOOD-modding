@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_case"]
+albedo_color = Color(0.55, 0.42, 0.18, 1)
+metallic = 0.7
+roughness = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_case"]
+material = SubResource("StandardMaterial3D_case")
+top_radius = 0.075
+bottom_radius = 0.08
+height = 0.42
+radial_segments = 10
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_head"]
+albedo_color = Color(0.22, 0.24, 0.16, 1)
+metallic = 0.3
+roughness = 0.7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_head"]
+material = SubResource("StandardMaterial3D_head")
+top_radius = 0.012
+bottom_radius = 0.075
+height = 0.3
+radial_segments = 10
+rings = 1
+
+[node name="ArtilleryShell" type="Node3D" unique_id=2025655600]
+editor_description = "Black market decor: an old artillery shell standing on its base (0.16 m wide, 0.72 m tall), brass case and an olive ogive. Script-free, no collision. Stand rows of them on pallets."
+
+[node name="Case" type="MeshInstance3D" parent="." unique_id=516359285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+mesh = SubResource("CylinderMesh_case")
+
+[node name="Head" type="MeshInstance3D" parent="." unique_id=206942538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, 0)
+mesh = SubResource("CylinderMesh_head")

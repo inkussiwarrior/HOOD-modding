@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c11jnv7q60pck"]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/AirConditioner.res" id="1"]
+
+[node name="AirConditioner" type="MeshInstance3D" unique_id=642883251]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bx720kifgywal" path="res://scripts/items/held_mesh.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c07qqg7rx44cc" path="res://assets/Furniture/ApartmentFurniturePSX/props/knife.glb" id="2"]
+
+[node name="KnifeHeld" type="Node3D" unique_id=320422703]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=654611052 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.02, 0, -0.04)

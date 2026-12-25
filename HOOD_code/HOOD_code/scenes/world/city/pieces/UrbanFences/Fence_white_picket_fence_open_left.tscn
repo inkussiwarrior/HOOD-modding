@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://rqisspsv2hol" path="res://assets/Fences/Fences/white_picket_fence/white_picket_fence_open_left.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rpw3u"]
+size = Vector3(2.164246, 1.2656375, 0.1)
+
+[node name="Fence_white_picket_fence_open_left" type="StaticBody3D" unique_id=1414046119]
+
+[node name="Model" parent="." unique_id=2136897632 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.056772128, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1084542966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1920929e-07, 0.63281876, 0)
+shape = SubResource("BoxShape3D_rpw3u")

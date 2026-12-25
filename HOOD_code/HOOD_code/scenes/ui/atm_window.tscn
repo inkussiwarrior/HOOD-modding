@@ -1,0 +1,339 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://040760n1ntp0" path="res://scripts/ui/atm_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://qm3lwlgrl45y" path="res://scripts/ui/hub_tile.gd" id="2"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="3"]
+
+[node name="AtmWindow" type="Control" unique_id=1829773063]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"atm"
+dither_background = false
+
+[node name="Panel" type="Control" parent="." unique_id=202538751]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 0
+offset_right = 1.0
+offset_bottom = 1.0
+mouse_filter = 2
+
+[node name="HitCatch" type="Control" parent="." unique_id=1890027013]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScreenView" type="SubViewport" parent="." unique_id=2079675580]
+unique_name_in_owner = true
+disable_3d = true
+size = Vector2i(800, 636)
+render_target_update_mode = 0
+
+[node name="Panel" type="PanelContainer" parent="ScreenView" unique_id=2060528527]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="Control" parent="ScreenView/Panel" unique_id=1272127260]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="ScreenView/Panel" unique_id=1644839413]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TopBar" type="PanelContainer" parent="ScreenView/Panel/VBox" unique_id=433253078]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 84)
+layout_mode = 2
+
+[node name="TopRow" type="HBoxContainer" parent="ScreenView/Panel/VBox/TopBar" unique_id=740815427]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="TitleCol" type="VBoxContainer" parent="ScreenView/Panel/VBox/TopBar/TopRow" unique_id=1513755965]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="AtmTitle" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/TitleCol" unique_id=160532880]
+layout_mode = 2
+text = "ATM"
+
+[node name="NameLabel" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/TitleCol" unique_id=1239900065]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Hello"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="BalanceCol" type="VBoxContainer" parent="ScreenView/Panel/VBox/TopBar/TopRow" unique_id=452785920]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="BalanceCaption" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/BalanceCol" unique_id=503013891]
+layout_mode = 2
+text = "Online Balance"
+horizontal_alignment = 2
+uppercase = true
+
+[node name="BankLabel" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/BalanceCol" unique_id=1015126560]
+unique_name_in_owner = true
+layout_mode = 2
+text = "$0"
+horizontal_alignment = 2
+
+[node name="Divider" type="ColorRect" parent="ScreenView/Panel/VBox/TopBar/TopRow" unique_id=2083217990]
+custom_minimum_size = Vector2(1, 46)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="CashCol" type="VBoxContainer" parent="ScreenView/Panel/VBox/TopBar/TopRow" unique_id=1264597687]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="CashCaption" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/CashCol" unique_id=402059578]
+layout_mode = 2
+text = "Cash"
+horizontal_alignment = 2
+uppercase = true
+
+[node name="CashLabel" type="Label" parent="ScreenView/Panel/VBox/TopBar/TopRow/CashCol" unique_id=2050183486]
+unique_name_in_owner = true
+layout_mode = 2
+text = "$0"
+horizontal_alignment = 2
+
+[node name="Body" type="Control" parent="ScreenView/Panel/VBox" unique_id=1841434415]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Home" type="CenterContainer" parent="ScreenView/Panel/VBox/Body" unique_id=620535749]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HomeBox" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/Home" unique_id=927513938]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="ChoiceRow" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/Home/HomeBox" unique_id=2121825058]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="DepositButton" type="Button" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/ChoiceRow" unique_id=467722301]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="WithdrawButton" type="Button" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/ChoiceRow" unique_id=878906304]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="LimitStrip" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/Home/HomeBox" unique_id=248118437]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="LimitRow" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/LimitStrip" unique_id=116781723]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="LimitCaption" type="Label" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/LimitStrip/LimitRow" unique_id=590868434]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Weekly Deposit Limit"
+uppercase = true
+
+[node name="LimitLabel" type="Label" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/LimitStrip/LimitRow" unique_id=44344627]
+unique_name_in_owner = true
+layout_mode = 2
+text = "$0 / $10000"
+horizontal_alignment = 2
+
+[node name="LimitBar" type="ProgressBar" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/LimitStrip" unique_id=23606747]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+mouse_filter = 2
+show_percentage = false
+
+[node name="LimitReset" type="Label" parent="ScreenView/Panel/VBox/Body/Home/HomeBox/LimitStrip" unique_id=2028386124]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="AmountPage" type="MarginContainer" parent="ScreenView/Panel/VBox/Body" unique_id=500507092]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 110
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 110
+theme_override_constants/margin_bottom = 20
+
+[node name="AmountBox" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage" unique_id=1909929899]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Header" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox" unique_id=829574552]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ActionGlyph" type="Control" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/Header" unique_id=1748626376]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="ActionLabel" type="Label" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/Header" unique_id=168284630]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "DEPOSIT"
+vertical_alignment = 1
+
+[node name="AmountPad" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox" unique_id=1787188751]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MinusCol" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad" unique_id=1239229279]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Well" type="PanelContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad" unique_id=1178442368]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="AmountCenter" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad/Well" unique_id=621299123]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="AmountField" type="LineEdit" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad/Well/AmountCenter" unique_id=1320331593]
+unique_name_in_owner = true
+auto_translate_mode = 2
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+placeholder_text = "0"
+alignment = 2
+max_length = 9
+expand_to_text_length = true
+caret_blink = true
+
+[node name="AmountUnit" type="Label" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad/Well/AmountCenter" unique_id=618451809]
+unique_name_in_owner = true
+auto_translate_mode = 2
+layout_mode = 2
+text = "$"
+vertical_alignment = 1
+
+[node name="PlusCol" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/AmountPad" unique_id=604167714]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PresetRow" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox" unique_id=1200859431]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AllButton" type="Button" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/PresetRow" unique_id=1867493339]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ALL"
+script = ExtResource("3")
+
+[node name="ActionRow" type="HBoxContainer" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox" unique_id=792831394]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BackButton" type="Button" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/ActionRow" unique_id=222416639]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 0)
+layout_mode = 2
+text = "BACK"
+script = ExtResource("3")
+
+[node name="ConfirmButton" type="Button" parent="ScreenView/Panel/VBox/Body/AmountPage/AmountBox/ActionRow" unique_id=1217084168]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CONFIRM"
+script = ExtResource("3")
+
+[node name="Status" type="CenterContainer" parent="ScreenView/Panel/VBox/Body" unique_id=7361038]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="StatusBox" type="VBoxContainer" parent="ScreenView/Panel/VBox/Body/Status" unique_id=800633407]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Throbber" type="TextureRect" parent="ScreenView/Panel/VBox/Body/Status/StatusBox" unique_id=766471697]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StatusLabel" type="Label" parent="ScreenView/Panel/VBox/Body/Status/StatusBox" unique_id=1291945757]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Working..."
+horizontal_alignment = 1

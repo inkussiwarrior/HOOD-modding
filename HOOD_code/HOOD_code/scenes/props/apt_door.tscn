@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bfes44l5n5frh"]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ckpyjenbpvcc6" path="res://assets/Buildings/Interactibles_Doors.blend" id="2"]
+
+[node name="AptDoor" type="Node3D" unique_id=188058722]
+script = ExtResource("1")
+panel_names = PackedStringArray("basedoor_apt")
+handle_height = 1.22
+whole_leaf_e = true
+latch_names = PackedStringArray()
+
+[node name="Model" parent="." unique_id=764786253 instance=ExtResource("2")]

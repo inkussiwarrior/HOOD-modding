@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cvyxo0i7m2gka" path="res://assets/Furniture/Doors/Door_Zakaria.glb" id="2"]
+
+[node name="SewerDoor" type="Node3D" unique_id=722239467]
+editor_description = "Sewer / underground doorway door: the Zakaria leaf (Door_Zakaria.glb, as on the storage units), hinge at the origin, opening along +X. Model/Door_Zakaria is turned 90 degrees (the glb's width runs on its Z) and scaled to the opening: width and thickness by W / 1.09467 (kept equal so the swing never shears), height by H / 2.52869. Default 1.24 x 2.36 m; instances in a different opening override Model/Door_Zakaria's transform."
+script = ExtResource("1")
+display_name = "Door"
+panel_names = PackedStringArray("door_zakaria")
+whole_leaf_e = true
+
+[node name="Model" type="Node3D" parent="." unique_id=1755602827]
+
+[node name="Door_Zakaria" parent="Model" unique_id=256850351 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1.13276, 0, 0.93329, 0, -1.13276, 0, 0, 0, 0, 0)
+
+[node name="StaticBody3D" parent="Model/Door_Zakaria/DOOR_ZAKARIA" parent_id_path=PackedInt32Array(256850351, 1367545065) index="0" unique_id=1130766306]
+collision_layer = 0
+collision_mask = 0
+
+[editable path="Model/Door_Zakaria"]

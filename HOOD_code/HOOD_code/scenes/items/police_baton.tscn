@@ -1,0 +1,104 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mat_shaft"]
+albedo_color = Color(0.08, 0.08, 0.1, 1)
+roughness = 0.62
+
+[sub_resource type="SphereMesh" id="Mesh_tip"]
+material = SubResource("Mat_shaft")
+radius = 0.0158
+height = 0.026
+radial_segments = 8
+rings = 3
+
+[sub_resource type="CylinderMesh" id="Mesh_shaft"]
+material = SubResource("Mat_shaft")
+top_radius = 0.0155
+bottom_radius = 0.0175
+height = 0.43
+radial_segments = 8
+rings = 0
+
+[sub_resource type="StandardMaterial3D" id="Mat_metal"]
+albedo_color = Color(0.42, 0.43, 0.45, 1)
+metallic = 0.6
+roughness = 0.38
+
+[sub_resource type="CylinderMesh" id="Mesh_collar"]
+material = SubResource("Mat_metal")
+top_radius = 0.0215
+bottom_radius = 0.0215
+height = 0.014
+radial_segments = 8
+rings = 0
+
+[sub_resource type="StandardMaterial3D" id="Mat_grip"]
+albedo_color = Color(0.035, 0.035, 0.04, 1)
+roughness = 0.95
+
+[sub_resource type="CylinderMesh" id="Mesh_grip"]
+material = SubResource("Mat_grip")
+top_radius = 0.0195
+bottom_radius = 0.0195
+height = 0.15
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Mesh_rib"]
+material = SubResource("Mat_grip")
+top_radius = 0.0208
+bottom_radius = 0.0208
+height = 0.007
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Mesh_butt"]
+material = SubResource("Mat_metal")
+top_radius = 0.021
+bottom_radius = 0.021
+height = 0.014
+radial_segments = 8
+rings = 0
+
+[node name="PoliceBaton" type="Node3D" unique_id=496905594]
+editor_description = "Police baton: a 0.61 m straight stick built from primitives, lying along X with the rubber grip at +X (the hand sits about x 0.25). World pickup, third-person grip (ItemData.tp_hold_*) and icon; first person wraps it in police_baton_held.tscn."
+
+[node name="Tip" type="MeshInstance3D" parent="." unique_id=1638311270]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.29, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_tip")
+
+[node name="Shaft" type="MeshInstance3D" parent="." unique_id=888006771]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.075, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_shaft")
+
+[node name="Collar" type="MeshInstance3D" parent="." unique_id=167637530]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.142, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_collar")
+
+[node name="Grip" type="MeshInstance3D" parent="." unique_id=230981935]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.222, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_grip")
+
+[node name="Rib0" type="MeshInstance3D" parent="." unique_id=425172887]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.184, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_rib")
+
+[node name="Rib1" type="MeshInstance3D" parent="." unique_id=1169897383]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.222, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_rib")
+
+[node name="Rib2" type="MeshInstance3D" parent="." unique_id=207018773]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.26, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_rib")
+
+[node name="Butt" type="MeshInstance3D" parent="." unique_id=10870407]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.304, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_butt")

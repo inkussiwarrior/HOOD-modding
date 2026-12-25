@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://1b6rcy2742ue" path="res://scripts/ui/pickpocket_window.gd" id="1"]
+
+[node name="PickpocketWindow" type="Control" unique_id=397013881]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"pickpocket"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=479685980]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.3)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1018640493]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.0
+offset_top = -150.0
+offset_right = 290.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1809905203]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=733171962]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=928585328]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox/Header" unique_id=304318158]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+text = "PICKPOCKET"
+
+[node name="Who" type="Label" parent="Panel/Margin/VBox/Header" unique_id=96116334]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Citizen"
+vertical_alignment = 1
+
+[node name="Sep" type="HSeparator" parent="Panel/Margin/VBox" unique_id=1327074933]
+layout_mode = 2
+
+[node name="Cards" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1057035150]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 84)
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="BarHolder" type="CenterContainer" parent="Panel/Margin/VBox" unique_id=431188382]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="Status" type="Label" parent="Panel/Margin/VBox" unique_id=285504148]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Pick a pocket."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Keys" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=161147817]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1

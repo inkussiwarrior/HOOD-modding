@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://ctftkusvusorh"]
+
+[ext_resource type="Script" uid="uid://gxpy3ltnb0ah" path="res://scripts/world/sewers/sewer_chunk.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dtrif01va7km6" path="res://scenes/world/underground/casino.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/underground/sewer_door.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_floor.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_ceiling.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_wall.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_cap.tscn" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g8uov"]
+size = Vector3(4, 0.4, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hu82x"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bec2m"]
+size = Vector3(0.2, 4, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5shm6"]
+size = Vector3(0.2, 4, 4.2)
+
+[node name="VenueCasino" type="Node3D" unique_id=1954077653]
+editor_description = "Lucky 14 (scenes/world/underground/casino.tscn, unchanged) with its service door B-14 (sewer_door.tscn, as CasinoDoor in underground.tscn) and a 4 m corridor cell in front of it. Conn at (6, 0, -4), north. The casino's shell reaches y +4.2: place it at floor -8 or deeper under a street."
+script = ExtResource("1")
+joined = PackedStringArray()
+metadata/cb_bounds = AABB(0, -0.2, -4, 28, 4.4, 36)
+
+[node name="Casino" parent="." unique_id=657019601 instance=ExtResource("2")]
+
+[node name="CasinoDoor" parent="." unique_id=899386906 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.38, 0, -0.1)
+display_name = "Lucky 14"
+latch_names = PackedStringArray()
+
+[node name="Adapter" type="Node3D" parent="." unique_id=1071288847]
+
+[node name="Floor" parent="Adapter" unique_id=468341207 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -0.05, -2)
+
+[node name="Ceiling" parent="Adapter" unique_id=933040962 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -2)
+
+[node name="Wall" parent="Adapter" unique_id=996597813 instance=ExtResource("6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -2)
+
+[node name="Wall2" parent="Adapter" unique_id=1322115002 instance=ExtResource("6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 0, -2)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=277891942]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1964053047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -0.2, -2)
+shape = SubResource("BoxShape3D_g8uov")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1663103418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.1, -2)
+shape = SubResource("BoxShape3D_hu82x")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=465867496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2, -2)
+shape = SubResource("BoxShape3D_bec2m")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=510397675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2, -2)
+shape = SubResource("BoxShape3D_5shm6")
+
+[node name="ConnN" type="Marker3D" parent="." unique_id=2068954675 groups=["cb_connector"]]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 6, 0, -4)
+
+[node name="Cap" parent="ConnN" unique_id=1413618482 instance=ExtResource("7")]
+
+[node name="Facade" type="Node3D" parent="." unique_id=42400661]
+
+[node name="Face" parent="Facade" unique_id=1369795255 instance=ExtResource("6")]
+transform = Transform3D(0.345, 0, 0, 0, 1, 0, 0, 0, 1, 4.69, 0, -2)
+
+[node name="Face2" parent="Facade" unique_id=137009835 instance=ExtResource("6")]
+transform = Transform3D(0.345, 0, 0, 0, 1, 0, 0, 0, 1, 7.31, 0, -2)
+
+[node name="Face3" parent="Facade" unique_id=523344935 instance=ExtResource("6")]
+transform = Transform3D(0.31, 0, 0, 0, 0.41, 0, 0, 0, 1, 6, 2.36, -2)
+
+[node name="FaceInside" parent="Facade" unique_id=149125685 instance=ExtResource("6")]
+transform = Transform3D(-0.345, 0, 0, 0, 1, 0, 0, 0, -1, 4.69, 0, 1.805)
+
+[node name="FaceInside2" parent="Facade" unique_id=813109892 instance=ExtResource("6")]
+transform = Transform3D(-0.345, 0, 0, 0, 1, 0, 0, 0, -1, 7.31, 0, 1.805)
+
+[node name="FaceInside3" parent="Facade" unique_id=148451376 instance=ExtResource("6")]
+transform = Transform3D(-0.31, 0, 0, 0, 0.41, 0, 0, 0, -1, 6, 2.36, 1.805)

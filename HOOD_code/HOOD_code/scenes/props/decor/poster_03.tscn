@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dw88pkxwpdmpm" path="res://assets/Buildings/Buildings_Urban/Poster03.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="Shape_box"]
+size = Vector3(0.62, 0.92, 0.02)
+
+[node name="Poster03" type="StaticBody3D" unique_id=587852190]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+item_id = &"poster_03"
+furniture_name = "Collage Poster"
+
+[node name="Model" parent="." unique_id=1957503511 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -0.55, 0, 0.55, 0, 0.55, 0, 0, 0, 0, 0.004)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1353698010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.01)
+shape = SubResource("Shape_box")

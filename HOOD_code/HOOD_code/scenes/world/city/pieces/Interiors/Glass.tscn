@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/Glass.res" id="1"]
+[ext_resource type="Shape3D" path="res://assets/City/Shapes/Glass.res" id="2"]
+
+[node name="Glass" type="StaticBody3D" unique_id=1250138678]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=773188471]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1185580701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
+shape = ExtResource("2")

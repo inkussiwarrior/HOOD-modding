@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b4k6l2hsn47c" path="res://scripts/props/storage_furniture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://nm25vdolt67c" path="res://assets/Furniture/ApartmentFurniturePSX/props/cabinetLow.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[node name="CabinetLow" type="StaticBody3D" unique_id=129430789]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+refund_item_id = &"cabinet_low"
+storage_label = "Kitchen Cabinet"
+physical = true
+house_loot = &"kitchen"
+
+[node name="Model" parent="." unique_id=178706296 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, -0.05, -0.5075)
+
+[node name="Inventory" type="Node" parent="." unique_id=335676582]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=282699963]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Kitchen Cabinet"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="StorageRight" type="Area3D" parent="." unique_id=1089413364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.233, 0.502, 0.01)
+script = ExtResource("5")
+size = Vector3(0.43, 0.9, 0.72)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array(0.39)
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("001")
+
+[node name="StorageLeft" type="Area3D" parent="." unique_id=2005506139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.233, 0.502, 0.01)
+script = ExtResource("5")
+size = Vector3(0.43, 0.9, 0.72)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array(0.39)
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("002")

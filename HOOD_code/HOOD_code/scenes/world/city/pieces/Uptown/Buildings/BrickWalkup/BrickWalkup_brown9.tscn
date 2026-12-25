@@ -1,0 +1,469 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Uptown/Buildings/BrickWalkup/BrickWalkup_brown9_mesh.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Uptown/Buildings/BrickWalkup/BrickWalkup_brown9_detail.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b4dlo"]
+size = Vector3(2.7000003, 1.4, 1.36)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gi6ct"]
+points = PackedVector3Array(0.6500001, 1.4, 1.3, 0.6500001, 0, 3.4, 0.6500001, 0, 1.3, 2.75, 1.4, 1.3, 2.75, 0, 3.4, 2.75, 0, 1.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_etskg"]
+size = Vector3(0.2800001, 0.84, 1.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4g0vi"]
+size = Vector3(0.2800002, 0.84, 1.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cxi5q"]
+size = Vector3(4.8, 0.08, 0.73)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10q3f"]
+size = Vector3(1.3500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_db0av"]
+size = Vector3(1.6500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xkfbf"]
+size = Vector3(4.8, 1, 0.059999943)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ttpe7"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ui4ph"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkus7"]
+size = Vector3(1.05, 1, 0.050000012)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_13cev"]
+size = Vector3(0.050000012, 1, 0.59000003)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_31sev"]
+points = PackedVector3Array(1.9, 0, 0.75, 1.9, 0.08, 0.75, -0.97279996, 3.5, 0.75, -1.04, 3.5, 0.75, -1.04, 3.2, 0.75, 1.9, -0.3, 0.75, 1.9, 0, 1.35, 1.9, 0.08, 1.35, -0.97279996, 3.5, 1.35, -1.04, 3.5, 1.35, -1.04, 3.2, 1.35, 1.9, -0.3, 1.35)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ukyo6"]
+points = PackedVector3Array(1.8900001, -3.5, 0.75, 1.8900001, -3.42, 0.75, -0.98279995, 0, 0.75, -1.05, 0, 0.75, -1.05, -0.3, 0.75, 1.8900001, -3.8, 0.75, 1.8900001, -3.5, 1.35, 1.8900001, -3.42, 1.35, -0.98279995, 0, 1.35, -1.05, 0, 1.35, -1.05, -0.3, 1.35, 1.8900001, -3.8, 1.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_etomk"]
+size = Vector3(4.8, 0.08, 0.73)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t2mnr"]
+size = Vector3(1.3500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_osr4g"]
+size = Vector3(1.6500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tx1io"]
+size = Vector3(4.8, 1, 0.059999943)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_phowr"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2aal6"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62cbr"]
+size = Vector3(1.05, 1, 0.050000012)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4jfma"]
+size = Vector3(0.050000012, 1, 0.59000003)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xj7ow"]
+points = PackedVector3Array(1.9, 0, 0.75, 1.9, 0.08, 0.75, -0.97279996, 3.5, 0.75, -1.04, 3.5, 0.75, -1.04, 3.2, 0.75, 1.9, -0.3, 0.75, 1.9, 0, 1.35, 1.9, 0.08, 1.35, -0.97279996, 3.5, 1.35, -1.04, 3.5, 1.35, -1.04, 3.2, 1.35, 1.9, -0.3, 1.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7wy4g"]
+size = Vector3(4.8, 0.08, 0.73)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhl1o"]
+size = Vector3(1.3500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i41mx"]
+size = Vector3(1.6500001, 0.08, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5harl"]
+size = Vector3(4.8, 1, 0.059999943)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h46u1"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vweu8"]
+size = Vector3(0.06000018, 1, 1.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b3moa"]
+size = Vector3(1.05, 1, 0.050000012)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oygmv"]
+size = Vector3(0.050000012, 1, 0.59000003)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1s5in"]
+size = Vector3(3.0000002, 3.1500015, 3.3999999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pw8jy"]
+size = Vector3(3.0999997, 5.200001, 3.1000004)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qeqj"]
+size = Vector3(13.6, 33.7, 17)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wkl46"]
+size = Vector3(13.6, 1.0999985, 1.25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oij3i"]
+size = Vector3(13.6, 1.0999985, 0.29999924)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4cpg"]
+size = Vector3(0.3000002, 1.0999985, 17)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_60ihj"]
+size = Vector3(0.3000002, 1.0999985, 17)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_2fdvv"]
+size = Vector3(13.2, 32.7, 16.6)
+
+[node name="BrickWalkup_brown9" type="StaticBody3D" unique_id=1408326927]
+editor_description = "Uptown brick walk-up, 9 floors, 4 bays, brown brick. Front +Z (stoop and fire escape on the street), origin = ground at the front face's middle, footprint 13.6 x 17.0 m (stoop 3.4 m out onto the pavement, cornice 0.97 m), roof walkable at 33.7 m inside a 1.1 m parapet. Party walls at x = +-6.8: copies 13.6 m apart close up flush. Built by tools/uptown/bbrick_build.gd."
+collision_mask = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1126582078]
+mesh = ExtResource("1")
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1055704403]
+visibility_range_end = 120.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2")
+
+[node name="StoopLanding" type="CollisionShape3D" parent="." unique_id=2120906657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, 0.7, 0.68)
+shape = SubResource("BoxShape3D_b4dlo")
+
+[node name="StoopSteps" type="CollisionShape3D" parent="." unique_id=847466197]
+shape = SubResource("ConvexPolygonShape3D_gi6ct")
+
+[node name="StoopCheekL" type="CollisionShape3D" parent="." unique_id=1916856144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51000005, 0.42, 1.8249999)
+shape = SubResource("BoxShape3D_etskg")
+
+[node name="StoopCheekR" type="CollisionShape3D" parent="." unique_id=301196369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.89, 0.42, 1.8249999)
+shape = SubResource("BoxShape3D_4g0vi")
+
+[node name="FireEscape1N_Floor" type="CollisionShape3D" parent="." unique_id=981373397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 4.86, 0.385)
+shape = SubResource("BoxShape3D_cxi5q")
+
+[node name="FireEscape1N_FloorWest" type="CollisionShape3D" parent="." unique_id=689181766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 4.86, 1.075)
+shape = SubResource("BoxShape3D_10q3f")
+
+[node name="FireEscape1N_FloorEast" type="CollisionShape3D" parent="." unique_id=1657531876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 4.86, 1.075)
+shape = SubResource("BoxShape3D_db0av")
+
+[node name="FireEscape1N_RailFront" type="CollisionShape3D" parent="." unique_id=1130955604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 5.4, 1.37)
+shape = SubResource("BoxShape3D_xkfbf")
+
+[node name="FireEscape1N_RailEnd" type="CollisionShape3D" parent="." unique_id=1703082599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 5.4, 0.71)
+shape = SubResource("BoxShape3D_ttpe7")
+
+[node name="FireEscape1N_RailEnd2" type="CollisionShape3D" parent="." unique_id=823487717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 5.4, 0.71)
+shape = SubResource("BoxShape3D_ui4ph")
+
+[node name="FireEscape1N_HatchGuard" type="CollisionShape3D" parent="." unique_id=439300565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 5.4, 0.725)
+shape = SubResource("BoxShape3D_vkus7")
+
+[node name="FireEscape1N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=785566509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 5.4, 1.0450001)
+shape = SubResource("BoxShape3D_13cev")
+
+[node name="FireEscape1N_StairRamp" type="CollisionShape3D" parent="." unique_id=66513353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 4.9, 0)
+shape = SubResource("ConvexPolygonShape3D_31sev")
+
+[node name="FireEscape1N_LadderRamp" type="CollisionShape3D" parent="." unique_id=112857245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 4.9, 0)
+shape = SubResource("ConvexPolygonShape3D_ukyo6")
+
+[node name="FireEscape2N_Floor" type="CollisionShape3D" parent="." unique_id=519449018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 8.36, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape2N_FloorWest" type="CollisionShape3D" parent="." unique_id=1827936504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 8.36, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape2N_FloorEast" type="CollisionShape3D" parent="." unique_id=1989430404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 8.36, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape2N_RailFront" type="CollisionShape3D" parent="." unique_id=1355125934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 8.9, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape2N_RailEnd" type="CollisionShape3D" parent="." unique_id=877431723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 8.9, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape2N_RailEnd2" type="CollisionShape3D" parent="." unique_id=451184399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 8.9, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape2N_HatchGuard" type="CollisionShape3D" parent="." unique_id=1595098415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 8.9, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape2N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=990821767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 8.9, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape2N_StairRamp" type="CollisionShape3D" parent="." unique_id=953460690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 8.4, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape3N_Floor" type="CollisionShape3D" parent="." unique_id=1450565851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 11.86, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape3N_FloorWest" type="CollisionShape3D" parent="." unique_id=2084647905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 11.86, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape3N_FloorEast" type="CollisionShape3D" parent="." unique_id=940611140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 11.86, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape3N_RailFront" type="CollisionShape3D" parent="." unique_id=1955333086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 12.4, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape3N_RailEnd" type="CollisionShape3D" parent="." unique_id=623188689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 12.4, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape3N_RailEnd2" type="CollisionShape3D" parent="." unique_id=78067831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 12.4, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape3N_HatchGuard" type="CollisionShape3D" parent="." unique_id=165343437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 12.4, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape3N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=398175106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 12.4, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape3N_StairRamp" type="CollisionShape3D" parent="." unique_id=998489091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 11.9, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape4N_Floor" type="CollisionShape3D" parent="." unique_id=1085474655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 15.36, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape4N_FloorWest" type="CollisionShape3D" parent="." unique_id=1639170724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 15.36, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape4N_FloorEast" type="CollisionShape3D" parent="." unique_id=1857320966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 15.36, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape4N_RailFront" type="CollisionShape3D" parent="." unique_id=535066252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 15.9, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape4N_RailEnd" type="CollisionShape3D" parent="." unique_id=923149054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 15.9, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape4N_RailEnd2" type="CollisionShape3D" parent="." unique_id=2079955286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 15.9, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape4N_HatchGuard" type="CollisionShape3D" parent="." unique_id=1640208409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 15.9, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape4N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=1575519330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 15.9, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape4N_StairRamp" type="CollisionShape3D" parent="." unique_id=176734442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 15.4, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape5N_Floor" type="CollisionShape3D" parent="." unique_id=1446891812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 18.859999, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape5N_FloorWest" type="CollisionShape3D" parent="." unique_id=2079584013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 18.859999, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape5N_FloorEast" type="CollisionShape3D" parent="." unique_id=779200708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 18.859999, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape5N_RailFront" type="CollisionShape3D" parent="." unique_id=1301113785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 19.4, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape5N_RailEnd" type="CollisionShape3D" parent="." unique_id=160136633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 19.4, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape5N_RailEnd2" type="CollisionShape3D" parent="." unique_id=500179994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 19.4, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape5N_HatchGuard" type="CollisionShape3D" parent="." unique_id=1219508605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 19.4, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape5N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=448701365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 19.4, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape5N_StairRamp" type="CollisionShape3D" parent="." unique_id=1917117533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 18.9, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape6N_Floor" type="CollisionShape3D" parent="." unique_id=1376148798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 22.359999, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape6N_FloorWest" type="CollisionShape3D" parent="." unique_id=863542288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 22.359999, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape6N_FloorEast" type="CollisionShape3D" parent="." unique_id=279678072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 22.359999, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape6N_RailFront" type="CollisionShape3D" parent="." unique_id=1010356126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 22.9, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape6N_RailEnd" type="CollisionShape3D" parent="." unique_id=1878938093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 22.9, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape6N_RailEnd2" type="CollisionShape3D" parent="." unique_id=1018495643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 22.9, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape6N_HatchGuard" type="CollisionShape3D" parent="." unique_id=1801541725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 22.9, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape6N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=876479917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 22.9, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape6N_StairRamp" type="CollisionShape3D" parent="." unique_id=1184832371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 22.4, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape7N_Floor" type="CollisionShape3D" parent="." unique_id=962896118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 25.859999, 0.385)
+shape = SubResource("BoxShape3D_etomk")
+
+[node name="FireEscape7N_FloorWest" type="CollisionShape3D" parent="." unique_id=481585656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 25.859999, 1.075)
+shape = SubResource("BoxShape3D_t2mnr")
+
+[node name="FireEscape7N_FloorEast" type="CollisionShape3D" parent="." unique_id=2137185940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 25.859999, 1.075)
+shape = SubResource("BoxShape3D_osr4g")
+
+[node name="FireEscape7N_RailFront" type="CollisionShape3D" parent="." unique_id=2004442883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 26.4, 1.37)
+shape = SubResource("BoxShape3D_tx1io")
+
+[node name="FireEscape7N_RailEnd" type="CollisionShape3D" parent="." unique_id=1104296997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 26.4, 0.71)
+shape = SubResource("BoxShape3D_phowr")
+
+[node name="FireEscape7N_RailEnd2" type="CollisionShape3D" parent="." unique_id=1887195889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 26.4, 0.71)
+shape = SubResource("BoxShape3D_2aal6")
+
+[node name="FireEscape7N_HatchGuard" type="CollisionShape3D" parent="." unique_id=611818925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 26.4, 0.725)
+shape = SubResource("BoxShape3D_62cbr")
+
+[node name="FireEscape7N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=361888589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 26.4, 1.0450001)
+shape = SubResource("BoxShape3D_4jfma")
+
+[node name="FireEscape7N_StairRamp" type="CollisionShape3D" parent="." unique_id=586421726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 25.9, 0)
+shape = SubResource("ConvexPolygonShape3D_xj7ow")
+
+[node name="FireEscape8N_Floor" type="CollisionShape3D" parent="." unique_id=1119076855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 29.359999, 0.385)
+shape = SubResource("BoxShape3D_7wy4g")
+
+[node name="FireEscape8N_FloorWest" type="CollisionShape3D" parent="." unique_id=576194043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.125, 29.359999, 1.075)
+shape = SubResource("BoxShape3D_qhl1o")
+
+[node name="FireEscape8N_FloorEast" type="CollisionShape3D" parent="." unique_id=199523590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.825, 29.359999, 1.075)
+shape = SubResource("BoxShape3D_i41mx")
+
+[node name="FireEscape8N_RailFront" type="CollisionShape3D" parent="." unique_id=603823711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 29.9, 1.37)
+shape = SubResource("BoxShape3D_5harl")
+
+[node name="FireEscape8N_RailEnd" type="CollisionShape3D" parent="." unique_id=145819897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 29.9, 0.71)
+shape = SubResource("BoxShape3D_h46u1")
+
+[node name="FireEscape8N_RailEnd2" type="CollisionShape3D" parent="." unique_id=1932773324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 29.9, 0.71)
+shape = SubResource("BoxShape3D_vweu8")
+
+[node name="FireEscape8N_HatchGuard" type="CollisionShape3D" parent="." unique_id=1644656257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1750002, 29.9, 0.725)
+shape = SubResource("BoxShape3D_b3moa")
+
+[node name="FireEscape8N_HatchGuardEnd" type="CollisionShape3D" parent="." unique_id=521936097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.625, 29.9, 1.0450001)
+shape = SubResource("BoxShape3D_oygmv")
+
+[node name="Bulkhead" type="CollisionShape3D" parent="." unique_id=228374723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8000002, 35.275, -5)
+shape = SubResource("BoxShape3D_1s5in")
+
+[node name="WaterTank" type="CollisionShape3D" parent="." unique_id=271107854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 38.300003, -12)
+shape = SubResource("BoxShape3D_pw8jy")
+
+[node name="Body" type="CollisionShape3D" parent="." unique_id=908171096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.85, -8.5)
+shape = SubResource("BoxShape3D_1qeqj")
+
+[node name="ParapetFront" type="CollisionShape3D" parent="." unique_id=1513641451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 34.25, 0.325)
+shape = SubResource("BoxShape3D_wkl46")
+
+[node name="ParapetBack" type="CollisionShape3D" parent="." unique_id=1991256450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 34.25, -16.85)
+shape = SubResource("BoxShape3D_oij3i")
+
+[node name="ParapetWest" type="CollisionShape3D" parent="." unique_id=207925619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 34.25, -8.5)
+shape = SubResource("BoxShape3D_w4cpg")
+
+[node name="ParapetEast" type="CollisionShape3D" parent="." unique_id=2107039679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.65, 34.25, -8.5)
+shape = SubResource("BoxShape3D_60ihj")
+
+[node name="Occluder" type="OccluderInstance3D" parent="." unique_id=613639087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.85, -8.499999)
+occluder = SubResource("BoxOccluder3D_2fdvv")

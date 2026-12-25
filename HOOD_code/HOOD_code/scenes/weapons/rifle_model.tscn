@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/Weapons/Rifle_GunOnly.res" id="1"]
+
+[node name="RifleModel" type="Node3D" unique_id=892075195]
+editor_description = "The rifle alone: Base_Rifle.glb's gun parts baked into one plain mesh (tools/bake_gun_mesh.gd), no arms, no skeleton. Same space as the glb root. Use this for every rifle outside the first-person view."
+
+[node name="Gun" type="MeshInstance3D" parent="." unique_id=617574932]
+mesh = ExtResource("1")

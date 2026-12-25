@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://koseug8fgs7x" path="res://assets/Furniture/ApartmentFurniturePSX/props/painting2.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_frame"]
+size = Vector3(0.76, 0.87, 0.08)
+
+[node name="Painting" type="StaticBody3D" unique_id=1290656848]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"painting_2"
+furniture_name = "Small Portrait"
+
+[node name="Model" parent="." unique_id=655045414 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1597777127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.04)
+shape = SubResource("BoxShape3D_frame")

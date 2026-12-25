@@ -1,0 +1,126 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dxpd2k6nk7qht" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorStone.glb" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/garages/roof_stair.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://d0452v5j1jjwj" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/stairsRailMetal.glb" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5mi4p"]
+size = Vector3(12, 1.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5hf2q"]
+size = Vector3(12, 1.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_in0gj"]
+size = Vector3(8, 1.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hu2y6"]
+size = Vector3(6, 1.1, 0.1)
+
+[node name="GarageCompactRoofEast" type="Node3D" unique_id=1134924567]
+editor_description = "Roof access for a garage_compact instance: give it the garage's exact transform. Adds roof tiles, railings and a RoofStair on the +X side (landing at the back corner, flight down to the front line)."
+
+[node name="RoofTile0_0" parent="." unique_id=1179890248 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.15, -2)
+
+[node name="RoofTile0_1" parent="." unique_id=1701018605 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.15, -6)
+
+[node name="RoofTile1_0" parent="." unique_id=2052981871 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.15, -2)
+
+[node name="RoofTile1_1" parent="." unique_id=1487656784 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.15, -6)
+
+[node name="RoofTile2_0" parent="." unique_id=468546793 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4.15, -2)
+
+[node name="RoofTile2_1" parent="." unique_id=696075106 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4.15, -6)
+
+[node name="RoofStair" parent="." unique_id=810783353 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -8)
+
+[node name="RailBack0" parent="." unique_id=294263683 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.25, -8)
+
+[node name="RailBack1" parent="." unique_id=294031690 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4.25, -8)
+
+[node name="RailBack2" parent="." unique_id=265449113 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.25, -8)
+
+[node name="RailBack3" parent="." unique_id=1108342454 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.25, -8)
+
+[node name="RailBack4" parent="." unique_id=1157215033 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4.25, -8)
+
+[node name="RailBack5" parent="." unique_id=1846350447 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.25, -8)
+
+[node name="RailBodyBack" type="StaticBody3D" parent="." unique_id=1934864550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.8, -8)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RailBodyBack" unique_id=325106394]
+shape = SubResource("BoxShape3D_5mi4p")
+
+[node name="RailFront0" parent="." unique_id=1828801673 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.25, 0)
+
+[node name="RailFront1" parent="." unique_id=479238318 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4.25, 0)
+
+[node name="RailFront2" parent="." unique_id=1557606176 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.25, 0)
+
+[node name="RailFront3" parent="." unique_id=807810216 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.25, 0)
+
+[node name="RailFront4" parent="." unique_id=50031002 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4.25, 0)
+
+[node name="RailFront5" parent="." unique_id=1570931757 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.25, 0)
+
+[node name="RailBodyFront" type="StaticBody3D" parent="." unique_id=1464790598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.8, 0)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RailBodyFront" unique_id=241633723]
+shape = SubResource("BoxShape3D_5hf2q")
+
+[node name="RailW0" parent="." unique_id=670790845 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.25, -6)
+
+[node name="RailW1" parent="." unique_id=1487490723 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.25, -4)
+
+[node name="RailW2" parent="." unique_id=1867013201 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.25, -2)
+
+[node name="RailW3" parent="." unique_id=990943837 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.25, 0)
+
+[node name="RailBodyW" type="StaticBody3D" parent="." unique_id=1878775208]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.8, -4)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RailBodyW" unique_id=669191522]
+shape = SubResource("BoxShape3D_in0gj")
+
+[node name="RailE0" parent="." unique_id=654950954 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4.25, -4)
+
+[node name="RailE1" parent="." unique_id=1130153753 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4.25, -2)
+
+[node name="RailE2" parent="." unique_id=1465881146 instance=ExtResource("3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4.25, 0)
+
+[node name="RailBodyE" type="StaticBody3D" parent="." unique_id=1910696302]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 4.8, -3)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RailBodyE" unique_id=761607411]
+shape = SubResource("BoxShape3D_hu2y6")

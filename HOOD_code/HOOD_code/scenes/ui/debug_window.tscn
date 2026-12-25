@@ -1,0 +1,542 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cpjgaiwdt5ywq" path="res://scripts/ui/debug_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="DebugWindow" type="Control" unique_id=1746198689]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1")
+window_id = &"debug"
+exclusive = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=7867292]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -464.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1731256347]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=349342514]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1711392275]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox/Header" unique_id=2089357957]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "DEBUG  (F3)"
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=1538534617]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 30)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="PerfLabel" type="Label" parent="Panel/Margin/VBox" unique_id=1195087775]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.435, 0.749, 0.451, 1)
+theme_override_font_sizes/font_size = 12
+text = "FPS -"
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="Panel/Margin/VBox" unique_id=1979188120]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Body" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll" unique_id=1981917023]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 18
+
+[node name="PlayerSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=341162743]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection" unique_id=191264258]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PlayerTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/Head" unique_id=328567858]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "PLAYER"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/Head" unique_id=1728715342]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="MoveRow" type="GridContainer" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection" unique_id=797617983]
+layout_mode = 2
+columns = 2
+
+[node name="NoclipButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/MoveRow" unique_id=302080997]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Toggle noclip"
+script = ExtResource("2")
+
+[node name="TeleportButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/MoveRow" unique_id=1367846810]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Teleport to spawn"
+script = ExtResource("2")
+
+[node name="FillButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/MoveRow" unique_id=858132036]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill needs"
+script = ExtResource("2")
+
+[node name="HealButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/MoveRow" unique_id=79143209]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Heal"
+script = ExtResource("2")
+
+[node name="SpeedRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection" unique_id=442316984]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/SpeedRow" unique_id=1595810717]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Move speed"
+vertical_alignment = 1
+
+[node name="SpeedSlider" type="HSlider" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/SpeedRow" unique_id=1062681759]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+
+[node name="SpeedValue" type="Label" parent="Panel/Margin/VBox/Scroll/Body/PlayerSection/SpeedRow" unique_id=35346094]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 12
+text = "x1.00"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="MoneySection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=118186401]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/MoneySection" unique_id=1592557988]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="MoneyTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/Head" unique_id=1432143417]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "MONEY"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/Head" unique_id=619888798]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="MoneyRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/MoneySection" unique_id=1472194183]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/MoneyRow" unique_id=822063083]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Cash"
+vertical_alignment = 1
+
+[node name="MoneyAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/MoneyRow" unique_id=568159358]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MoneyButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/MoneyRow" unique_id=2102508183]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 36)
+layout_mode = 2
+text = "Give money"
+script = ExtResource("2")
+
+[node name="BankRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/MoneySection" unique_id=1401479214]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/BankRow" unique_id=1729442901]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Family bank"
+vertical_alignment = 1
+
+[node name="BankAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/BankRow" unique_id=132578265]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BankButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/MoneySection/BankRow" unique_id=729755351]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 36)
+layout_mode = 2
+text = "Add to bank"
+script = ExtResource("2")
+
+[node name="ItemsSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=541840811]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection" unique_id=1737743080]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ItemsTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection/Head" unique_id=1138558058]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "ITEMS"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection/Head" unique_id=650547672]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="ItemFilter" type="LineEdit" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection" unique_id=1582733677]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Search items by name or id"
+
+[node name="ItemRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection" unique_id=1795509066]
+layout_mode = 2
+
+[node name="ItemPicker" type="OptionButton" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection/ItemRow" unique_id=1303024763]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ItemAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection/ItemRow" unique_id=1205847492]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(74, 0)
+layout_mode = 2
+
+[node name="ItemButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection/ItemRow" unique_id=1625697908]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 36)
+layout_mode = 2
+text = "Give"
+script = ExtResource("2")
+
+[node name="ReloadButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/ItemsSection" unique_id=255327237]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Reload items and recipes"
+script = ExtResource("2")
+
+[node name="SpawnSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=1855164048]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection" unique_id=117248845]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SpawnTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/Head" unique_id=677048842]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "SPAWN"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/Head" unique_id=276857159]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="NpcRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection" unique_id=1166146956]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/NpcRow" unique_id=561052909]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "NPC"
+vertical_alignment = 1
+
+[node name="NpcPicker" type="OptionButton" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/NpcRow" unique_id=1123607155]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NpcAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/NpcRow" unique_id=1336147011]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(66, 0)
+layout_mode = 2
+
+[node name="NpcButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/NpcRow" unique_id=667656397]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 36)
+layout_mode = 2
+text = "Spawn"
+script = ExtResource("2")
+
+[node name="VehicleRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection" unique_id=402446004]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/VehicleRow" unique_id=955903414]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Vehicle"
+vertical_alignment = 1
+
+[node name="VehiclePicker" type="OptionButton" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/VehicleRow" unique_id=1848722235]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VehicleButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/VehicleRow" unique_id=1908739525]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 36)
+layout_mode = 2
+text = "Spawn unlocked"
+script = ExtResource("2")
+
+[node name="CleanRow" type="GridContainer" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection" unique_id=763308401]
+layout_mode = 2
+columns = 2
+
+[node name="ClearNpcButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/CleanRow" unique_id=774448172]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear NPCs"
+script = ExtResource("2")
+
+[node name="ClearPickupButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/CleanRow" unique_id=111442875]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear drops"
+script = ExtResource("2")
+
+[node name="ClearTrafficButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/CleanRow" unique_id=880001405]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear traffic"
+script = ExtResource("2")
+
+[node name="DirectorButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SpawnSection/CleanRow" unique_id=723227803]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Toggle NPC spawner"
+script = ExtResource("2")
+
+[node name="WorldSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=303248782]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/WorldSection" unique_id=1889988305]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="WorldTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/WorldSection/Head" unique_id=1809810207]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "WORLD AND TIME"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/WorldSection/Head" unique_id=1333410557]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TimeRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/WorldSection" unique_id=596956146]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/WorldSection/TimeRow" unique_id=1968406159]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Time of day"
+vertical_alignment = 1
+
+[node name="TimeSlider" type="HSlider" parent="Panel/Margin/VBox/Scroll/Body/WorldSection/TimeRow" unique_id=680275289]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1439.0
+value = 504.0
+
+[node name="TimeValue" type="Label" parent="Panel/Margin/VBox/Scroll/Body/WorldSection/TimeRow" unique_id=1200482847]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 12
+text = "8:24 AM"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="DayButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/WorldSection" unique_id=1047972796]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Skip to the next day"
+script = ExtResource("2")
+
+[node name="ProgressSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=1992918180]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection" unique_id=865611113]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ProgressTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/Head" unique_id=849467096]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "PROGRESSION"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/Head" unique_id=336986372]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TierRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection" unique_id=134069954]
+layout_mode = 2
+
+[node name="L" type="Label" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/TierRow" unique_id=1889110798]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Perk tier"
+vertical_alignment = 1
+
+[node name="TierAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/TierRow" unique_id=448463294]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TierButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/TierRow" unique_id=417069542]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 36)
+layout_mode = 2
+text = "Set tier"
+script = ExtResource("2")
+
+[node name="RespectRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection" unique_id=1116613574]
+layout_mode = 2
+
+[node name="GangPicker" type="OptionButton" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/RespectRow" unique_id=1544270318]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RespectAmount" type="SpinBox" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/RespectRow" unique_id=108229886]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(84, 0)
+layout_mode = 2
+
+[node name="RespectButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/RespectRow" unique_id=707639120]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 36)
+layout_mode = 2
+text = "Add respect"
+script = ExtResource("2")
+
+[node name="QuestRow" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection" unique_id=760202364]
+layout_mode = 2
+
+[node name="QuestPicker" type="OptionButton" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/QuestRow" unique_id=867649917]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="QuestButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/ProgressSection/QuestRow" unique_id=1226198272]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 36)
+layout_mode = 2
+text = "Start quest"
+script = ExtResource("2")
+
+[node name="SaveSection" type="VBoxContainer" parent="Panel/Margin/VBox/Scroll/Body" unique_id=1807265561]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Head" type="HBoxContainer" parent="Panel/Margin/VBox/Scroll/Body/SaveSection" unique_id=649109843]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SaveTitle" type="Label" parent="Panel/Margin/VBox/Scroll/Body/SaveSection/Head" unique_id=1924123841]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.62, 0.62, 1)
+theme_override_font_sizes/font_size = 13
+text = "SAVE"
+
+[node name="Line" type="HSeparator" parent="Panel/Margin/VBox/Scroll/Body/SaveSection/Head" unique_id=1839228569]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="RecaptureMapButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SaveSection" unique_id=665919360]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Recapture map"
+script = ExtResource("2")
+
+[node name="WipeSaveButton" type="Button" parent="Panel/Margin/VBox/Scroll/Body/SaveSection" unique_id=285691044]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.345, 0.31, 1)
+text = "Wipe save"
+script = ExtResource("2")

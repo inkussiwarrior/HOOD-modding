@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://burfnor1e10vi" path="res://scripts/stores/store_shelf.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://coobqs6cv2w22" path="res://assets/Furniture/GroceryStore/gondola_market.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="Shape_base"]
+size = Vector3(2.03, 0.1, 0.97)
+
+[sub_resource type="BoxShape3D" id="Shape_spine"]
+size = Vector3(2.03, 1.79, 0.08)
+
+[sub_resource type="BoxShape3D" id="Shape_board"]
+size = Vector3(2, 0.03, 0.88)
+
+[sub_resource type="BoxShape3D" id="Shape_cap"]
+size = Vector3(2.056, 0.04, 0.08)
+
+[node name="Gondola" type="Node3D" unique_id=1418200101]
+editor_description = "Two-sided market gondola (gondola_market.glb): the same StoreShelf as sale_shelf.tscn. Each board gets packed_columns blocks on the front (+Z) and the back (-Z, turned round); back_items sets the back face's sections (empty: same as the front). On a wall set two_sided off so only the front sells."
+script = ExtResource("1")
+model = ExtResource("2")
+kit_item = &"store_gondola"
+packed_columns = 3
+two_sided = true
+face_offset = 0.245
+board_heights = PackedFloat32Array(0.1, 0.47, 0.82, 1.17, 1.52)
+width = 1.96
+depth = 0.38
+
+[node name="Sockets" type="Node3D" parent="." unique_id=1418200102]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1418200103]
+collision_mask = 0
+
+[node name="Base" type="CollisionShape3D" parent="Body" unique_id=1418200104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+shape = SubResource("Shape_base")
+
+[node name="Spine" type="CollisionShape3D" parent="Body" unique_id=1418200105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.995, 0)
+shape = SubResource("Shape_spine")
+
+[node name="Board1" type="CollisionShape3D" parent="Body" unique_id=1418200106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+shape = SubResource("Shape_board")
+
+[node name="Board2" type="CollisionShape3D" parent="Body" unique_id=1418200107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.805, 0)
+shape = SubResource("Shape_board")
+
+[node name="Board3" type="CollisionShape3D" parent="Body" unique_id=1418200108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.155, 0)
+shape = SubResource("Shape_board")
+
+[node name="Board4" type="CollisionShape3D" parent="Body" unique_id=1418200109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.505, 0)
+shape = SubResource("Shape_board")
+
+[node name="Cap" type="CollisionShape3D" parent="Body" unique_id=1418200110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.87, 0)
+shape = SubResource("Shape_cap")

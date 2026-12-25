@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://yabej0ak6kip" path="res://assets/Furniture/ApartmentFurniturePSX/props/oven.glb" id="2"]
+
+[node name="Oven" type="StaticBody3D" unique_id=48000476]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"oven"
+furniture_name = "Oven"
+extra_group = &"oven"
+
+[node name="Model" parent="." unique_id=543187664 instance=ExtResource("2")]

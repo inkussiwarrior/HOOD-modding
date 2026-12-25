@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cvayniwanqpkj"]
+
+[ext_resource type="Script" uid="uid://duo27d0icnfwr" path="res://scripts/props/couch.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://chqah10xoxao5" path="res://assets/Furniture/ApartmentFurniturePSX/props/chair4.glb" id="2"]
+
+[node name="Chair4" type="StaticBody3D" unique_id=1839006982]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"chair_4"
+furniture_name = "Kitchen Chair"
+seat_count = 1
+sit_height = 0.45
+seated_eye_height = 1.05
+
+[node name="Model" parent="." unique_id=908443806 instance=ExtResource("2")]
+
+[node name="SitPoints" type="Node3D" parent="." unique_id=921131880]
+
+[node name="Sit_0" type="Marker3D" parent="SitPoints" unique_id=374911868]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.002, 0.60390204, 0.032)
+gizmo_extents = 0.28
+
+[node name="Stand" type="Marker3D" parent="SitPoints" unique_id=876397815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002, 0, 0.812)
+gizmo_extents = 0.18

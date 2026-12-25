@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://duo27d0icnfwr" path="res://scripts/props/couch.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/props/casino_chair_model.tscn" id="2"]
+
+[node name="CasinoChair" type="StaticBody3D" unique_id=693616636]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"conference_chair"
+furniture_name = "Casino Chair"
+seat_count = 1
+sit_height = 0.46
+seated_eye_height = 0.92
+
+[node name="Model" parent="." unique_id=2110062900 instance=ExtResource("2")]
+
+[node name="SitPoints" type="Node3D" parent="." unique_id=1960474073]
+
+[node name="Sit_0" type="Marker3D" parent="SitPoints" unique_id=344089439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -0.04)
+gizmo_extents = 0.28
+
+[node name="Stand" type="Marker3D" parent="SitPoints" unique_id=1191738796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+gizmo_extents = 0.18

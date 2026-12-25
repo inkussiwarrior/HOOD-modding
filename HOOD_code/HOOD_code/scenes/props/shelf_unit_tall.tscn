@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b4k6l2hsn47c" path="res://scripts/props/storage_furniture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cug2l1plvffu2" path="res://assets/Furniture/ApartmentFurniturePSX/props/shelves2.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[node name="ShelfUnitTall" type="StaticBody3D" unique_id=1133114435]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+refund_item_id = &"shelf_unit_tall"
+storage_label = "Shelf"
+physical = true
+house_loot = &""
+
+[node name="Model" parent="." unique_id=623971434 instance=ExtResource("2")]
+
+[node name="Inventory" type="Node" parent="." unique_id=308239182]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1992570298]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Shelf"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="Shelves" type="Area3D" parent="." unique_id=926857242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1565, 0.04)
+script = ExtResource("5")
+size = Vector3(2.64, 2.187, 0.63)
+open_faces = 2
+entry_margin = 0.25
+shelves = PackedFloat32Array(0.561, 1.122, 1.683)
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray()
+
+[node name="Top" type="Area3D" parent="." unique_id=185963609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.482, 0.04)
+script = ExtResource("5")
+size = Vector3(2.72, 0.35, 0.63)
+open_faces = 31
+entry_margin = 0.2
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray()

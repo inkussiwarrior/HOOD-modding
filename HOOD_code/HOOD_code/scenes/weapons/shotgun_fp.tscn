@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://domms52g1v4c6" path="res://scripts/weapons/shotgun_viewmodel.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://vltst5mk4v4u" path="res://assets/FirstPersonAnims/Shotgun/BaseShotgun.glb" id="2"]
+
+[node name="ShotgunView" type="Node3D" unique_id=1061185668]
+script = ExtResource("1")
+flash_scale = 1.6
+
+[node name="Model" parent="." unique_id=1155137718 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=281591018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.133, -0.032, -0.91)
+gizmo_extents = 0.08

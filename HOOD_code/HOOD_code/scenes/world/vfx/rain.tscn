@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" uid="uid://e446bq3gg1mh" path="res://shaders/rain_streaks.gdshader" id="1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rain"]
+resource_name = "rain_streaks"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/tint = Color(0.78, 0.83, 0.9, 0.42)
+shader_parameter/amount = 1.0
+shader_parameter/radius = 10.0
+shader_parameter/height = 12.0
+shader_parameter/below = 5.0
+shader_parameter/fall_speed = 19.0
+shader_parameter/slant = Vector2(0.1, 0.04)
+shader_parameter/clearance = 1.4
+
+[sub_resource type="QuadMesh" id="QuadMesh_rain"]
+size = Vector2(0.025, 0.55)
+
+[sub_resource type="MultiMesh" id="MultiMesh_rain"]
+transform_format = 1
+mesh = SubResource("QuadMesh_rain")
+
+[node name="Rain" type="MultiMeshInstance3D" unique_id=1590251462]
+editor_description = "Weather rain (scripts/autoload/weather.gd): one MultiMesh whose shader (shaders/rain_streaks.gdshader) places every streak round the camera. No particle system, no collision, no lights. Weather sets the instance count (RAIN_MAX_PARTICLES) and drives the tint, amount and clearance parameters. The custom AABB keeps it drawn wherever the camera is."
+material_override = SubResource("ShaderMaterial_rain")
+cast_shadow = 0
+custom_aabb = AABB(-100000, -10000, -100000, 200000, 20000, 200000)
+gi_mode = 0
+multimesh = SubResource("MultiMesh_rain")

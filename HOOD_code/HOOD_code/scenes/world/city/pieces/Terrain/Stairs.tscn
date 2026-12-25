@@ -1,0 +1,42 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/Stairs.res" id="1"]
+[ext_resource type="Material" path="res://resources/world/city/g_wall.tres" id="2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ramp"]
+points = PackedVector3Array(0, -0.1, 0.133, 0, -0.1, 0.734, 0, -6.254, 12.146, 0, -6.254, 0.133, 8, -0.1, 0.133, 8, -0.1, 0.734, 8, -6.254, 12.146, 8, -6.254, 0.133)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_285so"]
+_surfaces = [{
+"aabb": AABB(-0.3, -6.45, 0.133, 8.6, 6.37, 12.013),
+"format": 34359738375,
+"material": ExtResource("2"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 72,
+"vertex_data": PackedByteArray("mpmZvmZmzsAnMQg+mpmZvu58x8AEVkJBmpmZvmZmzsAEVkJBCtejPGZmzsAnMQg+CtejPGZmzsAEVkJBCtejPO58x8AEVkJBmpmZvmZmzsAnMQg+mpmZvgrXo70nMQg+mpmZvu58x8AEVkJBCtejPGZmzsAnMQg+CtejPO58x8AEVkJBCtejPArXo70nMQg+mpmZvmZmzsAnMQg+mpmZvmZmzsAEVkJBCtejPGZmzsAEVkJBmpmZvmZmzsAnMQg+CtejPGZmzsAEVkJBCtejPGZmzsAnMQg+mpmZvmZmzsAEVkJBmpmZvu58x8AEVkJBCtejPO58x8AEVkJBmpmZvmZmzsAEVkJBCtejPO58x8AEVkJBCtejPGZmzsAEVkJBmpmZvu58x8AEVkJBmpmZvgrXo70nMQg+CtejPArXo70nMQg+mpmZvu58x8AEVkJBCtejPArXo70nMQg+CtejPO58x8AEVkJBmpmZvgrXo70nMQg+mpmZvmZmzsAnMQg+CtejPGZmzsAnMQg+mpmZvgrXo70nMQg+CtejPGZmzsAnMQg+CtejPArXo70nMQg+KVz/QGZmzsAnMQg+KVz/QO58x8AEVkJBKVz/QGZmzsAEVkJBzcwEQWZmzsAnMQg+zcwEQWZmzsAEVkJBzcwEQe58x8AEVkJBKVz/QGZmzsAnMQg+KVz/QArXo70nMQg+KVz/QO58x8AEVkJBzcwEQWZmzsAnMQg+zcwEQe58x8AEVkJBzcwEQQrXo70nMQg+KVz/QGZmzsAnMQg+KVz/QGZmzsAEVkJBzcwEQWZmzsAEVkJBKVz/QGZmzsAnMQg+zcwEQWZmzsAEVkJBzcwEQWZmzsAnMQg+KVz/QGZmzsAEVkJBKVz/QO58x8AEVkJBzcwEQe58x8AEVkJBKVz/QGZmzsAEVkJBzcwEQe58x8AEVkJBzcwEQWZmzsAEVkJBKVz/QO58x8AEVkJBKVz/QArXo70nMQg+zcwEQQrXo70nMQg+KVz/QO58x8AEVkJBzcwEQQrXo70nMQg+zcwEQe58x8AEVkJBKVz/QArXo70nMQg+KVz/QGZmzsAnMQg+zcwEQWZmzsAnMQg+KVz/QArXo70nMQg+zcwEQWZmzsAnMQg+zcwEQQrXo70nMQg+AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3+j1N83iLb/f6PU3zeItv9/o9TfN4i2/3+j1N83iLb/f6PU3zeItv9/o9TfN4i2//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3+j1N83iLb/f6PU3zeItv9/o9TfN4i2/3+j1N83iLb/f6PU3zeItv9/o9TfN4i2//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_46slh"]
+points = PackedVector3Array(-0.3, -6.45, 0.133, -0.3, -6.45, 12.146, -0.3, -6.234, 12.146, -0.3, -0.08, 0.133, 0.02, -6.45, 0.133, 0.02, -6.45, 12.146, 0.02, -6.234, 12.146, 0.02, -0.08, 0.133)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vrr0j"]
+points = PackedVector3Array(7.98, -6.45, 0.133, 7.98, -6.45, 12.146, 7.98, -6.234, 12.146, 7.98, -0.08, 0.133, 8.3, -6.45, 0.133, 8.3, -6.45, 12.146, 8.3, -6.234, 12.146, 8.3, -0.08, 0.133)
+
+[node name="Stairs" type="StaticBody3D" unique_id=621651584]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1594999330]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1243912716]
+editor_description = "Smooth ramp through the step noses (top tread flush with the upper ground, foot on the lower ground at the last step's edge): no per-step collision, so feet and cameras glide."
+shape = SubResource("ConvexPolygonShape3D_ramp")
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=2085280186]
+mesh = SubResource("ArrayMesh_285so")
+
+[node name="BaseShape1" type="CollisionShape3D" parent="." unique_id=675457573]
+shape = SubResource("ConvexPolygonShape3D_46slh")
+
+[node name="BaseShape2" type="CollisionShape3D" parent="." unique_id=85540466]
+shape = SubResource("ConvexPolygonShape3D_vrr0j")

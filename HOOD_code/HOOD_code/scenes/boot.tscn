@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://5hrg6ffwl2ck"]
+
+[ext_resource type="Script" uid="uid://cdi7x37w5pykw" path="res://scripts/boot.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/phone_window.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://5db1hu64thal" path="res://scenes/ui/inventory_window.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/map_window.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/ui/crafting_window.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bi54iy83lgwa" path="res://scenes/ui/packaging_window.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_window.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/ui/debug_window.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_window.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://1ay4ixorog4q" path="res://scenes/ui/main_menu.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_play_window.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_save_slots_window.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_settings_window.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_credits_window.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_language_window.tscn" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/ui/menu_mods_window.tscn" id="17"]
+[ext_resource type="PackedScene" path="res://scenes/ui/bug_report_window.tscn" id="18"]
+[ext_resource type="PackedScene" path="res://scenes/ui/tutorial_window.tscn" id="19"]
+[ext_resource type="PackedScene" path="res://scenes/ui/character_creator_window.tscn" id="20"]
+[ext_resource type="PackedScene" path="res://scenes/ui/shop_window.tscn" id="21"]
+[ext_resource type="PackedScene" path="res://scenes/ui/clothing_shop_window.tscn" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/ui/car_customize_window.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/ui/car_dealer_window.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/ui/sell_window.tscn" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/ui/lockpick_window.tscn" id="26"]
+[ext_resource type="PackedScene" path="res://scenes/ui/atm_breach_window.tscn" id="27"]
+[ext_resource type="PackedScene" path="res://scenes/ui/car_lockpick_window.tscn" id="28"]
+[ext_resource type="PackedScene" path="res://scenes/ui/defuse_window.tscn" id="29"]
+[ext_resource type="PackedScene" path="res://scenes/ui/grinder_window.tscn" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/ui/atm_window.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://scenes/ui/zakaria_rack_window.tscn" id="32"]
+[ext_resource type="PackedScene" path="res://scenes/ui/rack_power_window.tscn" id="33"]
+[ext_resource type="PackedScene" path="res://scenes/ui/fuse_box_window.tscn" id="34"]
+[ext_resource type="PackedScene" path="res://scenes/ui/mission_planner_window.tscn" id="35"]
+[ext_resource type="PackedScene" path="res://scenes/ui/store_manager_window.tscn" id="36"]
+[ext_resource type="PackedScene" path="res://scenes/ui/tip_window.tscn" id="37"]
+[ext_resource type="PackedScene" path="res://scenes/ui/estate_cinematic_window.tscn" id="38"]
+[ext_resource type="PackedScene" path="res://scenes/ui/heist_summary_window.tscn" id="39"]
+
+[node name="Boot" type="Node" unique_id=378263062]
+script = ExtResource("1")
+
+[node name="GameView" type="SubViewportContainer" parent="." unique_id=972953452]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+stretch_shrink = 2
+
+[node name="Viewport" type="SubViewport" parent="GameView" unique_id=1753084529]
+own_world_3d = true
+handle_input_locally = false
+use_occlusion_culling = true
+audio_listener_enable_3d = true
+size = Vector2i(320, 180)
+render_target_update_mode = 4
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=1035538803]
+layer = 2
+
+[node name="UIRoot" type="Control" parent="UILayer" unique_id=1650284884]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Hud" parent="UILayer/UIRoot" unique_id=905252015 instance=ExtResource("2")]
+layout_mode = 1
+
+[node name="PhoneWindow" parent="UILayer/UIRoot" unique_id=1267645820 instance=ExtResource("3")]
+layout_mode = 1
+
+[node name="InventoryWindow" parent="UILayer/UIRoot" unique_id=1675360931 instance=ExtResource("4")]
+layout_mode = 1
+
+[node name="MapWindow" parent="UILayer/UIRoot" unique_id=2000317606 instance=ExtResource("5")]
+layout_mode = 1
+
+[node name="CraftingWindow" parent="UILayer/UIRoot" unique_id=1979250702 instance=ExtResource("6")]
+layout_mode = 1
+
+[node name="PackagingWindow" parent="UILayer/UIRoot" unique_id=874299135 instance=ExtResource("7")]
+layout_mode = 1
+
+[node name="DialogueWindow" parent="UILayer/UIRoot" unique_id=128505457 instance=ExtResource("8")]
+layout_mode = 1
+
+[node name="DebugWindow" parent="UILayer/UIRoot" unique_id=60559824 instance=ExtResource("9")]
+layout_mode = 1
+
+[node name="PauseWindow" parent="UILayer/UIRoot" unique_id=137292747 instance=ExtResource("10")]
+layout_mode = 1
+
+[node name="MainMenu" parent="UILayer/UIRoot" unique_id=1913547066 instance=ExtResource("11")]
+layout_mode = 1
+
+[node name="MenuPlayWindow" parent="UILayer/UIRoot" unique_id=21493362 instance=ExtResource("12")]
+layout_mode = 1
+
+[node name="MenuSaveSlotsWindow" parent="UILayer/UIRoot" unique_id=2033475528 instance=ExtResource("13")]
+layout_mode = 1
+
+[node name="MenuSettingsWindow" parent="UILayer/UIRoot" unique_id=2034488659 instance=ExtResource("14")]
+layout_mode = 1
+
+[node name="MenuCreditsWindow" parent="UILayer/UIRoot" unique_id=1337107833 instance=ExtResource("15")]
+layout_mode = 1
+
+[node name="MenuLanguageWindow" parent="UILayer/UIRoot" unique_id=188737866 instance=ExtResource("16")]
+layout_mode = 1
+
+[node name="MenuModsWindow" parent="UILayer/UIRoot" unique_id=1282015843 instance=ExtResource("17")]
+layout_mode = 1
+
+[node name="BugReportWindow" parent="UILayer/UIRoot" unique_id=130748890 instance=ExtResource("18")]
+layout_mode = 1
+
+[node name="TutorialWindow" parent="UILayer/UIRoot" unique_id=52954790 instance=ExtResource("19")]
+layout_mode = 1
+
+[node name="CharacterCreatorWindow" parent="UILayer/UIRoot" unique_id=1463674703 instance=ExtResource("20")]
+layout_mode = 1
+
+[node name="ShopWindow" parent="UILayer/UIRoot" unique_id=1655147137 instance=ExtResource("21")]
+layout_mode = 1
+
+[node name="ClothingShopWindow" parent="UILayer/UIRoot" unique_id=578270243 instance=ExtResource("22")]
+layout_mode = 1
+
+[node name="CarCustomizeWindow" parent="UILayer/UIRoot" unique_id=1106988699 instance=ExtResource("23")]
+layout_mode = 1
+
+[node name="CarDealerWindow" parent="UILayer/UIRoot" unique_id=1043419402 instance=ExtResource("24")]
+layout_mode = 1
+
+[node name="SellWindow" parent="UILayer/UIRoot" unique_id=1294368783 instance=ExtResource("25")]
+layout_mode = 1
+
+[node name="LockpickWindow" parent="UILayer/UIRoot" unique_id=2090465836 instance=ExtResource("26")]
+layout_mode = 1
+
+[node name="AtmBreachWindow" parent="UILayer/UIRoot" unique_id=1034650617 instance=ExtResource("27")]
+layout_mode = 1
+
+[node name="CarLockpickWindow" parent="UILayer/UIRoot" unique_id=1567430876 instance=ExtResource("28")]
+layout_mode = 1
+
+[node name="DefuseWindow" parent="UILayer/UIRoot" unique_id=980624675 instance=ExtResource("29")]
+layout_mode = 1
+
+[node name="GrinderWindow" parent="UILayer/UIRoot" unique_id=2121242304 instance=ExtResource("30")]
+layout_mode = 1
+
+[node name="AtmWindow" parent="UILayer/UIRoot" unique_id=905680365 instance=ExtResource("31")]
+layout_mode = 1
+
+[node name="ZakariaRackWindow" parent="UILayer/UIRoot" unique_id=491158770 instance=ExtResource("32")]
+layout_mode = 1
+
+[node name="RackPowerWindow" parent="UILayer/UIRoot" unique_id=731877763 instance=ExtResource("33")]
+layout_mode = 1
+
+[node name="FuseBoxWindow" parent="UILayer/UIRoot" unique_id=741614863 instance=ExtResource("34")]
+layout_mode = 1
+
+[node name="MissionPlannerWindow" parent="UILayer/UIRoot" unique_id=1521320708 instance=ExtResource("35")]
+layout_mode = 1
+
+[node name="StoreManagerWindow" parent="UILayer/UIRoot" unique_id=1035829137 instance=ExtResource("36")]
+layout_mode = 1
+
+[node name="TipWindow" parent="UILayer/UIRoot" unique_id=1815825389 instance=ExtResource("37")]
+layout_mode = 1
+
+[node name="EstateCinematicWindow" parent="UILayer/UIRoot" unique_id=1227047991 instance=ExtResource("38")]
+layout_mode = 1
+
+[node name="HeistSummaryWindow" parent="UILayer/UIRoot" unique_id=2146946299 instance=ExtResource("39")]
+layout_mode = 1
+
+[node name="FadeLayer" type="CanvasLayer" parent="." unique_id=1071247235]
+
+[node name="ScreenFade" type="ColorRect" parent="FadeLayer" unique_id=1698220770]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

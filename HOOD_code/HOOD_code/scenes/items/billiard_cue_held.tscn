@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bst8sewhewy52" path="res://scripts/props/billiards/billiard_cue_pose.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://prlyclqat55x" path="res://assets/Furniture/CASINO/Billiard_Cue.glb" id="2"]
+
+[node name="BilliardCueHeld" type="Node3D" unique_id=542885564]
+script = ExtResource("1")
+tip_direction = Vector3(-0.28, 1, -0.45)
+grip_from_butt = 0.32
+
+[node name="Model" parent="." unique_id=898835301 instance=ExtResource("2")]

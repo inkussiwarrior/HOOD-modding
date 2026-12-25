@@ -1,0 +1,790 @@
+[gd_scene format=3 uid="uid://bbsii5dty11ur"]
+
+[ext_resource type="Script" uid="uid://dvdrv2m8y3tok" path="res://scripts/vehicles/mavs_traffic_path.gd" id="1"]
+
+[sub_resource type="Curve3D" id="Curve3D_block_loop_1"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 126.9336, 0.03, 75.0125, 0, 0, 0, 0, 0, 0, 126.9336, 0.03, 95.125, 0, 0, 0, 0, 0, 0, 126.8568, 0.03, 95.9054, 0, 0, 0, 0, 0, 0, 126.6291, 0.03, 96.6557, 0, 0, 0, 0, 0, 0, 126.2595, 0.03, 97.3473, 0, 0, 0, 0, 0, 0, 125.762, 0.03, 97.9534, 0, 0, 0, 0, 0, 0, 125.1559, 0.03, 98.4509, 0, 0, 0, 0, 0, 0, 124.4643, 0.03, 98.8205, 0, 0, 0, 0, 0, 0, 123.714, 0.03, 99.0481, 0, 0, 0, 0, 0, 0, 122.9336, 0.03, 99.125, 0, 0, 0, 0, 0, 0, 86.875, 0.03, 99.125, 0, 0, 0, 0, 0, 0, 86.0946, 0.03, 99.0481, 0, 0, 0, 0, 0, 0, 85.3443, 0.03, 98.8205, 0, 0, 0, 0, 0, 0, 84.6527, 0.03, 98.4509, 0, 0, 0, 0, 0, 0, 84.0466, 0.03, 97.9534, 0, 0, 0, 0, 0, 0, 83.5491, 0.03, 97.3473, 0, 0, 0, 0, 0, 0, 83.1795, 0.03, 96.6557, 0, 0, 0, 0, 0, 0, 82.9519, 0.03, 95.9054, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 95.125, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 54.9, 0, 0, 0, 0, 0, 0, 82.9519, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, 83.1795, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, 83.5491, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, 84.0466, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, 84.6527, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, 85.3443, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, 86.0946, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, 86.875, 0.03, 50.9, 0, 0, 0, 0, 0, 0, 122.9336, 0.03, 50.9, 0, 0, 0, 0, 0, 0, 123.714, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, 124.4643, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, 125.1559, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, 125.762, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, 126.2595, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, 126.6291, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, 126.8568, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, 126.9336, 0.03, 54.9, 0, 0, 0, 0, 0, 0, 126.9336, 0.03, 75.0125),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 38
+
+[sub_resource type="Curve3D" id="Curve3D_block_loop_2"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 82.875, 0.03, 136.9319, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 106.875, 0, 0, 0, 0, 0, 0, 82.9519, 0.03, 106.0946, 0, 0, 0, 0, 0, 0, 83.1795, 0.03, 105.3443, 0, 0, 0, 0, 0, 0, 83.5491, 0.03, 104.6527, 0, 0, 0, 0, 0, 0, 84.0466, 0.03, 104.0466, 0, 0, 0, 0, 0, 0, 84.6527, 0.03, 103.5491, 0, 0, 0, 0, 0, 0, 85.3443, 0.03, 103.1795, 0, 0, 0, 0, 0, 0, 86.0946, 0.03, 102.9519, 0, 0, 0, 0, 0, 0, 86.875, 0.03, 102.875, 0, 0, 0, 0, 0, 0, 122.9336, 0.03, 102.875, 0, 0, 0, 0, 0, 0, 123.714, 0.03, 102.9519, 0, 0, 0, 0, 0, 0, 124.4643, 0.03, 103.1795, 0, 0, 0, 0, 0, 0, 125.1559, 0.03, 103.5491, 0, 0, 0, 0, 0, 0, 125.762, 0.03, 104.0466, 0, 0, 0, 0, 0, 0, 126.2595, 0.03, 104.6527, 0, 0, 0, 0, 0, 0, 126.6291, 0.03, 105.3443, 0, 0, 0, 0, 0, 0, 126.8568, 0.03, 106.0946, 0, 0, 0, 0, 0, 0, 126.9336, 0.03, 106.875, 0, 0, 0, 0, 0, 0, 126.9336, 0.03, 166.7149, 0, 0, 0, 0, 0, 0, 126.8575, 0.03, 167.4915, 0, 0, 0, 0, 0, 0, 126.632, 0.03, 168.2386, 0, 0, 0, 0, 0, 0, 126.2658, 0.03, 168.9277, 0, 0, 0, 0, 0, 0, 125.7728, 0.03, 169.5326, 0, 0, 0, 0, 0, 0, 125.1717, 0.03, 170.0302, 0, 0, 0, 0, 0, 0, 124.4854, 0.03, 170.4016, 0, 0, 0, 0, 0, 0, 123.74, 0.03, 170.6328, 0, 0, 0, 0, 0, 0, 122.964, 0.03, 170.7148, 0, 0, 0, 0, 0, 0, 86.9054, 0.03, 170.9886, 0, 0, 0, 0, 0, 0, 86.1207, 0.03, 170.917, 0, 0, 0, 0, 0, 0, 85.3653, 0.03, 170.6929, 0, 0, 0, 0, 0, 0, 84.6685, 0.03, 170.3251, 0, 0, 0, 0, 0, 0, 84.0573, 0.03, 169.8279, 0, 0, 0, 0, 0, 0, 83.5555, 0.03, 169.2205, 0, 0, 0, 0, 0, 0, 83.1824, 0.03, 168.5265, 0, 0, 0, 0, 0, 0, 82.9526, 0.03, 167.7729, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 166.9888, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 136.9319),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 38
+
+[sub_resource type="Curve3D" id="Curve3D_block_loop_3"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 13, 0.03, 99.125, 0, 0, 0, 0, 0, 0, -49.125, 0.03, 99.125, 0, 0, 0, 0, 0, 0, -49.9054, 0.03, 99.0481, 0, 0, 0, 0, 0, 0, -50.6557, 0.03, 98.8205, 0, 0, 0, 0, 0, 0, -51.3473, 0.03, 98.4509, 0, 0, 0, 0, 0, 0, -51.9534, 0.03, 97.9534, 0, 0, 0, 0, 0, 0, -52.4509, 0.03, 97.3473, 0, 0, 0, 0, 0, 0, -52.8205, 0.03, 96.6557, 0, 0, 0, 0, 0, 0, -53.0481, 0.03, 95.9054, 0, 0, 0, 0, 0, 0, -53.125, 0.03, 95.125, 0, 0, 0, 0, 0, 0, -53.125, 0.03, 54.9, 0, 0, 0, 0, 0, 0, -53.0481, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, -52.8205, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, -52.4509, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, -51.9534, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, -51.3473, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, -50.6557, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, -49.9054, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, -49.125, 0.03, 50.9, 0, 0, 0, 0, 0, 0, 75.125, 0.03, 50.9, 0, 0, 0, 0, 0, 0, 75.9054, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, 76.6557, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, 77.3473, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, 77.9534, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, 78.4509, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, 78.8205, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, 79.0481, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, 79.125, 0.03, 54.9, 0, 0, 0, 0, 0, 0, 79.125, 0.03, 95.125, 0, 0, 0, 0, 0, 0, 79.0481, 0.03, 95.9054, 0, 0, 0, 0, 0, 0, 78.8205, 0.03, 96.6557, 0, 0, 0, 0, 0, 0, 78.4509, 0.03, 97.3473, 0, 0, 0, 0, 0, 0, 77.9534, 0.03, 97.9534, 0, 0, 0, 0, 0, 0, 77.3473, 0.03, 98.4509, 0, 0, 0, 0, 0, 0, 76.6557, 0.03, 98.8205, 0, 0, 0, 0, 0, 0, 75.9054, 0.03, 99.0481, 0, 0, 0, 0, 0, 0, 75.125, 0.03, 99.125, 0, 0, 0, 0, 0, 0, 13, 0.03, 99.125),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 38
+
+[sub_resource type="Curve3D" id="Curve3D_block_loop_4"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -133.625, 0.03, 106.5125, 0, 0, 0, 0, 0, 0, -133.625, 0.03, 54.9, 0, 0, 0, 0, 0, 0, -133.5481, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, -133.3205, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, -132.9509, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, -132.4534, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, -131.8473, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, -131.1557, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, -130.4054, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, -129.625, 0.03, 50.9, 0, 0, 0, 0, 0, 0, -60.875, 0.03, 50.9, 0, 0, 0, 0, 0, 0, -60.0946, 0.03, 50.9769, 0, 0, 0, 0, 0, 0, -59.3443, 0.03, 51.2045, 0, 0, 0, 0, 0, 0, -58.6527, 0.03, 51.5741, 0, 0, 0, 0, 0, 0, -58.0466, 0.03, 52.0716, 0, 0, 0, 0, 0, 0, -57.5491, 0.03, 52.6777, 0, 0, 0, 0, 0, 0, -57.1795, 0.03, 53.3693, 0, 0, 0, 0, 0, 0, -56.9519, 0.03, 54.1196, 0, 0, 0, 0, 0, 0, -56.875, 0.03, 54.9, 0, 0, 0, 0, 0, 0, -56.875, 0.03, 101, 0, 0, 0, 0, 0, 0, -56.875, 0.03, 158.125, 0, 0, 0, 0, 0, 0, -56.9519, 0.03, 158.9054, 0, 0, 0, 0, 0, 0, -57.1795, 0.03, 159.6557, 0, 0, 0, 0, 0, 0, -57.5491, 0.03, 160.3473, 0, 0, 0, 0, 0, 0, -58.0466, 0.03, 160.9534, 0, 0, 0, 0, 0, 0, -58.6527, 0.03, 161.4509, 0, 0, 0, 0, 0, 0, -59.3443, 0.03, 161.8205, 0, 0, 0, 0, 0, 0, -60.0946, 0.03, 162.0481, 0, 0, 0, 0, 0, 0, -60.875, 0.03, 162.125, 0, 0, 0, 0, 0, 0, -129.625, 0.03, 162.125, 0, 0, 0, 0, 0, 0, -130.4054, 0.03, 162.0481, 0, 0, 0, 0, 0, 0, -131.1557, 0.03, 161.8205, 0, 0, 0, 0, 0, 0, -131.8473, 0.03, 161.4509, 0, 0, 0, 0, 0, 0, -132.4534, 0.03, 160.9534, 0, 0, 0, 0, 0, 0, -132.9509, 0.03, 160.3473, 0, 0, 0, 0, 0, 0, -133.3205, 0.03, 159.6557, 0, 0, 0, 0, 0, 0, -133.5481, 0.03, 158.9054, 0, 0, 0, 0, 0, 0, -133.625, 0.03, 158.125, 0, 0, 0, 0, 0, 0, -133.625, 0.03, 106.5125),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 39
+
+[sub_resource type="Curve3D" id="Curve3D_block_loop_5"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 13.7512, 0.03, 178.4838, 0, 0, 0, 0, 0, 0, -49.125, 0.03, 178.4838, 0, 0, 0, 0, 0, 0, -49.9054, 0.03, 178.407, 0, 0, 0, 0, 0, 0, -50.6557, 0.03, 178.1793, 0, 0, 0, 0, 0, 0, -51.3473, 0.03, 177.8097, 0, 0, 0, 0, 0, 0, -51.9534, 0.03, 177.3123, 0, 0, 0, 0, 0, 0, -52.4509, 0.03, 176.7061, 0, 0, 0, 0, 0, 0, -52.8205, 0.03, 176.0146, 0, 0, 0, 0, 0, 0, -53.0481, 0.03, 175.2642, 0, 0, 0, 0, 0, 0, -53.125, 0.03, 174.4838, 0, 0, 0, 0, 0, 0, -53.125, 0.03, 164, 0, 0, 0, 0, 0, 0, -53.125, 0.03, 106.875, 0, 0, 0, 0, 0, 0, -53.0481, 0.03, 106.0946, 0, 0, 0, 0, 0, 0, -52.8205, 0.03, 105.3443, 0, 0, 0, 0, 0, 0, -52.4509, 0.03, 104.6527, 0, 0, 0, 0, 0, 0, -51.9534, 0.03, 104.0466, 0, 0, 0, 0, 0, 0, -51.3473, 0.03, 103.5491, 0, 0, 0, 0, 0, 0, -50.6557, 0.03, 103.1795, 0, 0, 0, 0, 0, 0, -49.9054, 0.03, 102.9519, 0, 0, 0, 0, 0, 0, -49.125, 0.03, 102.875, 0, 0, 0, 0, 0, 0, 75.125, 0.03, 102.875, 0, 0, 0, 0, 0, 0, 75.9054, 0.03, 102.9519, 0, 0, 0, 0, 0, 0, 76.6557, 0.03, 103.1795, 0, 0, 0, 0, 0, 0, 77.3473, 0.03, 103.5491, 0, 0, 0, 0, 0, 0, 77.9534, 0.03, 104.0466, 0, 0, 0, 0, 0, 0, 78.4509, 0.03, 104.6527, 0, 0, 0, 0, 0, 0, 78.8205, 0.03, 105.3443, 0, 0, 0, 0, 0, 0, 79.0481, 0.03, 106.0946, 0, 0, 0, 0, 0, 0, 79.125, 0.03, 106.875, 0, 0, 0, 0, 0, 0, 79.125, 0.03, 172.9335, 0, 0, 0, 0, 0, 0, 79.125, 0.03, 175.9862, 0, 0, 0, 0, 0, 0, 79.085045, 0.03, 178.55746, 0, 0, 0, 0, 0, 0, 76.6274, 0.03, 178.4838, 0, 0, 0, 0, 0, 0, 13.7512, 0.03, 178.4838),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 34
+
+[sub_resource type="Curve3D" id="Curve3D_outer_loop"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 14.4074, 0.03, 182.2338, 0, 0, 0, 0, 0, 0, 78.6899, 0.03, 182.2338, 0, 0, 0, 0, 0, 0, 79.4166, 0.03, 182.1702, 0, 0, 0, 0, 0, 0, 80.1213, 0.03, 181.9814, 0, 0, 0, 0, 0, 0, 80.7824, 0.03, 181.6731, 0, 0, 0, 0, 0, 0, 81.38, 0.03, 181.2547, 0, 0, 0, 0, 0, 0, 81.8959, 0.03, 180.7388, 0, 0, 0, 0, 0, 0, 82.3143, 0.03, 180.1413, 0, 0, 0, 0, 0, 0, 82.6226, 0.03, 179.4801, 0, 0, 0, 0, 0, 0, 82.8114, 0.03, 178.7755, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 178.0487, 0, 0, 0, 0, 0, 0, 82.875, 0.03, 177.3121, 0, 0, 0, 0, 0, 0, 82.9968, 0.03, 176.5396, 0, 0, 0, 0, 0, 0, 83.3502, 0.03, 175.8419, 0, 0, 0, 0, 0, 0, 83.9011, 0.03, 175.2868, 0, 0, 0, 0, 0, 0, 84.5961, 0.03, 174.9281, 0, 0, 0, 0, 0, 0, 85.3677, 0.03, 174.8004, 0, 0, 0, 0, 0, 0, 123.7868, 0.03, 174.5086, 0, 0, 0, 0, 0, 0, 124.5664, 0.03, 174.4591, 0, 0, 0, 0, 0, 0, 125.3356, 0.03, 174.323, 0, 0, 0, 0, 0, 0, 126.085, 0.03, 174.1021, 0, 0, 0, 0, 0, 0, 126.805, 0.03, 173.7991, 0, 0, 0, 0, 0, 0, 127.4867, 0.03, 173.4176, 0, 0, 0, 0, 0, 0, 128.1217, 0.03, 172.9627, 0, 0, 0, 0, 0, 0, 128.7021, 0.03, 172.4398, 0, 0, 0, 0, 0, 0, 129.2206, 0.03, 171.8554, 0, 0, 0, 0, 0, 0, 129.6708, 0.03, 171.217, 0, 0, 0, 0, 0, 0, 130.047, 0.03, 170.5323, 0, 0, 0, 0, 0, 0, 130.3446, 0.03, 169.81, 0, 0, 0, 0, 0, 0, 130.5598, 0.03, 169.0591, 0, 0, 0, 0, 0, 0, 130.69, 0.03, 168.2888, 0, 0, 0, 0, 0, 0, 130.7336, 0.03, 167.5088, 0, 0, 0, 0, 0, 0, 130.7336, 0.03, 101, 0, 0, 0, 0, 0, 0, 130.7336, 0.03, 54.1, 0, 0, 0, 0, 0, 0, 130.6896, 0.03, 53.3162, 0, 0, 0, 0, 0, 0, 130.5581, 0.03, 52.5424, 0, 0, 0, 0, 0, 0, 130.3408, 0.03, 51.788, 0, 0, 0, 0, 0, 0, 130.0404, 0.03, 51.0628, 0, 0, 0, 0, 0, 0, 129.6607, 0.03, 50.3758, 0, 0, 0, 0, 0, 0, 129.2064, 0.03, 49.7356, 0, 0, 0, 0, 0, 0, 128.6834, 0.03, 49.1502, 0, 0, 0, 0, 0, 0, 128.098, 0.03, 48.6272, 0, 0, 0, 0, 0, 0, 127.4578, 0.03, 48.1729, 0, 0, 0, 0, 0, 0, 126.7708, 0.03, 47.7932, 0, 0, 0, 0, 0, 0, 126.0456, 0.03, 47.4928, 0, 0, 0, 0, 0, 0, 125.2913, 0.03, 47.2755, 0, 0, 0, 0, 0, 0, 124.5174, 0.03, 47.144, 0, 0, 0, 0, 0, 0, 123.7336, 0.03, 47.1, 0, 0, 0, 0, 0, 0, 81, 0.03, 47.1, 0, 0, 0, 0, 0, 0, -55, 0.03, 47.1, 0, 0, 0, 0, 0, 0, -130.375, 0.03, 47.1, 0, 0, 0, 0, 0, 0, -131.1588, 0.03, 47.144, 0, 0, 0, 0, 0, 0, -131.9326, 0.03, 47.2755, 0, 0, 0, 0, 0, 0, -132.687, 0.03, 47.4928, 0, 0, 0, 0, 0, 0, -133.4122, 0.03, 47.7932, 0, 0, 0, 0, 0, 0, -134.0992, 0.03, 48.1729, 0, 0, 0, 0, 0, 0, -134.7394, 0.03, 48.6272, 0, 0, 0, 0, 0, 0, -135.3248, 0.03, 49.1502, 0, 0, 0, 0, 0, 0, -135.8478, 0.03, 49.7356, 0, 0, 0, 0, 0, 0, -136.3021, 0.03, 50.3758, 0, 0, 0, 0, 0, 0, -136.6818, 0.03, 51.0628, 0, 0, 0, 0, 0, 0, -136.9822, 0.03, 51.788, 0, 0, 0, 0, 0, 0, -137.1995, 0.03, 52.5424, 0, 0, 0, 0, 0, 0, -137.331, 0.03, 53.3162, 0, 0, 0, 0, 0, 0, -137.375, 0.03, 54.1, 0, 0, 0, 0, 0, 0, -137.375, 0.03, 158.875, 0, 0, 0, 0, 0, 0, -137.331, 0.03, 159.6588, 0, 0, 0, 0, 0, 0, -137.1995, 0.03, 160.4326, 0, 0, 0, 0, 0, 0, -136.9822, 0.03, 161.187, 0, 0, 0, 0, 0, 0, -136.6818, 0.03, 161.9122, 0, 0, 0, 0, 0, 0, -136.3021, 0.03, 162.5992, 0, 0, 0, 0, 0, 0, -135.8478, 0.03, 163.2394, 0, 0, 0, 0, 0, 0, -135.3248, 0.03, 163.8248, 0, 0, 0, 0, 0, 0, -134.7394, 0.03, 164.3478, 0, 0, 0, 0, 0, 0, -134.0992, 0.03, 164.8021, 0, 0, 0, 0, 0, 0, -133.4122, 0.03, 165.1818, 0, 0, 0, 0, 0, 0, -132.687, 0.03, 165.4822, 0, 0, 0, 0, 0, 0, -131.9326, 0.03, 165.6995, 0, 0, 0, 0, 0, 0, -131.1588, 0.03, 165.831, 0, 0, 0, 0, 0, 0, -130.375, 0.03, 165.875, 0, 0, 0, 0, 0, 0, -60.875, 0.03, 165.875, 0, 0, 0, 0, 0, 0, -60.0946, 0.03, 165.9519, 0, 0, 0, 0, 0, 0, -59.3443, 0.03, 166.1795, 0, 0, 0, 0, 0, 0, -58.6527, 0.03, 166.5491, 0, 0, 0, 0, 0, 0, -58.0466, 0.03, 167.0466, 0, 0, 0, 0, 0, 0, -57.5491, 0.03, 167.6527, 0, 0, 0, 0, 0, 0, -57.1795, 0.03, 168.3443, 0, 0, 0, 0, 0, 0, -56.9519, 0.03, 169.0946, 0, 0, 0, 0, 0, 0, -56.875, 0.03, 169.875, 0, 0, 0, 0, 0, 0, -56.875, 0.03, 175.2338, 0, 0, 0, 0, 0, 0, -56.831, 0.03, 176.0176, 0, 0, 0, 0, 0, 0, -56.6995, 0.03, 176.7915, 0, 0, 0, 0, 0, 0, -56.4822, 0.03, 177.5458, 0, 0, 0, 0, 0, 0, -56.1818, 0.03, 178.271, 0, 0, 0, 0, 0, 0, -55.8021, 0.03, 178.9581, 0, 0, 0, 0, 0, 0, -55.3478, 0.03, 179.5983, 0, 0, 0, 0, 0, 0, -54.8247, 0.03, 180.1836, 0, 0, 0, 0, 0, 0, -54.2394, 0.03, 180.7066, 0, 0, 0, 0, 0, 0, -53.5992, 0.03, 181.1609, 0, 0, 0, 0, 0, 0, -52.9122, 0.03, 181.5406, 0, 0, 0, 0, 0, 0, -52.187, 0.03, 181.841, 0, 0, 0, 0, 0, 0, -51.4326, 0.03, 182.0583, 0, 0, 0, 0, 0, 0, -50.6588, 0.03, 182.1898, 0, 0, 0, 0, 0, 0, -49.875, 0.03, 182.2338, 0, 0, 0, 0, 0, 0, 14.4074, 0.03, 182.2338),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 105
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -0.5, 0.02, 104.75, 0, 0, 0, 0, 0, 0, -0.5, 0.02, -49.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_2"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -16.5, 3.02, -22, 0, 0, 0, 0, 0, 0, -16.5, 3.02, 11.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_3"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -8.5, 0.02, -13.3, 0, 0, 0, 0, 0, 0, -8.5, 0.02, 11.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_4"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -16.5, 3.02, -22, 0, 0, 0, 0, 0, 0, -16.5, 3.02, -33.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_5"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -13, 3.02, -25, 0, 0, 0, 0, 0, 0, -2.25, 0.02, -25),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_6"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -16.5, 3.02, -31.5, 0, 0, 0, 0, 0, 0, -16.5, 3.02, -49.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_7"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -21.25, 3.02, -8, 0, 0, 0, 0, 0, 0, -61.5, 3.02, -8),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_8"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -2.25, 0.02, -34, 0, 0, 0, 0, 0, 0, -10, 0.02, -34),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_9"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -6.125, 0.02, -37.5, 0, 0, 0, 0, 0, 0, -6.125, 0.02, -49.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_10"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 1.25, 0.02, -41, 0, 0, 0, 0, 0, 0, 28.5, 0.02, -41),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -135.5, 0.03, 49, 0, 0, 0, 0, 0, 0, 128.8336, 0.03, 49),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_11"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 28.5, 0.02, -41, 0, 0, 0, 0, 0, 0, 43, -2.98, -41, 0, 0, 0, 0, 0, 0, 140.5, -2.98, -41),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_12"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 45.5, -2.98, -41, 0, 0, 0, 0, 0, 0, 45.5, -2.98, -23.0824),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_13"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 43, -2.98, -28.5, 0, 0, 0, 0, 0, 0, 28.5, -2.98, -28.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_14"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 1.25, 0.02, 71.5, 0, 0, 0, 0, 0, 0, 23.5, 0.02, 71.5, 0, 0, 0, 0, 0, 0, 23.5, 0.02, 58),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_15"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 64.5, -2.98, -38.5, 0, 0, 0, 0, 0, 0, 64.5, -2.98, -20),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_16"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 72, -2.98, -27.75, 0, 0, 0, 0, 0, 0, 119.5836, -2.98, -27.75),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_17"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -5.25, 0.02, 63, 0, 0, 0, 0, 0, 0, -34.5, 0.02, 63),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_19"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -36, 0.02, 73.5, 0, 0, 0, 0, 0, 0, -36, 0.02, 58),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_18"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -5.25, 0.02, 77.5, 0, 0, 0, 0, 0, 0, -38.5, 0.02, 77.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_20"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -44.5, 0.02, 58, 0, 0, 0, 0, 0, 0, -44.5, 0.02, 93),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_2"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -55, 0.03, 55, 0, 0, 0, 0, 0, 0, -55, 0.03, 180.3588),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_3"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -55, 0.03, 101, 0, 0, 0, 0, 0, 0, 172, 0.03, 101),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_4"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 81, 0.03, 49, 0, 0, 0, 0, 0, 0, 81, 0.03, 177.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_23"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -46.5, 5.02, 155.25, 0, 0, 0, 0, 0, 0, 5, 5.02, 155),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_24"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -46.25, 0.02, 162.5, 0, 0, 0, 0, 0, 0, -11.5, 5.02, 163, 0, 0, 0, 0, 0, 0, 5, 5.02, 163),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_5"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 128.8336, 0.03, 172.5, 0, 0, 0, 0, 0, 0, 128.8336, 0.03, -10.5, 0, 0, 0, 0, 0, 0, 128.8336, -2.97, -38.5),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_6"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 138.0836, 0.03, 172.5, 0, 0, 0, 0, 0, 0, 77.2497, 0.03, 172.962),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_7"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 147, 0.03, 109.75, 0, 0, 0, 0, 0, 0, 147, 0.03, 202.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_21"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -63.75, 0.02, 77.5, 0, 0, 0, 0, 0, 0, -128.5, 0.02, 77.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_8"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -135.5, 0.03, 40, 0, 0, 0, 0, 0, 0, -135.5, 0.03, 178),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_9"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -55, 0.03, 164, 0, 0, 0, 0, 0, 0, -135.5, 0.03, 164),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_road_10"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -58.75, 0.03, 180.3588, 0, 0, 0, 0, 0, 0, 85, 0.03, 180.3588),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_22"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -80.5, 0.02, 155.25, 0, 0, 0, 0, 0, 0, -80.5, 0.02, 97.5),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_graph_dark_road_25"]
+bake_interval = 0.5
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 34, 0.02, 180.3588, 0, 0, 0, 0, 0, 0, 34, 0.02, 109.75),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[node name="Lanes" type="Node3D" unique_id=684234655]
+editor_description = "Generated by tools/brookhatten_routes.gd (do not edit by hand; re-run the tool). Closed loops = one per block of the street graph (clockwise) plus the outside (counter-clockwise), right-hand lanes, each lane in exactly one loop. Graph* = car-free centrelines for the police chase planner."
+
+[node name="BlockLoop1" type="Path3D" parent="." unique_id=1946646338]
+editor_description = "Block loop (clockwise): Road -> Road5 -> Road3 -> Road4. 178 m, 4 turns."
+curve = SubResource("Curve3D_block_loop_1")
+script = ExtResource("1")
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="BlockLoop2" type="Path3D" parent="." unique_id=1946646339]
+editor_description = "Block loop (clockwise): Road3 -> Road5 -> Road6 -> Road4. 217 m, 4 turns."
+curve = SubResource("Curve3D_block_loop_2")
+script = ExtResource("1")
+vehicle_count = 3
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="BlockLoop3" type="Path3D" parent="." unique_id=1946646340]
+editor_description = "Block loop (clockwise): Road -> Road4 -> Road3 -> Road2. 354 m, 4 turns."
+curve = SubResource("Curve3D_block_loop_3")
+script = ExtResource("1")
+vehicle_count = 4
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="BlockLoop4" type="Path3D" parent="." unique_id=1946646341]
+editor_description = "Block loop (clockwise): Road -> Road2 -> Road9 -> Road8. 369 m, 4 turns."
+curve = SubResource("Curve3D_block_loop_4")
+script = ExtResource("1")
+vehicle_count = 4
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="BlockLoop5" type="Path3D" parent="." unique_id=1946646342]
+editor_description = "Block loop (clockwise): Road2 -> Road3 -> Road4 -> Road10 -> Road2. 409 m, 4 turns."
+curve = SubResource("Curve3D_block_loop_5")
+script = ExtResource("1")
+vehicle_count = 4
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="OuterLoop" type="Path3D" parent="." unique_id=1793252981]
+editor_description = "Outside loop (counter-clockwise): Road -> Road8 -> Road9 -> Road2 -> Road10 -> Road4 -> Road6 -> Road5 -> Road. 787 m, 8 turns."
+curve = SubResource("Curve3D_outer_loop")
+script = ExtResource("1")
+vehicle_count = 4
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 9.0
+police_chance = 0.1
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad" type="Path3D" parent="." unique_id=106458438]
+curve = SubResource("Curve3D_graph_dark_road")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad2" type="Path3D" parent="." unique_id=313128504]
+curve = SubResource("Curve3D_graph_dark_road_2")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad3" type="Path3D" parent="." unique_id=313128505]
+curve = SubResource("Curve3D_graph_dark_road_3")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad4" type="Path3D" parent="." unique_id=313128506]
+curve = SubResource("Curve3D_graph_dark_road_4")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad5" type="Path3D" parent="." unique_id=313128507]
+curve = SubResource("Curve3D_graph_dark_road_5")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad6" type="Path3D" parent="." unique_id=313128508]
+curve = SubResource("Curve3D_graph_dark_road_6")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad7" type="Path3D" parent="." unique_id=313128509]
+curve = SubResource("Curve3D_graph_dark_road_7")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad8" type="Path3D" parent="." unique_id=313128510]
+curve = SubResource("Curve3D_graph_dark_road_8")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad9" type="Path3D" parent="." unique_id=313128511]
+curve = SubResource("Curve3D_graph_dark_road_9")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad10" type="Path3D" parent="." unique_id=938273351]
+curve = SubResource("Curve3D_graph_dark_road_10")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad" type="Path3D" parent="." unique_id=1688102852]
+curve = SubResource("Curve3D_graph_road")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad11" type="Path3D" parent="." unique_id=938273352]
+curve = SubResource("Curve3D_graph_dark_road_11")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad12" type="Path3D" parent="." unique_id=938273353]
+curve = SubResource("Curve3D_graph_dark_road_12")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad13" type="Path3D" parent="." unique_id=938273354]
+curve = SubResource("Curve3D_graph_dark_road_13")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad14" type="Path3D" parent="." unique_id=938273355]
+curve = SubResource("Curve3D_graph_dark_road_14")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad15" type="Path3D" parent="." unique_id=938273356]
+curve = SubResource("Curve3D_graph_dark_road_15")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad16" type="Path3D" parent="." unique_id=938273357]
+curve = SubResource("Curve3D_graph_dark_road_16")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad17" type="Path3D" parent="." unique_id=938273358]
+curve = SubResource("Curve3D_graph_dark_road_17")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad19" type="Path3D" parent="." unique_id=938273360]
+curve = SubResource("Curve3D_graph_dark_road_19")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad18" type="Path3D" parent="." unique_id=938273359]
+curve = SubResource("Curve3D_graph_dark_road_18")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad20" type="Path3D" parent="." unique_id=938273384]
+curve = SubResource("Curve3D_graph_dark_road_20")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad2" type="Path3D" parent="." unique_id=967786614]
+curve = SubResource("Curve3D_graph_road_2")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad3" type="Path3D" parent="." unique_id=967786615]
+curve = SubResource("Curve3D_graph_road_3")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad4" type="Path3D" parent="." unique_id=967786616]
+curve = SubResource("Curve3D_graph_road_4")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad23" type="Path3D" parent="." unique_id=938273387]
+curve = SubResource("Curve3D_graph_dark_road_23")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad24" type="Path3D" parent="." unique_id=938273388]
+curve = SubResource("Curve3D_graph_dark_road_24")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad5" type="Path3D" parent="." unique_id=967786617]
+curve = SubResource("Curve3D_graph_road_5")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad6" type="Path3D" parent="." unique_id=967786618]
+curve = SubResource("Curve3D_graph_road_6")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad7" type="Path3D" parent="." unique_id=967786619]
+curve = SubResource("Curve3D_graph_road_7")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad21" type="Path3D" parent="." unique_id=938273385]
+curve = SubResource("Curve3D_graph_dark_road_21")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad8" type="Path3D" parent="." unique_id=967786620]
+curve = SubResource("Curve3D_graph_road_8")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad9" type="Path3D" parent="." unique_id=967786621]
+curve = SubResource("Curve3D_graph_road_9")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphRoad10" type="Path3D" parent="." unique_id=1067154501]
+curve = SubResource("Curve3D_graph_road_10")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad22" type="Path3D" parent="." unique_id=938273386]
+curve = SubResource("Curve3D_graph_dark_road_22")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0
+
+[node name="GraphDarkRoad25" type="Path3D" parent="." unique_id=938273389]
+curve = SubResource("Curve3D_graph_dark_road_25")
+debug_custom_color = Color(0.5, 0.5, 0.5, 1)
+script = ExtResource("1")
+vehicle_count = 0
+activate_range = 90.0
+cull_range = 75.0
+cruise_speed = 11.0
+lane_width = 3.5
+auto_link_radius = 0.0

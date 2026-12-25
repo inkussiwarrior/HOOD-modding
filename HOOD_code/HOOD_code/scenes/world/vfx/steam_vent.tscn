@@ -1,0 +1,114 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://ccyqbqpgi3t33" path="res://scripts/world/steam_vent.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dcit3nun1yx1a" path="res://assets/VFX/SteamVent/manhole_cover.png" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y17w2"]
+resource_name = "manhole_cover"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("2")
+roughness = 0.8
+texture_filter = 2
+
+[sub_resource type="QuadMesh" id="QuadMesh_06t6u"]
+material = SubResource("StandardMaterial3D_y17w2")
+size = Vector2(0.8, 0.8)
+orientation = 1
+
+[sub_resource type="Gradient" id="Gradient_jbqb6"]
+offsets = PackedFloat32Array(0, 0.12, 0.55, 1)
+colors = PackedColorArray(0.95, 0.95, 0.93, 0, 0.92, 0.92, 0.9, 0.5, 0.85, 0.86, 0.86, 0.22, 0.8, 0.8, 0.8, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2lbxb"]
+gradient = SubResource("Gradient_jbqb6")
+
+[sub_resource type="Curve" id="Curve_2b4pk"]
+_data = [Vector2(0, 0.35), 0.0, 0.0, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_ckaom"]
+curve = SubResource("Curve_2b4pk")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vkh1f"]
+emission_shape = 1
+emission_sphere_radius = 0.22
+angle_min = -180.0
+angle_max = 180.0
+direction = Vector3(0, 1, 0)
+spread = 20.0
+initial_velocity_min = 0.25
+initial_velocity_max = 0.7
+angular_velocity_min = -12.0
+angular_velocity_max = 12.0
+gravity = Vector3(0.12, 0.18, 0.05)
+damping_min = 0.1
+damping_max = 0.25
+scale_min = 0.4
+scale_max = 1.1
+scale_curve = SubResource("CurveTexture_ckaom")
+color_ramp = SubResource("GradientTexture1D_2lbxb")
+
+[sub_resource type="Gradient" id="Gradient_fvv6x"]
+offsets = PackedFloat32Array(0, 0.45, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.8, 1, 1, 1, 0.25, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3khle"]
+gradient = SubResource("Gradient_fvv6x")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x70jw"]
+resource_name = "steam_puff"
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+specular_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9, 0.9, 0.88, 1)
+albedo_texture = SubResource("GradientTexture2D_3khle")
+texture_filter = 0
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_h7mox"]
+material = SubResource("StandardMaterial3D_x70jw")
+size = Vector2(0.75, 0.75)
+
+[node name="SteamVent" type="Node3D" unique_id=526168378]
+editor_description = "Street steam vent: a 0.8 m manhole cover quad (no collision, 1 cm above the road) and 24 GPU steam puffs. Emits only on screen and within emit_distance (45 m); the plume fades out by 55 m, the cover by 60 m. Built by tools/city_props_builder.gd."
+script = ExtResource("1")
+
+[node name="Cover" type="MeshInstance3D" parent="." unique_id=17763334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = SubResource("QuadMesh_06t6u")
+
+[node name="Steam" type="GPUParticles3D" parent="." unique_id=374767787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 55.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+emitting = false
+amount = 24
+lifetime = 3.6
+preprocess = 2.0
+randomness = 0.4
+fixed_fps = 20
+visibility_aabb = AABB(-2, -0.2, -2, 4, 4.5, 4)
+process_material = SubResource("ParticleProcessMaterial_vkh1f")
+draw_pass_1 = SubResource("QuadMesh_h7mox")
+
+[node name="OnScreen" type="VisibleOnScreenNotifier3D" parent="." unique_id=890176461]
+aabb = AABB(-1.5, 0, -1.5, 3, 4, 3)

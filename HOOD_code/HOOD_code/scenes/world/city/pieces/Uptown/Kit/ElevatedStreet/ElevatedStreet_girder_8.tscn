@@ -1,0 +1,68 @@
+[gd_scene format=4]
+
+[ext_resource type="Material" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/Materials/ceilingConcrete.tres" id="1"]
+[ext_resource type="Material" path="res://assets/Fences/Materials/Plackard_wall.tres" id="2"]
+[ext_resource type="Material" path="res://assets/Fences/Materials/concrete.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oipdd"]
+size = Vector3(0.3000002, 0.95, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5t5u0"]
+size = Vector3(0.3000002, 0.95, 20)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_t5dxd"]
+resource_name = "ElevatedStreet_girder_8_mesh"
+_surfaces = [{
+"aabb": AABB(-4.3, -1.2, -20, 8.6, 1e-05, 20),
+"attribute_data": PackedByteArray("mpkJQAAAAAAAAAAAAACgQAAAAAAAAAAAmpkJQAAAoEA="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": ExtResource("1"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("mpmJwJqZmb8AAAAAmpmJQJqZmb8AAKDBmpmJQJqZmb8AAAAAmpmJwJqZmb8AAKDB/3/+/wAA/7//f/7/AAD/v/9//v8AAP+//3/+/wAA/78=")
+}, {
+"aabb": AABB(-4.3, -1.2, -20, 8.6, 2.1, 20),
+"attribute_data": PackedByteArray("oPufQLliBj/wAPA5YppJOKD7n0Bimkk48ADwObliBj+g+59AjSxzPvAA8DkdZ7Y3oPufQB1ntjfwAPA5jSxzPqD7n0C5YgY/8ADwOWKaSTig+59AYppJOPAA8Dm5YgY/oPufQI0scz7wAPA5HWe2N6D7n0AdZ7Y38ADwOY0scz7XlQlALS+TPjZnTjmqzdw315UJQKrN3Dc2Z045LS+TPteVCUAtL5M+NmdOOarN3DfXlQlAqs3cNzZnTjktL5M+"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": ExtResource("2"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("mpmJQJqZmb8AAAAAmpmJQGRmZj8AAKDBmpmJQGRmZj8AAAAAmpmJQJqZmb8AAKDB1qOAQNPMTL0AAAAA16OAQGZmZj8AAKDB16OAQGZmZj8AAAAA1qOAQNPMTL0AAKDBmpmJwJqZmb8AAAAAmpmJwGRmZj8AAKDBmpmJwGRmZj8AAAAAmpmJwJqZmb8AAKDB2KOAwNPMTL0AAAAA16OAwGZmZj8AAKDB16OAwGZmZj8AAAAA2KOAwNPMTL0AAKDBmpmJwJqZmb8AAAC0mpmJQODMTL0AAAAAmpmJwODMTL0AAAAAmpmJQJqZmb8AAAC0mpmJwJqZmb8AAKDBmpmJQODMTL0AAKDBmpmJwODMTL0AAKDBmpmJQJqZmb8AAKDBAQD9f/9/AMABAP1//38AwAEA/X//fwDAAQD9f/9/AMAEAPt//38BwAQA+3//fwHABAD7f/9/AcAEAPt//38BwAEA/X//fwDAAQD9f/9/AMABAP1//38AwAEA/X//fwDABAD7f/9/AcAEAPt//38BwAQA+3//fwHABAD7f/9/AcD7/wAA/38BgPv/AAD/fwGA+/8AAP9/AYD7/wAA/38BgPv/AAD/fwGA+/8AAP9/AYD7/wAA/38BgPv/AAD/fwGA")
+}, {
+"aabb": AABB(-4.599999, -1.2000002, -20, 9.199998, 2.1000001, 20),
+"attribute_data": PackedByteArray("KVyPPQAAAAAAAAAAAACgQAAAAAAAAAAAKVyPPQAAoEAAAKBATifOPwAAAABOJ84/AAAAAMWSxD8AAKBATSfOPwAAAADEksQ/AACgQMSSxD8AAKBAWLrXPwAAoEBOJ84/AAAAAE4nzj8AAKBAV7rXPwAAAABNJ84/AAAAAFe61z8pXI89AAAAAAAAAAAAAKBAAAAAAAAAAAApXI89AACgQAAAoEBOJ84/AAAAAMWSxD8AAAAATifOPwAAoEBNJ84/AACgQMSSxD8AAAAAxJLEPwAAoEBYutc/AAAAAE4nzj8AAKBATifOPwAAoEBXutc/AAAAAFe61z8AAAAATSfOPw=="),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABwAIAAkACgALAAwADQAOAA8AEAARABIAEAATABEAFAAVABYAFwAYABkAGgAbABwAHQAeAB8A"),
+"material": ExtResource("3"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("16OAQGZmZj8AAAAAmZmJQGZmZj8AAKDBmZmJQGZmZj8AAAAA16OAQGZmZj8AAKDBMTOTQHpmhr8AAKDBKDOTQHpmhr8AAAAAk5mJQGZmZr8AAAAAMTOTQHpmhr8AAKDBk5mJQGZmZr8AAAAAppmJQGZmZr8AAKDBnZmJQJuZmb8AAAAAKDOTQHpmhr8AAAAAMTOTQHpmhr8AAKDBnZmJQJuZmb8AAAAAMTOTQHpmhr8AAKDBzZmJQJuZmb8AAKDBmpmJwGZmZj8AAAAA2KOAwGZmZj8AAKDB2KOAwGZmZj8AAAAAmpmJwGZmZj8AAKDBMTOTwHpmhr8AAKDBk5mJwGZmZr8AAAAAKDOTwHpmhr8AAAAAMTOTwHpmhr8AAKDBppmJwGZmZr8AAKDBk5mJwGZmZr8AAAAAnZmJwJuZmb8AAAAAMTOTwHpmhr8AAKDBKDOTwHpmhr8AAAAAnZmJwJuZmb8AAAAAzZmJwJuZmb8AAKDBMTOTwHpmhr8AAKDB8X/w/w4A+L/xf/D/DgD4v/F/8P8OAPi/8X/w/w4A+L+rqlPV3TZI0quqU9XdNkjSq6pT1d02SNKrqlPV3TZI0quqU9XdNkjSq6pT1d02SNKqqqoq3Da2raqqqircNratqqqqKtw2tq2qqqoq3Da2raqqqircNratqqqqKtw2tq3xf/D/DgD4v/F/8P8OAPi/8X/w/w4A+L/xf/D/DgD4v1NVU9XcNrWtU1VT1dw2ta1TVVPV3Da1rVNVU9XcNrWtU1VT1dw2ta1TVVPV3Da1rVRVqirbNkjSVFWqKts2SNJUVaoq2zZI0lRVqirbNkjSVFWqKts2SNJUVaoq2zZI0g==")
+}]
+
+[node name="ElevatedStreet_girder_8" type="StaticBody3D" unique_id=1388482769]
+collision_mask = 0
+
+[node name="Barrier" type="CollisionShape3D" parent="." unique_id=497482367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.15, 0.42499998, -10)
+shape = SubResource("BoxShape3D_oipdd")
+
+[node name="Barrier2" type="CollisionShape3D" parent="." unique_id=329486603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.15, 0.42499998, -10)
+shape = SubResource("BoxShape3D_5t5u0")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1687856144]
+mesh = SubResource("ArrayMesh_t5dxd")
+
+[node name="EndA" type="Marker3D" parent="." unique_id=139544719 groups=["cb_connector"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="EndB" type="Marker3D" parent="." unique_id=840108388 groups=["cb_connector"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)

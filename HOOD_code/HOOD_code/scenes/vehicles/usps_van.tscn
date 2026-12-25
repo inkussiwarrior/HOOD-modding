@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://b5uwrwndrcm0e"]
+
+[ext_resource type="Script" uid="uid://dvd3xvednlam1" path="res://scripts/vehicles/vehicle.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dbifxdgkptq4d" path="res://assets/Vehicles/USPSVan/USPSVan.blend" id="2"]
+[ext_resource type="Script" uid="uid://carlsbhsac84f" path="res://scripts/vehicles/vehicle_cargo.gd" id="3"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="4"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_sync"]
+properties/0/path = NodePath(".:net_position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:net_yaw")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:net_pitch")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:net_roll")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+properties/4/path = NodePath(".:net_speed")
+properties/4/spawn = true
+properties/4/replication_mode = 1
+properties/5/path = NodePath(".:net_steer")
+properties/5/spawn = true
+properties/5/replication_mode = 1
+properties/6/path = NodePath(".:net_braking")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_fuel")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_stamp")
+properties/8/spawn = true
+properties/8/replication_mode = 1
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_server"]
+properties/0/path = NodePath(".:net_driver")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+properties/1/path = NodePath(".:net_door_fl")
+properties/1/spawn = true
+properties/1/replication_mode = 2
+properties/2/path = NodePath(".:net_door_fr")
+properties/2/spawn = true
+properties/2/replication_mode = 2
+properties/3/path = NodePath(".:net_trunk")
+properties/3/spawn = true
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:net_unlocked")
+properties/4/spawn = true
+properties/4/replication_mode = 2
+properties/5/path = NodePath(".:net_headlights")
+properties/5/spawn = true
+properties/5/replication_mode = 2
+properties/6/path = NodePath(".:net_occupants")
+properties/6/spawn = true
+properties/6/replication_mode = 2
+properties/7/path = NodePath(".:net_wrecked")
+properties/7/spawn = true
+properties/7/replication_mode = 2
+properties/8/path = NodePath(".:net_mods")
+properties/8/spawn = true
+properties/8/replication_mode = 2
+properties/9/path = NodePath(".:net_owned")
+properties/9/spawn = true
+properties/9/replication_mode = 2
+properties/10/path = NodePath(".:net_trunk_l")
+properties/10/spawn = true
+properties/10/replication_mode = 2
+properties/11/path = NodePath(".:net_trunk_r")
+properties/11/spawn = true
+properties/11/replication_mode = 2
+properties/12/path = NodePath(".:net_buyer")
+properties/12/spawn = true
+properties/12/replication_mode = 2
+properties/13/path = NodePath(".:net_buyer_name")
+properties/13/spawn = true
+properties/13/replication_mode = 2
+
+[node name="USPSVan" type="VehicleBody3D" unique_id=1493275402]
+collision_layer = 128
+collision_mask = 145
+mass = 1500.0
+script = ExtResource("1")
+display_name = "USPS Van"
+max_speed = 13.0
+engine_power = 90.0
+reverse_power = 90.0
+steer_degrees = 25.0
+player_steer_boost = 1.25
+all_wheel_drive = true
+trunk_open_degrees = 88.0
+chase_offset = Vector3(0, 3.2, -7.6)
+chase_look = Vector3(0, 1.05, 1.8)
+cabin_size = Vector3(3.8, 2.8, 7.2)
+cabin_offset = Vector3(0, 1.25, 2.1)
+
+[node name="Model" parent="." unique_id=96895840 instance=ExtResource("2")]
+
+[node name="CargoBay" type="Area3D" parent="." unique_id=1739204457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.36, -1.72)
+script = ExtResource("3")
+size = Vector3(1.96, 1.9, 2.84)
+open_faces = 4
+entry_margin = 0.45
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+
+[node name="Inventory" type="Node" parent="." unique_id=62670997]
+script = ExtResource("4")
+slot_count = 8
+
+[node name="Sync" type="MultiplayerSynchronizer" parent="." unique_id=1324653524]
+replication_interval = 0.05
+delta_interval = 0.05
+replication_config = SubResource("SceneReplicationConfig_sync")
+
+[node name="ServerSync" type="MultiplayerSynchronizer" parent="." unique_id=61805296]
+replication_interval = 0.1
+delta_interval = 0.1
+replication_config = SubResource("SceneReplicationConfig_server")
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1855860137]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, -0.7539897, 0.8176582, 2.0007582)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=2085528880]
+transform = Transform3D(-1, -8.7420986e-08, -5.618962e-10, -7.9033605e-08, 0.901273, 0.43325174, -3.7368864e-08, 0.43325174, -0.901273, 0.7720775, 0.8197764, 1.9022584)
+visible = false
+light_color = Color(0.6901961, 0.5803922, 0.33333334, 1)
+light_energy = 8.756
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 16.0
+light_specular = 0.066
+light_bake_mode = 0
+spot_range = 8.788
+spot_attenuation = 0.6
+spot_angle = 43.17

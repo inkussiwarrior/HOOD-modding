@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bhsylldvy5kpt" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/archWood.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/KastelHQ/materials/wood_arch_dark.tres" id="2"]
+
+[node name="archWood" unique_id=1846881479 instance=ExtResource("1")]
+
+[node name="archWood" parent="." index="0" unique_id=513164679]
+surface_material_override/0 = ExtResource("2")

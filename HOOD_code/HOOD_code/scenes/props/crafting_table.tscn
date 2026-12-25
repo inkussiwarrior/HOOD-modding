@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://bxh7at3xss6w1"]
+
+[ext_resource type="Script" uid="uid://d0dreuxliitpr" path="res://scripts/props/crafting_table.gd" id="1"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cx5aes63uxylx" path="res://assets/Furniture/CraftingTables/Crafting_Table.glb" id="3"]
+[ext_resource type="Script" uid="uid://df63umygtf0de" path="res://scripts/props/craft_spawn_point.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_table"]
+size = Vector3(2.1988556, 0.95, 1.0292237)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(2.2, 1.3, 1.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hopper"]
+size = Vector3(0.52, 0.22, 0.52)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pad"]
+size = Vector3(0.28, 0.04, 0.28)
+
+[node name="CraftingTable" type="StaticBody3D" unique_id=1988048112]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+allowed_recipe_ids = PackedStringArray("lockpick", "circuit_board", "circuit_wire", "sheet_metal")
+uses_tabletop = true
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1677335996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00467062, 0.475, -0.0015014261)
+shape = SubResource("BoxShape3D_table")
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1244468528]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("2")
+display_name = "Crafting Bench"
+opens_window = &"crafting"
+max_distance = 3.0
+visual_root_path = NodePath("../Crafting_Table")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=765490256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("BoxShape3D_use")
+
+[node name="Crafting_Table" parent="." unique_id=1094640427 instance=ExtResource("3")]
+
+[node name="SpawnPoints" type="Node3D" parent="." unique_id=242546071]
+
+[node name="SheetMetal_1" type="Marker3D" parent="SpawnPoints" unique_id=794048495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8311963, 1.0126846, -0.165456)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"sheet_metal"
+
+[node name="SheetMetal_2" type="Marker3D" parent="SpawnPoints" unique_id=1533177383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52, 0.98, -0.22)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"sheet_metal"
+
+[node name="Electrical_1" type="Marker3D" parent="SpawnPoints" unique_id=1789588521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25102526, 1.197897, -0.057920963)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"electrical_component"
+
+[node name="Electrical_2" type="Marker3D" parent="SpawnPoints" unique_id=1628412349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7117071, 1.2048478, -0.05043292)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"electrical_component"
+
+[node name="Electrical_3" type="Marker3D" parent="SpawnPoints" unique_id=1564116939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56653005, 0.90326893, -0.115912646)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"electrical_component"
+
+[node name="Electrical_4" type="Marker3D" parent="SpawnPoints" unique_id=1910743698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4012682, 0.89922464, -0.025826514)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"electrical_component"
+
+[node name="Electrical_5" type="Marker3D" parent="SpawnPoints" unique_id=1955869433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6871034, 0.9025117, 0.041288495)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"electrical_component"
+
+[node name="MetalScrap_1" type="Marker3D" parent="SpawnPoints" unique_id=486397487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85648227, 0.98, 0.12)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"metal_scrap"
+
+[node name="MetalScrap_2" type="Marker3D" parent="SpawnPoints" unique_id=191619171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.64, 0.98, 0.12)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"metal_scrap"
+
+[node name="MetalScrap_3" type="Marker3D" parent="SpawnPoints" unique_id=628112194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.98, 0.12)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"metal_scrap"
+
+[node name="MetalScrap_4" type="Marker3D" parent="SpawnPoints" unique_id=148788264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70068246, 0.98, -0.04363001)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"metal_scrap"
+
+[node name="ScrewBag_1" type="Marker3D" parent="SpawnPoints" unique_id=973762433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.72, 0.98, 0.28)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"screw_bag"
+
+[node name="ScrewBag_2" type="Marker3D" parent="SpawnPoints" unique_id=552268856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56, 0.98, 0.28)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"screw_bag"
+
+[node name="Wire_1" type="Marker3D" parent="SpawnPoints" unique_id=1136097321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36008272, 0.98, 0.18)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"circuit_wire"
+
+[node name="Wire_2" type="Marker3D" parent="SpawnPoints" unique_id=1678001569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20008272, 0.98, 0.18)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"circuit_wire"
+
+[node name="Wire_3" type="Marker3D" parent="SpawnPoints" unique_id=1172468118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5856811, 1.1246173, 0.18)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"circuit_wire"
+
+[node name="PlasticShard_1" type="Marker3D" parent="SpawnPoints" unique_id=1028288670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40875047, 0.97999996, -0.047498345)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"plastic_shard"
+
+[node name="PlasticShard_2" type="Marker3D" parent="SpawnPoints" unique_id=958903767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.30535626, 0.98, 0.07828456)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"plastic_shard"
+
+[node name="PlasticShard_3" type="Marker3D" parent="SpawnPoints" unique_id=1249260285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2002691, 0.98, -0.029105544)
+gizmo_extents = 0.14
+script = ExtResource("4")
+item_id = &"plastic_shard"
+
+[node name="Output" type="Marker3D" parent="SpawnPoints" unique_id=756760440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28092754, 0.97999996, 0.004271671)
+gizmo_extents = 0.16
+script = ExtResource("4")
+is_output = true
+
+[node name="Hopper" type="Area3D" parent="." unique_id=815586886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.323, 0.98, -0.04)
+collision_layer = 0
+collision_mask = 64
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Hopper" unique_id=2029857577]
+shape = SubResource("BoxShape3D_hopper")
+
+[node name="SmeltPad" type="StaticBody3D" parent="." unique_id=668591311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.91, 0.05)
+collision_layer = 16
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="SmeltPad" unique_id=1373070207]
+shape = SubResource("BoxShape3D_pad")
+
+[node name="SmokeVfx" type="GPUParticles3D" parent="." unique_id=767384530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3331798, 0.9749483, -0.0052749515)
+emitting = false
+amount = 64
+lifetime = 1.15
+one_shot = true
+explosiveness = 0.72
+randomness = 0.45

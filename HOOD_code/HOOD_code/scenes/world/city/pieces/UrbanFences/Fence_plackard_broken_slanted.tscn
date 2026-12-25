@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dytgpj4ygp5dc" path="res://assets/Fences/Fences/plackard_wall/plackard_broken_slanted.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u5gsc"]
+size = Vector3(3.2522519, 2.7559593, 0.20000005)
+
+[node name="Fence_plackard_broken_slanted" type="StaticBody3D" unique_id=1227570334]
+
+[node name="Model" parent="." unique_id=4432606 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25675672, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=849427997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5265065, 1.3779796, 0)
+shape = SubResource("BoxShape3D_u5gsc")

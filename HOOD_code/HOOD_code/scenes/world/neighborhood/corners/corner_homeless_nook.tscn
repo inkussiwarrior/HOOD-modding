@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bi6mc24qglvmk"]
+
+[ext_resource type="PackedScene" uid="uid://8wxu86c2utmc" path="res://assets/Furniture/ApartmentFurniturePSX/props/couchBig2.glb" id="1"]
+[ext_resource type="PackedScene" uid="uid://c36sedlojvyj7" path="res://assets/items/mattress.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://bcq0qurq3rl7t" path="res://assets/Furniture/ApartmentFurniturePSX/props/box2.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://jw0pergtcmhx" path="res://assets/Buildings/Physics_Props/prop_cardboard_box.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://assets/Buildings/Physics_Props/prop_trash_bag.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://assets/Buildings/Physics_Props/prop_trash_bag_psx2.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c1fkw3wx6fq4q" path="res://assets/Buildings/Physics_Props/prop_barrel.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://b0in63f3hnkq" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle.glb" id="8"]
+[ext_resource type="PackedScene" uid="uid://dxl3pcxhs2det" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle2.glb" id="9"]
+[ext_resource type="PackedScene" uid="uid://35covd4ggro1" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle1.glb" id="10"]
+[ext_resource type="PackedScene" uid="uid://ck55rhbrmmlvj" path="res://assets/Furniture/ApartmentFurniturePSX/props/bucket.glb" id="11"]
+[ext_resource type="PackedScene" uid="uid://b1ugxa4gkf024" path="res://assets/Furniture/ApartmentFurniturePSX/props/pallet.glb" id="12"]
+[ext_resource type="PackedScene" uid="uid://dqgay5gg8eh1s" path="res://assets/Furniture/ApartmentFurniturePSX/props/paperBag.glb" id="13"]
+[ext_resource type="PackedScene" uid="uid://kkbe5mf6h63l" path="res://assets/Furniture/ApartmentFurniturePSX/props/pizza.glb" id="14"]
+[ext_resource type="PackedScene" uid="uid://bd5fdvx7yuwhj" path="res://scenes/npc/homeless_npc.tscn" id="15"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_djbnt"]
+size = Vector3(2.3744092, 1.1614052, 1.152057)
+
+[node name="CornerHomelessNook" type="Node3D" unique_id=560041100]
+
+[node name="CouchBig2" type="StaticBody3D" parent="." unique_id=2107777297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0, 0.62)
+collision_mask = 0
+
+[node name="Model" parent="CouchBig2" unique_id=71056374 instance=ExtResource("1")]
+
+[node name="Shape" type="CollisionShape3D" parent="CouchBig2" unique_id=1892191532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5807026, 6.556511e-07)
+shape = SubResource("BoxShape3D_djbnt")
+
+[node name="Mattress" parent="." unique_id=399399701 instance=ExtResource("2")]
+transform = Transform3D(-9.616505e-08, 0, 2.2, 0, 2.2, 0, -2.2, 0, -9.616505e-08, 2.4, 0.025, 1.5)
+
+[node name="Box2" parent="." unique_id=1618580937 instance=ExtResource("3")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -3.45, 0, 1.6)
+
+[node name="PropCardboardBox" parent="." unique_id=1792547460 instance=ExtResource("4")]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -2.6, 0, 3.4)
+
+[node name="TrashBag" parent="." unique_id=949941022 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 0.5)
+
+[node name="TrashBag2" parent="." unique_id=970548622 instance=ExtResource("6")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -3.3, 0, 2.7)
+
+[node name="PropBarrel" parent="." unique_id=729765947 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0, 3.1)
+
+[node name="Bottle" parent="." unique_id=695524933 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 1.8)
+
+[node name="Bottle2" parent="." unique_id=942623324 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0, 1.95)
+
+[node name="Bottle1" parent="." unique_id=2046014973 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 2.6)
+
+[node name="Bucket" parent="." unique_id=1667860609 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 0.45)
+
+[node name="Pallet" parent="." unique_id=1630480753 instance=ExtResource("12")]
+transform = Transform3D(0.9961947, 0, 0.08715574, 0, 1, 0, -0.08715574, 0, 0.9961947, -1.6, 0, 2.25)
+
+[node name="PaperBag" parent="." unique_id=52576204 instance=ExtResource("13")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -1.3, 0.17, 2.2)
+
+[node name="Pizza" parent="." unique_id=1580194693 instance=ExtResource("14")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, -1.95, 0.17, 2.35)
+
+[node name="HomelessNpc" parent="." unique_id=1941493443 instance=ExtResource("15")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, 2.4, 0, 2.7)

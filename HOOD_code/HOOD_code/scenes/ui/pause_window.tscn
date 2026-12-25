@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c6d0xmy7f0bfg" path="res://scripts/ui/pause_window.gd" id="1"]
+
+[node name="PauseWindow" type="Control" unique_id=1026804039]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"pause"
+dither_background = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2079038171]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

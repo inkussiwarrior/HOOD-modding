@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dmo7fww6524ai" path="res://scripts/ui/clothing_shop_window.gd" id="1"]
+
+[node name="ClothingShopWindow" type="Control" unique_id=1147582504]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"clothing_shop"
+dither_background = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=270897460]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 72.0
+offset_right = 424.0
+offset_bottom = -72.0
+grow_vertical = 2

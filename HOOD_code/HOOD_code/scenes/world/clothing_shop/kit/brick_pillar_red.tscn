@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cjhybnei854xx" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/pillarBrick.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/ClothingShop/materials/brick_red.tres" id="2"]
+
+[node name="pillarBrick" unique_id=370320641 instance=ExtResource("1")]
+
+[node name="pillarBrick" parent="." index="0" unique_id=947894433]
+surface_material_override/0 = ExtResource("2")

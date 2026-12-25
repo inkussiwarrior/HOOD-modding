@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://kogbnwy64x8o" path="res://assets/Buildings/Buildings_Urban/Building_SmallGarageStorage02.glb" id="1"]
+
+[node name="SmallGarageStorage02" type="Node3D" unique_id=1654279033]
+
+[node name="Model" parent="." unique_id=1393752085 instance=ExtResource("1")]

@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://yyix2u0hux53"]
+
+[ext_resource type="Script" uid="uid://c8wdj7kkicv6p" path="res://scripts/props/atm.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://crhw1l7033go0" path="res://assets/Tools/ATM/ATM.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.82, 1.9, 0.82)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(1.15, 2.15, 1.15)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_atm"]
+properties/0/path = NodePath(".:net_broken")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+
+[node name="ATM" type="StaticBody3D" unique_id=762541589]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1460638047 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.188519, 0.000219, -0.069669)
+
+[node name="CameraFocus" type="Marker3D" parent="." unique_id=1343302379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.07, 0.1)
+gizmo_extents = 0.18
+
+[node name="CameraPosition" type="Marker3D" parent="." unique_id=1509684631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4589505, 0.50913596)
+gizmo_extents = 0.22
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=379222703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Inventory" type="Node" parent="." unique_id=1090644357]
+script = ExtResource("3")
+slot_count = 4
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1178726679]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "ATM"
+max_distance = 3.4
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1144851026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_use")
+
+[node name="ServerSync" type="MultiplayerSynchronizer" parent="." unique_id=1926794166]
+replication_interval = 0.25
+delta_interval = 0.25
+replication_config = SubResource("SceneReplicationConfig_atm")

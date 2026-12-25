@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://t7gobofc6ayj" path="res://scripts/props/money_stack.gd" id="1"]
+
+[node name="MoneyStack" type="StaticBody3D" unique_id=1987936223]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")

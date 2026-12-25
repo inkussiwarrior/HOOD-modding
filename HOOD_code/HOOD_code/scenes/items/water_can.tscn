@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://b3ttnnqhrchsr" path="res://assets/ProduceProducts/Canabis/Canabis_JerryCan_Water.glb" id="1"]
+[ext_resource type="Material" uid="uid://cuvv44m20m1tu" path="res://resources/items/materials/water_can_blue.tres" id="2"]
+
+[node name="WaterCan" unique_id=624165843 instance=ExtResource("1")]
+
+[node name="JerryCan_Water" parent="." index="0" unique_id=1241308531]
+surface_material_override/0 = ExtResource("2")

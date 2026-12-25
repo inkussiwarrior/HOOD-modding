@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cg76gkldqmrn3" path="res://assets/Furniture/Doors/Door_Industrial.glb" id="2"]
+
+[node name="GarageDoor" type="Node3D" unique_id=497329309]
+script = ExtResource("1")
+display_name = "Garage Door"
+model_path = NodePath("")
+panel_names = PackedStringArray("industrial_door")
+motion = 3
+anim_seconds = 2.4
+section_cuts = PackedFloat32Array(0.089, 0.137, 0.205, 0.273, 0.331, 0.398, 0.461, 0.524, 0.592, 0.669, 0.737, 0.805, 0.882, 0.95)
+
+[node name="Industrial_Door" parent="." unique_id=110578141 instance=ExtResource("2")]

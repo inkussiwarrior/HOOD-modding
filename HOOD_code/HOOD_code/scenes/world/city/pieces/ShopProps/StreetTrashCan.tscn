@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/Buildings/Shops/Meshes/StreetTrashCan.res" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mi8xg"]
+size = Vector3(0.76072264, 0.97717506, 0.7607231)
+
+[node name="StreetTrashCan" type="StaticBody3D" unique_id=1685952944]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=482753309]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1965273440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48858753, 0)
+shape = SubResource("BoxShape3D_mi8xg")

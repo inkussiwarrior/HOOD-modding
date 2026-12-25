@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://byal6ktnpg2w8" path="res://scenes/npc/npc.tscn" id="1"]
+[ext_resource type="Script" uid="uid://e5fiy7o668jm" path="res://scripts/npc/car_dealer_npc.gd" id="2"]
+
+[node name="CarDealer" unique_id=542998025 instance=ExtResource("1")]
+editor_description = "The car dealership salesman (CarDealerNpc, archetype car_vendor). CarDealerCatalog.place_vendors puts one on every car_dealer_vendor_spot marker when the world loads; instancing this by hand at the marker works too (the marker is then skipped)."
+script = ExtResource("2")
+archetype = &"car_vendor"
+wander_radius = 0.0
+pinned = true

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://rb7jdqm2cdf1" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/doorWood.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://cvyxo0i7m2gka" path="res://assets/Furniture/Doors/Door_Zakaria.glb" id="3"]
+
+[node name="KitDoorZakaria" type="Node3D" unique_id=980984800]
+editor_description = "kit_door.tscn with the Zakaria leaf: the kit doorWood frame stays, its own leaf (doorWood_001) is hidden, and Door_Zakaria.glb hangs on the same hinge (-0.8176, 0.05, 2) at the kit leaf's size (1.635 x 2.537 m: width and thickness x1.4937, height x1.0031). Used by the underground (casino, sewer stash)."
+script = ExtResource("1")
+display_name = "Door"
+panel_names = PackedStringArray("door_zakaria")
+whole_leaf_e = true
+
+[node name="Model" parent="." unique_id=1261083775 instance=ExtResource("2")]
+
+[node name="doorWood_001" parent="Model/doorWood" parent_id_path=PackedInt32Array(1261083775, 701241308) index="0" unique_id=195312545]
+visible = false
+
+[node name="Door_Zakaria" parent="Model" unique_id=711570773 instance=ExtResource("3")]
+transform = Transform3D(0, 0, 1.493718, 0, 1.003145, 0, -1.493718, 0, 0, -0.817564, 0.05, 2)
+
+[node name="StaticBody3D" parent="Model/Door_Zakaria/DOOR_ZAKARIA" parent_id_path=PackedInt32Array(711570773, 1367545065) index="0" unique_id=1130766306]
+collision_layer = 0
+collision_mask = 0
+
+[editable path="Model"]
+[editable path="Model/Door_Zakaria"]

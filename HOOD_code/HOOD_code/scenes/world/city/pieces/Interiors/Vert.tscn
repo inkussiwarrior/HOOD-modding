@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/City/Meshes/Vert.res" id="1"]
+
+[node name="Vert" type="MeshInstance3D" unique_id=608344255]
+mesh = ExtResource("1")

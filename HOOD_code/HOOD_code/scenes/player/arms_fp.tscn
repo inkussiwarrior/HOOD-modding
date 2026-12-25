@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bkttrg3lvx141"]
+
+[ext_resource type="Script" uid="uid://v8vlkuu3l5ab" path="res://scripts/player/arms_viewmodel.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cneg11wxrfil1" path="res://assets/FirstPersonAnims/Arms/Arms.glb" id="2"]
+
+[node name="ArmsView" type="Node3D" unique_id=2012870168]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=742014215 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Hold" type="Marker3D" parent="." unique_id=1817430377]
+editor_description = "Place this on the palm in the editor. At runtime items follow handIK.R using this as the offset, without inheriting bone scale."
+transform = Transform3D(0.90077496, 0.43428642, 0, 1.8983261e-08, -3.937412e-08, 1.0000001, 0.43428636, -0.90077484, -4.371139e-08, 0.74918544, -0.47052616, 0.04659661)
+gizmo_extents = 0.08

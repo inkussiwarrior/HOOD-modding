@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dgs36o4401i8i"]
+
+[ext_resource type="Script" uid="uid://dtokijvylkyru" path="res://scripts/props/money_printer_rack.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://lkkcllfb1x1j" path="res://assets/Furniture/Racks/Medium_Rack.glb" id="2"]
+
+[node name="MoneyPrinterRackMedium" type="StaticBody3D" unique_id=640123926]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+rack_kind = &"medium"
+item_id = &"money_printer_rack_medium"
+
+[node name="Model" parent="." unique_id=222187946 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Slots" type="Node3D" parent="." unique_id=938493530]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Slot_0" type="Marker3D" parent="Slots" unique_id=969717435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4332078, 0)
+
+[node name="Slot_1" type="Marker3D" parent="Slots" unique_id=244614956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8552078, 0)
+
+[node name="Slot_2" type="Marker3D" parent="Slots" unique_id=252404650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2762078, 0)
+
+[node name="Slot_3" type="Marker3D" parent="Slots" unique_id=2101731927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6982079, 0)

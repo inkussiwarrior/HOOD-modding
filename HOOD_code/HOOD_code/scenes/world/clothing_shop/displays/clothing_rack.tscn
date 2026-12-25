@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cxu3xmfgs5ohm" path="res://scripts/props/clothing_shop_display.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://5vswapggnyho" path="res://assets/Clothing/Body/SuitJacketBlack.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://ruhayydyejcn" path="res://assets/Clothing/Body/SuitJacketNavy.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://dpd7l4vpjtpq6" path="res://assets/Clothing/Body/SuitJacketGreyPlaid.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://dnlagru528sd4" path="res://assets/Clothing/Body/SuitJacketBrown.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://drjwqmmjmsdfq" path="res://assets/Clothing/Body/SuitJacketTanPlaid.glb" id="6"]
+[ext_resource type="PackedScene" uid="uid://c0wsfb2vsijbg" path="res://assets/Clothing/Body/TrenchCoat.glb" id="7"]
+[ext_resource type="ArrayMesh" path="res://assets/Props/ClothingShop/coat_hanger.res" id="8"]
+[ext_resource type="ArrayMesh" path="res://assets/Props/ClothingShop/clothing_rack.res" id="9"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1on27"]
+size = Vector3(1.66, 1.62, 0.66)
+
+[node name="ClothingRack" type="Node3D" unique_id=605828066]
+script = ExtResource("1")
+pieces = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+rail_length = 1.44
+hanger = ExtResource("8")
+
+[node name="Rack" type="MeshInstance3D" parent="." unique_id=1814366679]
+mesh = ExtResource("9")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1647686173]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1036156892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81, 0)
+shape = SubResource("BoxShape3D_1on27")

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bfspxpj3qcejo" path="res://assets/Fences/Fences/plaster_wall/plaster_wall_fenced.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ef6x"]
+size = Vector3(2, 1.4827873, 0.41955054)
+
+[node name="Fence_plaster_wall_fenced" type="StaticBody3D" unique_id=1637919006]
+
+[node name="Model" parent="." unique_id=1852063181 instance=ExtResource("1")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1961341779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.7413936, -0.019543141)
+shape = SubResource("BoxShape3D_8ef6x")

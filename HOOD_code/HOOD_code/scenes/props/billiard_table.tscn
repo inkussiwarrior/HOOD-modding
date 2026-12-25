@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c1n17vqpfucj7" path="res://scripts/props/billiards/billiard_table.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cxsxsoqd84xgm" path="res://assets/Furniture/CASINO/BilliardTable.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://prlyclqat55x" path="res://assets/Furniture/CASINO/Billiard_Cue.glb" id="3"]
+
+[node name="BilliardTable" type="StaticBody3D" unique_id=1478015832]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+cue_scene = ExtResource("3")
+
+[node name="Model" parent="." unique_id=582632964 instance=ExtResource("2")]

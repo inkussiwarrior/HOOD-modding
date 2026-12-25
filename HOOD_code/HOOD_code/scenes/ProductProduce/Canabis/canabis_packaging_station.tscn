@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://c2h8pkscene01"]
+
+[ext_resource type="Script" uid="uid://3g2wun85erkv" path="res://scripts/ProductProduce/Canabis/canabis_packaging_station.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bhumags2ane8i" path="res://assets/ProduceProducts/Canabis/PackagingStation_Jar.glb" id="2"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape_body"]
+size = Vector3(2.1905518, 0.89310545, 1.0846679)
+
+[sub_resource type="BoxShape3D" id="BoxShape_use"]
+size = Vector3(0.8, 0.67021483, 1.2331054)
+
+[sub_resource type="BoxShape3D" id="BoxShape_hopper"]
+size = Vector3(0.40252015, 0.3309375, 0.43645692)
+
+[node name="CanabisPackagingStation" type="StaticBody3D" unique_id=136969173]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1168169215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0010375977, 0.44655275, 0.00063480437)
+shape = SubResource("BoxShape_body")
+
+[node name="Model" parent="." unique_id=1438201698 instance=ExtResource("2")]
+
+[node name="Interactable" type="Area3D" parent="." unique_id=559819744]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+display_name = "Packaging Station"
+opens_window = &"packaging"
+max_distance = 3.0
+visual_root_path = NodePath("../Model")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1892935238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.0325779, 0.0665527)
+shape = SubResource("BoxShape_use")
+
+[node name="Hopper" type="Area3D" parent="." unique_id=1550336060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5947522, 1.046407, 0.057315066)
+collision_layer = 0
+collision_mask = 64
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Hopper" unique_id=2143083044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01796484, -0.044531345, -0.05717565)
+shape = SubResource("BoxShape_hopper")
+
+[node name="JarSockets" type="Node3D" parent="." unique_id=1613965064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31427324, 1.0630668, -0.13307114)
+
+[node name="Socket_0" type="Marker3D" parent="JarSockets" unique_id=524183994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6301426, 0.24500895, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="Socket_1" type="Marker3D" parent="JarSockets" unique_id=495479734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28310847, 0.2396636, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="Socket_2" type="Marker3D" parent="JarSockets" unique_id=481594285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05214092, 0.24500895, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="Socket_3" type="Marker3D" parent="JarSockets" unique_id=1300963090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6301426, -0.1480701, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="Socket_4" type="Marker3D" parent="JarSockets" unique_id=1410074379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28310847, -0.15341544, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="Socket_5" type="Marker3D" parent="JarSockets" unique_id=540508356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05214092, -0.1480701, -0.21899484)
+gizmo_extents = 0.12
+
+[node name="SpawnPoints" type="Node3D" parent="." unique_id=662879602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34126872, 0.7688459, 0.09458828)
+
+[node name="Dry_0" type="Marker3D" parent="SpawnPoints" unique_id=149450406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.46, 0.08)
+gizmo_extents = 0.08
+
+[node name="Dry_1" type="Marker3D" parent="SpawnPoints" unique_id=1513461741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28108907, 0.46000004, 0.157282)
+gizmo_extents = 0.08
+
+[node name="Dry_2" type="Marker3D" parent="SpawnPoints" unique_id=1175209920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23249024, 0.46000004, 0.021529362)
+gizmo_extents = 0.08
+
+[node name="Dry_3" type="Marker3D" parent="SpawnPoints" unique_id=2024674577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12982059, 0.46000004, 0.13114241)
+gizmo_extents = 0.08
+
+[node name="Dry_4" type="Marker3D" parent="SpawnPoints" unique_id=482424572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03255534, 0.46000004, 0.04049425)
+gizmo_extents = 0.08

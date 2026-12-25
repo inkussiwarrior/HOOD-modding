@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://csso1tkxy5sda"]
+
+[ext_resource type="Script" uid="uid://deaarwf8lk8t5" path="res://scripts/props/kitchen/stove.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dop4fhjr6ru5v" path="res://assets/Furniture/KITCHEN/range_six.glb" id="2"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.92, 0.93, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_back"]
+size = Vector3(0.92, 0.48, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_knobs"]
+size = Vector3(0.94, 0.82, 0.16)
+
+[node name="Stove" type="StaticBody3D" unique_id=482419008]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+
+[node name="Model" parent="." unique_id=1334121651 instance=ExtResource("2")]
+
+[node name="Body" type="CollisionShape3D" parent="." unique_id=1079008781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.465, 0.01)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Backsplash" type="CollisionShape3D" parent="." unique_id=55909665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.17, -0.365)
+shape = SubResource("BoxShape3D_back")
+
+[node name="Burners" type="Node3D" parent="." unique_id=1048552725]
+
+[node name="Burner1" type="Marker3D" parent="Burners" unique_id=1918658700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0.93, -0.15)
+gizmo_extents = 0.12
+
+[node name="Burner2" type="Marker3D" parent="Burners" unique_id=744022891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.93, -0.15)
+gizmo_extents = 0.12
+
+[node name="Burner3" type="Marker3D" parent="Burners" unique_id=1519234697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0.93, -0.15)
+gizmo_extents = 0.12
+
+[node name="Burner4" type="Marker3D" parent="Burners" unique_id=1792500240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0.93, 0.21)
+gizmo_extents = 0.12
+
+[node name="Burner5" type="Marker3D" parent="Burners" unique_id=1144323509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.93, 0.21)
+gizmo_extents = 0.12
+
+[node name="Burner6" type="Marker3D" parent="Burners" unique_id=1734825643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0.93, 0.21)
+gizmo_extents = 0.12
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1688745523]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+display_name = "Stove"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1327724508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.4)
+shape = SubResource("BoxShape3D_knobs")

@@ -1,0 +1,115 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dk8owe2mfw1px" path="res://scripts/ui/rack_power_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+[ext_resource type="Script" uid="uid://bwbeqisprnsr" path="res://scripts/ui/usage_graph.gd" id="3"]
+
+[node name="RackPowerWindow" type="Control" unique_id=1388814224]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"rack_power"
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=2118907514]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.024, 0.035, 0.55)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2021144142]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -160.0
+offset_right = 200.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1364049234]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=1243207943]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=896875852]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Panel/Margin/VBox/Header" unique_id=869015214]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 20
+text = "RACK POWER"
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/VBox/Header" unique_id=1014007447]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="Numbers" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=594049247]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="UsageCol" type="VBoxContainer" parent="Panel/Margin/VBox/Numbers" unique_id=214594029]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="UsageCaption" type="Label" parent="Panel/Margin/VBox/Numbers/UsageCol" unique_id=1742861606]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CURRENT USAGE"
+
+[node name="UsageLabel" type="Label" parent="Panel/Margin/VBox/Numbers/UsageCol" unique_id=1650113406]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.498, 0.82, 0.541, 1)
+theme_override_font_sizes/font_size = 28
+text = "0 W"
+
+[node name="ShelfCol" type="VBoxContainer" parent="Panel/Margin/VBox/Numbers" unique_id=2085919154]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ShelfCaption" type="Label" parent="Panel/Margin/VBox/Numbers/ShelfCol" unique_id=912867576]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "SHELVES"
+
+[node name="ShelfLabel" type="Label" parent="Panel/Margin/VBox/Numbers/ShelfCol" unique_id=3858588]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "0 / 2"
+
+[node name="Graph" type="Control" parent="Panel/Margin/VBox" unique_id=46119677]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("3")
+
+[node name="StatusLabel" type="Label" parent="Panel/Margin/VBox" unique_id=1228838948]
+unique_name_in_owner = true
+layout_mode = 2
+text = "No voltage."
+autowrap_mode = 2

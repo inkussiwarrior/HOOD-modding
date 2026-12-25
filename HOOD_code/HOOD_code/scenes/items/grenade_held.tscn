@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
+albedo_color = Color(0.3, 0.36, 0.22, 1)
+roughness = 0.78
+
+[sub_resource type="SphereMesh" id="SphereMesh_body"]
+material = SubResource("StandardMaterial3D_body")
+radius = 0.048
+height = 0.096
+radial_segments = 12
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pin"]
+albedo_color = Color(0.58, 0.58, 0.54, 1)
+metallic = 0.55
+roughness = 0.32
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pin"]
+material = SubResource("StandardMaterial3D_pin")
+top_radius = 0.007
+bottom_radius = 0.007
+height = 0.042
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_spoon"]
+material = SubResource("StandardMaterial3D_pin")
+top_radius = 0.004
+bottom_radius = 0.004
+height = 0.07
+radial_segments = 6
+
+[node name="GrenadeHeld" type="Node3D" unique_id=1850240436]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1765991243]
+mesh = SubResource("SphereMesh_body")
+
+[node name="Lever" type="MeshInstance3D" parent="." unique_id=136780476]
+transform = Transform3D(0.882948, 0.469472, 0, -0.469472, 0.882948, 0, 0, 0, 1, 0.012, 0.05, 0)
+mesh = SubResource("CylinderMesh_pin")
+
+[node name="Spoon" type="MeshInstance3D" parent="." unique_id=395511746]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, -0.01, 0.02, 0.03)
+mesh = SubResource("CylinderMesh_spoon")

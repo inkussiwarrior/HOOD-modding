@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://blv7kr4dpti4q"]
+
+[ext_resource type="Script" uid="uid://cno71afp467mj" path="res://scripts/props/knockable_fence.gd" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/Fences/Fences/Meshes/metalfence_both_sides_topbar.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k3rfq"]
+size = Vector3(2.6956754, 1.2815973, 0.08)
+
+[node name="Fence_metalfence_both_sides_topbar" type="StaticBody3D" unique_id=218856900 groups=["shoot_through"]]
+script = ExtResource("1")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1724296056]
+transform = Transform3D(1, 0, 0, 0, 0.8, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("2")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1312261469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0005803108, 0.51758295, -0.0090462845)
+shape = SubResource("BoxShape3D_k3rfq")

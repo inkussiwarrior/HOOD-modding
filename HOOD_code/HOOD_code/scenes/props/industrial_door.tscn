@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dxb2id1hxdnsr"]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cg76gkldqmrn3" path="res://assets/Furniture/Doors/Door_Industrial.glb" id="2"]
+[ext_resource type="Script" uid="uid://cg5xlie7p8lfw" path="res://scripts/gameplay/drill_socket.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drill"]
+size = Vector3(1.8557984, 1.5, 1.8)
+
+[node name="Door_Industrial" type="Node3D" unique_id=1575147928]
+script = ExtResource("1")
+display_name = "Industrial Door"
+start_locked = true
+model_path = NodePath("")
+panel_names = PackedStringArray("industrial_door")
+motion = 1
+anim_seconds = 2.0
+
+[node name="Industrial_Door" parent="." unique_id=2101234746 instance=ExtResource("2")]
+
+[node name="DrillSocket" type="Area3D" parent="." unique_id=1272398548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4923613, 0.77820134, 0)
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+
+[node name="Shape" type="CollisionShape3D" parent="DrillSocket" unique_id=130697751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47551447, 0, 0)
+shape = SubResource("BoxShape3D_drill")
+
+[node name="Attach" type="Marker3D" parent="DrillSocket" unique_id=1597303103]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.88710666, -0.77526104, 0)
+gizmo_extents = 0.18

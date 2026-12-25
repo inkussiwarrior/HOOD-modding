@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://btr21ygy1wybc" path="res://assets/Furniture/ApartmentFurniturePSX/props/trashBag.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6l2sq"]
+size = Vector3(0.9839157, 0.679523, 0.87260103)
+
+[node name="TrashBag" type="StaticBody3D" unique_id=707155724]
+
+[node name="Model" parent="." unique_id=95073124 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014906436, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=641978419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09349471, 0.3397615, -0.06620699)
+shape = SubResource("BoxShape3D_6l2sq")

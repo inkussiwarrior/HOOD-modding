@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d1cx6gkdtmaox" path="res://assets/Furniture/ApartmentFurniturePSX/props/carpet4.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rug"]
+size = Vector3(2.48, 0.02, 2.48)
+
+[node name="Carpet" type="StaticBody3D" unique_id=853889715]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"carpet_4"
+furniture_name = "Square Rug"
+
+[node name="Model" parent="." unique_id=337305221 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.045, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1181738665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+shape = SubResource("BoxShape3D_rug")

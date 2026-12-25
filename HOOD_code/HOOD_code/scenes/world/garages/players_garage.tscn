@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://balab88kutda2" path="res://scenes/world/garages/garage_compact_mini.tscn" id="1"]
+
+[node name="PlayersGarage" unique_id=1478953581 instance=ExtResource("1")]
+editor_description = "The Crib (real-estate listing players_garage): where a new crew wakes up and every death respawns. Keep the node name PlayersGarage (RealEstate / Story find it by name). The default map's Quay Works instance with its overrides: both doors carry players_garage, a stocked fridge, the bed and the lockpick drawer. Put GarageSpawn1..4 inside (Quest Sockets tab)."
+
+[node name="GarageDoor" parent="Shell" parent_id_path=PackedInt32Array(1105202579) index="0" unique_id=1510872522]
+property_id = &"players_garage"
+
+[node name="SideDoor" parent="Shell" parent_id_path=PackedInt32Array(1105202579) index="7" unique_id=1459718848]
+property_id = &"players_garage"
+
+[node name="Couch" parent="Furniture" parent_id_path=PackedInt32Array(1830870829) index="0" unique_id=20690477]
+transform = Transform3D(0.9998415, 0, -0.017801328, 0, 1, 0, 0.017801328, 0, 0.9998415, 5.799515, 0.05000024, -5.239746)
+
+[node name="Fridge" parent="Furniture" parent_id_path=PackedInt32Array(1830870829) index="3" unique_id=357971166]
+first_open_stock = PackedStringArray("burger", "stale_bread", "jar_jam", "soda_can", "soda_can", "water_bottle")
+
+[node name="Plant2" parent="Furniture" parent_id_path=PackedInt32Array(1830870829) index="9" unique_id=195904131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.672882, 0.78439385, -5.643902)
+
+[node name="PowerSpot" parent="." index="5" unique_id=1722080175]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.095, 0.3028394, -1.0005264)
+
+[node name="Bed" parent="." index="6" unique_id=589699774]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.60873413, 0.05000019, -3.4828682)
+
+[node name="Drawer" parent="." index="7" unique_id=930679557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9356995, 0.05000019, -5.642311)

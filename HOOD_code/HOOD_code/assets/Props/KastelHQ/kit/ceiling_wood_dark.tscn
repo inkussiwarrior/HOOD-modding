@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cpdvj5dr7nuco" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/ceilingWood.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/KastelHQ/materials/ceiling_wood_dark.tres" id="2"]
+
+[node name="ceilingWood" unique_id=974224363 instance=ExtResource("1")]
+
+[node name="ceilingWood" parent="." index="0" unique_id=1076029411]
+surface_material_override/0 = ExtResource("2")

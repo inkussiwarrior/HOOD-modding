@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cxu3xmfgs5ohm" path="res://scripts/props/clothing_shop_display.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cwsn0xat1xu6q" path="res://assets/Clothing/Body/DenimJacket.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://r2ieuk8jac1s" path="res://assets/Clothing/Body/TeeTiger.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://cax8u1mnoiejp" path="res://assets/Clothing/Body/BomberJacket.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://bgh6wqvb6xemk" path="res://assets/Clothing/Body/TeeWave.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://dm36bie7xpx1i" path="res://assets/Clothing/Body/TrackJacketRed.glb" id="6"]
+[ext_resource type="PackedScene" uid="uid://qqfx5vu8obsn" path="res://assets/Clothing/Body/TeeSkull.glb" id="7"]
+[ext_resource type="PackedScene" uid="uid://caneahtgf2p76" path="res://assets/Clothing/Body/FurCoatLeopard.glb" id="8"]
+[ext_resource type="PackedScene" uid="uid://bdb348c2ln8vi" path="res://assets/Clothing/Body/PufferJacket.glb" id="9"]
+[ext_resource type="ArrayMesh" path="res://assets/Props/ClothingShop/coat_hanger.res" id="10"]
+[ext_resource type="ArrayMesh" path="res://assets/Props/ClothingShop/wall_rail.res" id="11"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ondcb"]
+size = Vector3(3.66, 1.66, 0.72)
+
+[node name="WallRail" type="Node3D" unique_id=1488824483]
+script = ExtResource("1")
+pieces = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")]
+rail_length = 3.4
+rail_height = 1.62
+hanger = ExtResource("10")
+
+[node name="Rail" type="MeshInstance3D" parent="." unique_id=296445214]
+mesh = ExtResource("11")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1989434809]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=584267604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83, 0.03)
+shape = SubResource("BoxShape3D_ondcb")

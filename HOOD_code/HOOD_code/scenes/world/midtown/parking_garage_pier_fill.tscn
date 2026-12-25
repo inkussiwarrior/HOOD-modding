@@ -1,0 +1,28 @@
+[gd_scene format=4]
+
+[ext_resource type="Material" path="res://assets/City/Materials/Sheet_Downtown.tres" id="1"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_fkj56"]
+resource_name = "ParkingGaragePierFill"
+_surfaces = [{
+"aabb": AABB(-0.58500004, 0, -0.46000004, 1.1700001, 14.24, 0.9000006),
+"attribute_data": PackedByteArray("Er2IPnnpJj+TGIQ+eekmP5MYhD7X1gM/Er2IPnnpJj+TGIQ+19YDPxK9iD7X1gM/waiIPnnpJj+HFoU+19YDP4cWhT556SY/waiIPnnpJj/BqIg+19YDP4cWhT7X1gM/5CyEPnnpJj+qmoA+eekmP6qagD7X1gM/5CyEPnnpJj+qmoA+19YDP+QshD7X1gM/"),
+"format": 34359738391,
+"material": ExtResource("1"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("kMIVvwAAAAAgheu+kMIVPwAAAAAgheu+kMIVPwrXY0Egheu+kMIVvwAAAAAgheu+kMIVPwrXY0Egheu+kMIVvwrXY0Egheu+4KMQvwAAAAAgheu+4KMQvwrXY0HAR+E+4KMQvwAAAADAR+E+4KMQvwAAAAAgheu+4KMQvwrXY0Egheu+4KMQvwrXY0HAR+E+0KMQPwAAAAAgheu+0KMQPwAAAADAR+E+0KMQPwrXY0HAR+E+0KMQPwAAAAAgheu+0KMQPwrXY0HAR+E+0KMQPwrXY0Egheu+//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fktgp"]
+size = Vector3(1.23, 14.34, 0.92)
+
+[node name="PierGapFill" type="StaticBody3D" unique_id=615708043]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=138791612]
+mesh = SubResource("ArrayMesh_fkj56")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=821720680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.07, 2.670288e-07)
+shape = SubResource("BoxShape3D_fktgp")

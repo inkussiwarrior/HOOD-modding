@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://1wrj5hlw6xlf"]
+
+[ext_resource type="Script" uid="uid://dqxgj784ag8qd" path="res://scripts/props/garbage_grinder.gd" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://1e1b0dljxwh7" path="res://assets/Buildings/Physics_Props/prop_interactible_garbage_grinder_mesh.res" id="2"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(4.05, 1.9309326, 2.0738769)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_in"]
+size = Vector3(4, 0.6, 2)
+
+[sub_resource type="StandardMaterial3D" id="Mat_in"]
+transparency = 1
+shading_mode = 2
+albedo_color = Color(0.22, 0.86, 0.38, 0.28)
+
+[sub_resource type="BoxMesh" id="BoxMesh_in"]
+material = SubResource("Mat_in")
+size = Vector3(4, 0.6, 2)
+
+[sub_resource type="StandardMaterial3D" id="Mat_out"]
+transparency = 1
+shading_mode = 2
+albedo_color = Color(0.95, 0.55, 0.18, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_out"]
+material = SubResource("Mat_out")
+size = Vector3(0.45, 0.45, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(4.4, 2.5, 3.5)
+
+[node name="GarbageGrinder" type="StaticBody3D" unique_id=1243322526]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1849102654]
+mesh = ExtResource("2")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=258642452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.04, -0.08453371, -0.008061647)
+shape = SubResource("BoxShape3D_body")
+
+[node name="InputZone" type="Area3D" parent="." unique_id=1207463179]
+editor_description = "Intake: a slab over the whole top. Loot thrown or set on top enters this volume and is recycled (or spat back out). Move / resize to match the top of the mesh. Keep it mostly above the solid collision so items can enter."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.04, 1, 0)
+collision_layer = 0
+collision_mask = 64
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="InputZone" unique_id=1203795311]
+shape = SubResource("BoxShape3D_in")
+
+[node name="Overlay" type="MeshInstance3D" parent="InputZone" unique_id=1395870311]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_in")
+
+[node name="OutputSpawn" type="Marker3D" parent="." unique_id=511430873]
+editor_description = "Processed scrap spawns here (pushed out of the body if it sits inside) and flies gently along this node's +X, flattened, with a small spread (drop_impulse, drop_spread_degrees). Aimed straight out of the chute (+Z). Rotate to aim the chute."
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.011383772, -0.24793048, 2.6261244)
+gizmo_extents = 0.28
+
+[node name="Overlay" type="MeshInstance3D" parent="OutputSpawn" unique_id=1438270155]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_out")
+
+[node name="Interactable" type="Area3D" parent="." unique_id=51776404]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+display_name = "Recycler"
+verb = "Inspect"
+opens_window = &"grinder"
+max_distance = 3.4
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1498759215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.04, 0.05, 0.53)
+shape = SubResource("BoxShape3D_use")

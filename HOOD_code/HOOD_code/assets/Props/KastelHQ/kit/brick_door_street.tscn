@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://yn1t3h4ggkhj" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallDoorBrick.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/KastelHQ/materials/brick_street.tres" id="2"]
+
+[node name="wallDoorBrick" unique_id=638967611 instance=ExtResource("1")]
+
+[node name="wallDoorBrick" parent="." index="0" unique_id=1104717787]
+surface_material_override/0 = ExtResource("2")

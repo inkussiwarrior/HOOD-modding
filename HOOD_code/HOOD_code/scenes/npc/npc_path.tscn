@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://blpfion5f8qgc" path="res://scripts/npc/npc_path.gd" id="1"]
+
+[sub_resource type="Curve3D" id="Curve3D_default"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 2, 0, 0, -6, 0, 0, -2, 0, 0, 2, 0, 2, 0, 0, 4, -2, 0, -2, 0, 0, 0, 6, 0, 0, 0, 0, 0, -2, 0, -2, 0, 0, -4, 2, 0, 2, 0, 0, 0, -6, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[node name="NpcPath" type="Path3D" unique_id=1060068986]
+curve = SubResource("Curve3D_default")
+script = ExtResource("1")
+npc_count = 4

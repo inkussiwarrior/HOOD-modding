@@ -1,0 +1,67 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mat_charge"]
+albedo_color = Color(0.34, 0.36, 0.22, 1)
+
+[sub_resource type="BoxMesh" id="Box_charge"]
+material = SubResource("Mat_charge")
+size = Vector3(0.22, 0.07, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="Mat_tape"]
+albedo_color = Color(0.08, 0.08, 0.08, 1)
+
+[sub_resource type="BoxMesh" id="Box_tape"]
+material = SubResource("Mat_tape")
+size = Vector3(0.232, 0.074, 0.035)
+
+[sub_resource type="StandardMaterial3D" id="Mat_metal"]
+albedo_color = Color(0.5, 0.52, 0.5, 1)
+metallic = 0.5
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="Box_detonator"]
+material = SubResource("Mat_metal")
+size = Vector3(0.075, 0.03, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="Mat_wire"]
+albedo_color = Color(0.75, 0.12, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="Box_wire"]
+material = SubResource("Mat_wire")
+size = Vector3(0.09, 0.008, 0.008)
+
+[sub_resource type="StandardMaterial3D" id="Mat_led"]
+shading_mode = 0
+albedo_color = Color(0.25, 0.9, 0.3, 1)
+
+[sub_resource type="BoxMesh" id="Box_led"]
+material = SubResource("Mat_led")
+size = Vector3(0.018, 0.012, 0.018)
+
+[node name="TrapBombHeld" type="Node3D" unique_id=1060312164]
+transform = Transform3D(0.84984624, 0.0039001256, -0.52701634, -0.06937434, 0.99209934, -0.104528464, 0.52244484, 0.12539454, 0.8434024, 0, 0, 0)
+
+[node name="Model" type="Node3D" parent="." unique_id=2100384595]
+
+[node name="Charge" type="MeshInstance3D" parent="Model" unique_id=1720927603]
+mesh = SubResource("Box_charge")
+
+[node name="TapeA" type="MeshInstance3D" parent="Model" unique_id=1572228256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, -0.045)
+mesh = SubResource("Box_tape")
+
+[node name="TapeB" type="MeshInstance3D" parent="Model" unique_id=527775542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0.045)
+mesh = SubResource("Box_tape")
+
+[node name="Detonator" type="MeshInstance3D" parent="Model" unique_id=941970278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.045, 0.05, 0)
+mesh = SubResource("Box_detonator")
+
+[node name="Wire" type="MeshInstance3D" parent="Model" unique_id=913394877]
+transform = Transform3D(0.9659258, 0.258819, 0, -0.258819, 0.9659258, 0, 0, 0, 1, -0.035, 0.043, 0.012)
+mesh = SubResource("Box_wire")
+
+[node name="Led" type="MeshInstance3D" parent="Model" unique_id=750310071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.062, 0.069, 0.012)
+mesh = SubResource("Box_led")

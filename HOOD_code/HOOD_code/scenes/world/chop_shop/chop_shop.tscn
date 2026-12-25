@@ -1,0 +1,1568 @@
+[gd_scene format=3 uid="uid://bchopshopwtr1"]
+
+[ext_resource type="Script" uid="uid://7rpvpx42auao" path="res://scripts/world/interior/building_interior.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dgnqp41cvs7ko" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallBrick.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://d1xwhmqo0r20j" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/capRoofWallConcrete.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://cjhybnei854xx" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/pillarBrick.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://dxpd2k6nk7qht" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorStone.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://b502y38iihxoj" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/ceilingConcrete.glb" id="6"]
+[ext_resource type="PackedScene" uid="uid://i1s1hd0c8wwt" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/cornerPillarMetal.glb" id="7"]
+[ext_resource type="PackedScene" uid="uid://cg76gkldqmrn3" path="res://assets/Furniture/Doors/Door_Industrial.glb" id="8"]
+[ext_resource type="PackedScene" uid="uid://cnmt5j478vsyr" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallPlaster.glb" id="9"]
+[ext_resource type="PackedScene" uid="uid://jiu4fk36rcjd" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorTiles.glb" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/UrbanFences/Fence_brick_wall_pole.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://blv7kr4dpti4q" path="res://scenes/world/city/pieces/UrbanFences/Fence_metalfence_both_sides_topbar.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/world/city/pieces/UrbanFences/Fence_plackard_closed.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://0vtteo8e03g5" path="res://assets/Furniture/GasStation/bollard.glb" id="14"]
+[ext_resource type="PackedScene" uid="uid://jusqpyvyhgbo" path="res://scenes/world/neighborhood/props/street_lamp.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://dbifxdgkptq4d" path="res://assets/Vehicles/USPSVan/USPSVan.blend" id="16"]
+[ext_resource type="PackedScene" uid="uid://cd06w31hfutj5" path="res://assets/Vehicles/Hatchback/Hatchback.blend" id="17"]
+[ext_resource type="PackedScene" uid="uid://cd1wy0owj78pi" path="res://assets/Vehicles/Sedan/Sedan.blend" id="18"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/wheel_stock.res" id="19"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/wheel_sport.res" id="20"]
+[ext_resource type="ArrayMesh" uid="uid://d23yagj1isf43" path="res://assets/Buildings/Physics_Props/prop_barrel_mesh.res" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://d2swr4mvcor15" path="res://assets/Buildings/Physics_Props/prop_barrel02_mesh.res" id="22"]
+[ext_resource type="PackedScene" uid="uid://h2xxqv3qqonb" path="res://assets/Furniture/GasStation/forecourt_oil.glb" id="23"]
+[ext_resource type="PackedScene" uid="uid://b1ugxa4gkf024" path="res://assets/Furniture/ApartmentFurniturePSX/props/pallet.glb" id="24"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/spoiler_gtwing.res" id="25"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/lip_splitter.res" id="26"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/wheel_deepdish.res" id="27"]
+[ext_resource type="ArrayMesh" path="res://resources/world/car_pimp/wheel_fivespoke.res" id="28"]
+[ext_resource type="PackedScene" uid="uid://ctd1v8ijijphy" path="res://assets/items/metal_scrap.glb" id="29"]
+[ext_resource type="PackedScene" uid="uid://c1t72f7mfmhk0" path="res://assets/items/Crafting/sheet_metal.glb" id="30"]
+[ext_resource type="PackedScene" uid="uid://1bj8sr4gb5x0" path="res://assets/Furniture/ApartmentFurniturePSX/props/breakerBox.glb" id="31"]
+[ext_resource type="PackedScene" uid="uid://bfl25j2iwl0r7" path="res://assets/Furniture/OFFICE/extras/wall_clock.glb" id="32"]
+[ext_resource type="PackedScene" uid="uid://cug2l1plvffu2" path="res://assets/Furniture/ApartmentFurniturePSX/props/shelves2.glb" id="33"]
+[ext_resource type="PackedScene" uid="uid://d2xgg4u38vh84" path="res://assets/Furniture/ApartmentFurniturePSX/props/box.glb" id="34"]
+[ext_resource type="PackedScene" uid="uid://bgvschj7gjqh3" path="res://assets/Furniture/ApartmentFurniturePSX/props/box3.glb" id="35"]
+[ext_resource type="PackedScene" uid="uid://dto0ewran8y50" path="res://assets/Props/Irrigation/Water_Pump.glb" id="36"]
+[ext_resource type="PackedScene" uid="uid://cx5aes63uxylx" path="res://assets/Furniture/CraftingTables/Crafting_Table.glb" id="37"]
+[ext_resource type="PackedScene" uid="uid://buymb1v81imfj" path="res://assets/items/Screwdriver.glb" id="38"]
+[ext_resource type="PackedScene" uid="uid://c4xfpo643et11" path="res://assets/items/Awl.glb" id="39"]
+[ext_resource type="PackedScene" uid="uid://bp16oer3f7swe" path="res://assets/items/gear.glb" id="40"]
+[ext_resource type="PackedScene" uid="uid://bsnc835nbey3" path="res://assets/items/screw_bag.glb" id="41"]
+[ext_resource type="PackedScene" uid="uid://1d43ju5gx0g0" path="res://assets/items/battery.glb" id="42"]
+[ext_resource type="PackedScene" uid="uid://dhjn02l62u7xg" path="res://assets/items/control_panel.glb" id="43"]
+[ext_resource type="PackedScene" uid="uid://y7812tlixaq5" path="res://assets/items/cord.glb" id="44"]
+[ext_resource type="PackedScene" uid="uid://cyvdgjpyeein1" path="res://assets/Furniture/ApartmentFurniturePSX/props/radio.glb" id="45"]
+[ext_resource type="PackedScene" uid="uid://b74q85w80gvdd" path="res://assets/Furniture/ApartmentFurniturePSX/props/wallShelf2.glb" id="46"]
+[ext_resource type="PackedScene" uid="uid://dxl3pcxhs2det" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle2.glb" id="47"]
+[ext_resource type="PackedScene" uid="uid://b0in63f3hnkq" path="res://assets/Furniture/ApartmentFurniturePSX/props/bottle.glb" id="48"]
+[ext_resource type="PackedScene" uid="uid://64iockg6e1ix" path="res://assets/Tools/Drill.glb" id="49"]
+[ext_resource type="PackedScene" uid="uid://bkry0bj30mlr4" path="res://assets/Furniture/Racks/Big_Rack.glb" id="50"]
+[ext_resource type="PackedScene" uid="uid://cv5kvs50kxrfk" path="res://assets/Furniture/ApartmentFurniturePSX/props/ladder.glb" id="51"]
+[ext_resource type="PackedScene" uid="uid://byjkd0uvxlgir" path="res://assets/Vehicles/BasicCar/BasicCar.blend" id="52"]
+[ext_resource type="Texture2D" uid="uid://cuyeu2g5xat2i" path="res://assets/Vehicles/BasicCar/BasicCar_car_grey.png" id="53"]
+[ext_resource type="PackedScene" uid="uid://ck55rhbrmmlvj" path="res://assets/Furniture/ApartmentFurniturePSX/props/bucket.glb" id="54"]
+[ext_resource type="PackedScene" uid="uid://bfxjj4nduooty" path="res://assets/Furniture/ApartmentFurniturePSX/props/bucket2.glb" id="55"]
+[ext_resource type="PackedScene" uid="uid://bguh7i8bveciv" path="res://assets/Furniture/ApartmentFurniturePSX/props/broom.glb" id="56"]
+[ext_resource type="PackedScene" uid="uid://ch2r8hbuxl4y5" path="res://assets/Furniture/GroceryStore/wet_floor_sign.glb" id="57"]
+[ext_resource type="PackedScene" uid="uid://dds3h2q764x00" path="res://assets/Furniture/ApartmentFurniturePSX/props/ceilingLight3.glb" id="58"]
+[ext_resource type="FontFile" uid="uid://m3bj0650cw7p" path="res://fonts/ari-w9500-condensed-display.ttf" id="59"]
+
+[sub_resource type="BoxShape3D" id="Box_0p7_3p95_0p1"]
+size = Vector3(0.7, 3.95, 0.1)
+
+[sub_resource type="BoxShape3D" id="Box_0p6_3p95_0p1"]
+size = Vector3(0.6, 3.95, 0.1)
+
+[sub_resource type="BoxShape3D" id="Box_3p2_0p8_0p1"]
+size = Vector3(3.2, 0.8, 0.1)
+
+[sub_resource type="BoxShape3D" id="Box_0p1_3p95_5p4"]
+size = Vector3(0.1, 3.95, 5.4)
+
+[sub_resource type="BoxShape3D" id="Box_12p8_0p3_12"]
+size = Vector3(12.8, 0.3, 12)
+
+[sub_resource type="BoxShape3D" id="Box_12p8_0p2_12"]
+size = Vector3(12.8, 0.2, 12)
+
+[sub_resource type="BoxShape3D" id="Box_0p2_4_12"]
+size = Vector3(0.2, 4, 12)
+
+[sub_resource type="BoxShape3D" id="Box_12p8_4_0p2"]
+size = Vector3(12.8, 4, 0.2)
+
+[sub_resource type="BoxShape3D" id="Box_0p9_4_0p2"]
+size = Vector3(0.9, 4, 0.2)
+
+[sub_resource type="BoxShape3D" id="Box_4p655683_4_0p2"]
+size = Vector3(4.655683, 4, 0.2)
+
+[sub_resource type="BoxShape3D" id="Box_7p244317_0p13_0p2"]
+size = Vector3(7.244317, 0.13, 0.2)
+
+[sub_resource type="BoxShape3D" id="Box_12p8_1p2_0p2"]
+size = Vector3(12.8, 1.2, 0.2)
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p1_1p08"]
+height = 1.08
+radius = 0.1
+
+[sub_resource type="BoxShape3D" id="Box_5p4_2p3_2p6"]
+size = Vector3(5.4, 2.3, 2.6)
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p395_0p9558"]
+height = 0.9558
+radius = 0.395
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p395_0p71685"]
+height = 0.71685
+radius = 0.395
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p395_1p19475"]
+height = 1.19475
+radius = 0.395
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p395_0p4779"]
+height = 0.4779
+radius = 0.395
+
+[sub_resource type="CylinderShape3D" id="Cyl_0p33_1"]
+height = 1.0
+radius = 0.33
+
+[sub_resource type="BoxShape3D" id="Box_0p66_0p66_1"]
+size = Vector3(0.66, 0.66, 1)
+
+[sub_resource type="StandardMaterial3D" id="mat_stand"]
+albedo_color = Color(0.62, 0.1, 0.07, 1)
+metallic = 0.3
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="stand_base"]
+material = SubResource("mat_stand")
+top_radius = 0.06
+bottom_radius = 0.16
+height = 0.05
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="stand_pole"]
+material = SubResource("mat_stand")
+top_radius = 0.03
+bottom_radius = 0.045
+height = 0.3
+radial_segments = 6
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="mat_steel"]
+albedo_color = Color(0.2, 0.2, 0.22, 1)
+metallic = 0.6
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="stand_saddle"]
+material = SubResource("mat_steel")
+size = Vector3(0.14, 0.04, 0.2)
+
+[sub_resource type="TorusMesh" id="chain_link"]
+material = SubResource("mat_steel")
+inner_radius = 0.02
+outer_radius = 0.045
+rings = 6
+ring_segments = 4
+
+[sub_resource type="BoxMesh" id="hook"]
+material = SubResource("mat_steel")
+size = Vector3(0.05, 0.16, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="mat_primer"]
+cull_mode = 2
+albedo_texture = ExtResource("53")
+roughness = 0.95
+texture_filter = 2
+
+[node name="ChopShop" type="Node3D" unique_id=795425564]
+editor_description = "Waterline Auto Body, a chop shop: a hand-built kit workshop and gated yard filling the WalkArea41 courtyard behind Second Gear Motors (City/Interiors/ChopShop on Brookhatten). Cars get in from Road5 over the dealership apron and along the back lane between Building27 and the showroom; the yard gate is the courtyard's mouth on that lane. Origin = the yard's south-west corner at the courtyard's height, +X east, the showroom wall +Z. Shell (baked, never culled): kit brick walls with a south parapet, the kit roll-up door (Door_Industrial, rolled up, 7.2 m: van wide), floor / ceiling / roof deck kit tiles, the plaster spray-booth partition, collision boxes. Yard (baked): the gate and its brick posts, a concrete panel fence screening the showroom glass, a crushed wreck stack, tyres, barrels, oil stains, a street lamp. Decor (baked, box collision, culled): the stripped sedan on stands, its doors, wheels and the parts pile, the engine hoist, the bench, racks, shelves, the primer car in the booth. Furniture: four unshadowed lights. ChopShopDropoff: where a delivered car or van goes (its -Z is the way in). MapPin (group chop_shop): the map / compass pin. No gameplay yet. Move the whole place by this node."
+script = ExtResource("1")
+interior_min = Vector3(0.2, 0, -22.8)
+interior_max = Vector3(12.8, 3.95, -11)
+shell_doors = false
+ceiling_lights = false
+view_distance = 40.0
+shell_bake_paths = [NodePath("Shell"), NodePath("Yard")]
+occupancy = 0.0
+activation_distance = 40.0
+inside_view_distance = 35.0
+
+[node name="Shell" type="Node3D" parent="." unique_id=2135525362]
+
+[node name="WallSouth" parent="Shell" unique_id=255555737 instance=ExtResource("2")]
+transform = Transform3D(0.225, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, -12.8)
+
+[node name="LiningSouth" parent="Shell" unique_id=1863673106 instance=ExtResource("2")]
+transform = Transform3D(0.225, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, -12.9)
+
+[node name="WallSouth2" parent="Shell" unique_id=1250797845 instance=ExtResource("2")]
+transform = Transform3D(0.58196, 0, 0, 0, 1, 0, 0, 0, 1, 9.408238, 0, -12.8)
+
+[node name="LiningSouth2" parent="Shell" unique_id=302142728 instance=ExtResource("2")]
+transform = Transform3D(0.58196, 0, 0, 0, 1, 0, 0, 0, 1, 9.408238, 0, -12.9)
+
+[node name="WallSouth3" parent="Shell" unique_id=885310972 instance=ExtResource("2")]
+transform = Transform3D(0.58196, 0, 0, 0, 1, 0, 0, 0, 1, 11.736079, 0, -12.8)
+
+[node name="LiningSouth3" parent="Shell" unique_id=1351527726 instance=ExtResource("2")]
+transform = Transform3D(0.58196, 0, 0, 0, 1, 0, 0, 0, 1, 11.736079, 0, -12.9)
+
+[node name="WallSouthLintel" parent="Shell" unique_id=224551738 instance=ExtResource("2")]
+transform = Transform3D(1.811079, 0, 0, 0, 0.0325, 0, 0, 0, 1, 4.622158, 3.87, -12.8)
+
+[node name="LiningSouthLintel" parent="Shell" unique_id=2053574602 instance=ExtResource("2")]
+transform = Transform3D(1.811079, 0, 0, 0, 0.0325, 0, 0, 0, 1, 4.622158, 3.87, -12.9)
+
+[node name="LiningWest" parent="Shell" unique_id=1189709946 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.1, 0, -12.9)
+
+[node name="LiningEast" parent="Shell" unique_id=561060838 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.9, 0, -12.9)
+
+[node name="LiningWest2" parent="Shell" unique_id=180521324 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.1, 0, -16.9)
+
+[node name="LiningEast2" parent="Shell" unique_id=284570285 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.9, 0, -16.9)
+
+[node name="LiningWest3" parent="Shell" unique_id=1031247021 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.1, 0, -20.9)
+
+[node name="LiningEast3" parent="Shell" unique_id=998017869 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.9, 0, -20.9)
+
+[node name="LiningNorth" parent="Shell" unique_id=250013383 instance=ExtResource("2")]
+transform = Transform3D(-1.066667, 0, 0, 0, 1, 0, 0, 0, -1, 2.233333, 0, -20.9)
+
+[node name="LiningNorth2" parent="Shell" unique_id=616819858 instance=ExtResource("2")]
+transform = Transform3D(-1.066667, 0, 0, 0, 1, 0, 0, 0, -1, 6.5, 0, -20.9)
+
+[node name="LiningNorth3" parent="Shell" unique_id=294804716 instance=ExtResource("2")]
+transform = Transform3D(-1.066667, 0, 0, 0, 1, 0, 0, 0, -1, 10.766667, 0, -20.9)
+
+[node name="WallSouthBand" parent="Shell" unique_id=1283364967 instance=ExtResource("2")]
+transform = Transform3D(1.066667, 0, 0, 0, 0.3, 0, 0, 0, 1, 2.233333, 4, -12.8)
+
+[node name="CapRoofSouth" parent="Shell" unique_id=1011648019 instance=ExtResource("3")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 5.25, -10.9)
+
+[node name="WallSouthBand2" parent="Shell" unique_id=226938843 instance=ExtResource("2")]
+transform = Transform3D(1.066667, 0, 0, 0, 0.3, 0, 0, 0, 1, 6.5, 4, -12.8)
+
+[node name="CapRoofSouth2" parent="Shell" unique_id=1875651415 instance=ExtResource("3")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 5.25, -10.9)
+
+[node name="WallSouthBand3" parent="Shell" unique_id=1314302567 instance=ExtResource("2")]
+transform = Transform3D(1.066667, 0, 0, 0, 0.3, 0, 0, 0, 1, 10.766667, 4, -12.8)
+
+[node name="CapRoofSouth3" parent="Shell" unique_id=365862673 instance=ExtResource("3")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 5.25, -10.9)
+
+[node name="Pillar" parent="Shell" unique_id=2134632750 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1.371795, 0, 0, 0, 1, 0.32852384, -0.16859, -10.8)
+
+[node name="Pillar2" parent="Shell" unique_id=579402028 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1.371795, 0, 0, 0, 1, 12.627448, -0.16859, -10.8)
+
+[node name="FloorStone" parent="Shell" unique_id=1454258844 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -12.9)
+
+[node name="CeilingConcrete" parent="Shell" unique_id=1447402586 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -12.9)
+
+[node name="RoofDeck" parent="Shell" unique_id=1351976312 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 3.97, -12.9)
+
+[node name="FloorStone2" parent="Shell" unique_id=2135189460 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -16.9)
+
+[node name="CeilingConcrete2" parent="Shell" unique_id=232847736 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -16.9)
+
+[node name="RoofDeck2" parent="Shell" unique_id=1339319143 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 3.97, -16.9)
+
+[node name="FloorStone3" parent="Shell" unique_id=1357440634 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -20.9)
+
+[node name="CeilingConcrete3" parent="Shell" unique_id=951864842 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 0, -20.9)
+
+[node name="RoofDeck3" parent="Shell" unique_id=206492238 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 2.233333, 3.97, -20.9)
+
+[node name="FloorStone4" parent="Shell" unique_id=574769608 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -12.9)
+
+[node name="CeilingConcrete4" parent="Shell" unique_id=200035544 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -12.9)
+
+[node name="RoofDeck4" parent="Shell" unique_id=1295428767 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 3.97, -12.9)
+
+[node name="FloorStone5" parent="Shell" unique_id=1943546981 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -16.9)
+
+[node name="CeilingConcrete5" parent="Shell" unique_id=385990742 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -16.9)
+
+[node name="RoofDeck5" parent="Shell" unique_id=721931211 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 3.97, -16.9)
+
+[node name="FloorStone6" parent="Shell" unique_id=1000094241 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -20.9)
+
+[node name="CeilingConcrete6" parent="Shell" unique_id=409785426 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -20.9)
+
+[node name="RoofDeck6" parent="Shell" unique_id=1261114102 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 3.97, -20.9)
+
+[node name="FloorStone7" parent="Shell" unique_id=352956896 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -12.9)
+
+[node name="CeilingConcrete7" parent="Shell" unique_id=1326027820 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -12.9)
+
+[node name="RoofDeck7" parent="Shell" unique_id=762459676 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 3.97, -12.9)
+
+[node name="FloorStone8" parent="Shell" unique_id=1303143340 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -16.9)
+
+[node name="CeilingConcrete8" parent="Shell" unique_id=1852618007 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -16.9)
+
+[node name="RoofDeck8" parent="Shell" unique_id=1564589642 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 3.97, -16.9)
+
+[node name="FloorStone9" parent="Shell" unique_id=488106949 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -20.9)
+
+[node name="CeilingConcrete9" parent="Shell" unique_id=321310449 instance=ExtResource("6")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 0, -20.9)
+
+[node name="RoofDeck9" parent="Shell" unique_id=1348976840 instance=ExtResource("5")]
+transform = Transform3D(1.066667, 0, 0, 0, 1, 0, 0, 0, 1, 10.766667, 3.97, -20.9)
+
+[node name="Jamb" parent="Shell" unique_id=1326652084 instance=ExtResource("7")]
+transform = Transform3D(0.802683, 0, 0, 0, 0.9675, 0, 0, 0, 0.802683, 2.605367, 0, -12.415367)
+
+[node name="Jamb2" parent="Shell" unique_id=1472056227 instance=ExtResource("7")]
+transform = Transform3D(0.802683, 0, 0, 0, 0.9675, 0, 0, 0, 0.802683, 9.709684, 0, -12.415367)
+
+[node name="DoorHead" parent="Shell" unique_id=503449954 instance=ExtResource("7")]
+transform = Transform3D(0, 1.811079, 0, -0.802683, 0, 0, 0, 0, 0.802683, 1, 2.404633, -12.415367)
+
+[node name="RolledDoor" parent="Shell" unique_id=899717633 instance=ExtResource("8")]
+transform = Transform3D(0, 0, 0.75, 0, 0.06, 0, -0.75, 0, 0, 4.622158, 3.560466, -11.06)
+
+[node name="BoothFrontL" parent="Shell" unique_id=309230569 instance=ExtResource("9")]
+transform = Transform3D(0.175, 0, 0, 0, 0.9875, 0, 0, 0, 1, 8.65, 0, -19.3)
+
+[node name="BoothFrontLBack" parent="Shell" unique_id=1276272276 instance=ExtResource("9")]
+transform = Transform3D(-0.175, 0, 0, 0, 0.9875, 0, 0, 0, -1, 8.65, 0, -15.58)
+
+[node name="BoothFrontLBody" type="StaticBody3D" parent="Shell" unique_id=1629246225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.65, 1.975, -17.44)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/BoothFrontLBody" unique_id=234838299]
+shape = SubResource("Box_0p7_3p95_0p1")
+
+[node name="BoothFrontR" parent="Shell" unique_id=1311971681 instance=ExtResource("9")]
+transform = Transform3D(0.15, 0, 0, 0, 0.9875, 0, 0, 0, 1, 12.5, 0, -19.3)
+
+[node name="BoothFrontRBack" parent="Shell" unique_id=227992538 instance=ExtResource("9")]
+transform = Transform3D(-0.15, 0, 0, 0, 0.9875, 0, 0, 0, -1, 12.5, 0, -15.58)
+
+[node name="BoothFrontRBody" type="StaticBody3D" parent="Shell" unique_id=1429312984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5, 1.975, -17.44)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/BoothFrontRBody" unique_id=542292975]
+shape = SubResource("Box_0p6_3p95_0p1")
+
+[node name="BoothHeader" parent="Shell" unique_id=1166042002 instance=ExtResource("9")]
+transform = Transform3D(0.8, 0, 0, 0, 0.2, 0, 0, 0, 1, 10.6, 3.15, -19.3)
+
+[node name="BoothHeaderBack" parent="Shell" unique_id=1561147818 instance=ExtResource("9")]
+transform = Transform3D(-0.8, 0, 0, 0, 0.2, 0, 0, 0, -1, 10.6, 3.15, -15.58)
+
+[node name="BoothHeaderBody" type="StaticBody3D" parent="Shell" unique_id=1241860529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 3.55, -17.44)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/BoothHeaderBody" unique_id=1018247487]
+shape = SubResource("Box_3p2_0p8_0p1")
+
+[node name="BoothSide" parent="Shell" unique_id=1769086092 instance=ExtResource("9")]
+transform = Transform3D(0, 0, -1, 0, 0.9875, 0, 1.35, 0, 0, 10.2, 0, -20.1)
+
+[node name="BoothSideBack" parent="Shell" unique_id=774625911 instance=ExtResource("9")]
+transform = Transform3D(0, 0, 1, 0, 0.9875, 0, -1.35, 0, 0, 6.48, 0, -20.1)
+
+[node name="BoothSideBody" type="StaticBody3D" parent="Shell" unique_id=1099872392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.34, 1.975, -20.1)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/BoothSideBody" unique_id=1357484520]
+shape = SubResource("Box_0p1_3p95_5p4")
+
+[node name="FloorBoothTiles" parent="Shell" unique_id=2083075267 instance=ExtResource("10")]
+transform = Transform3D(1.125, 0, 0, 0, 1, 0, 0, 0, 1.35, 10.55, 0.006, -20.1)
+
+[node name="FloorBody" type="StaticBody3D" parent="Shell" unique_id=1073206040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, -0.1, -16.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/FloorBody" unique_id=876492204]
+shape = SubResource("Box_12p8_0p3_12")
+
+[node name="RoofBody" type="StaticBody3D" parent="Shell" unique_id=743744726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 3.92, -16.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/RoofBody" unique_id=633492027]
+shape = SubResource("Box_12p8_0p2_12")
+
+[node name="WallWestBody" type="StaticBody3D" parent="Shell" unique_id=1805916947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 2, -16.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallWestBody" unique_id=486046157]
+shape = SubResource("Box_0p2_4_12")
+
+[node name="WallEastBody" type="StaticBody3D" parent="Shell" unique_id=1601079114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.9, 2, -16.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallEastBody" unique_id=1774671376]
+shape = SubResource("Box_0p2_4_12")
+
+[node name="WallNorthBody" type="StaticBody3D" parent="Shell" unique_id=624193277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 2, -22.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallNorthBody" unique_id=275782303]
+shape = SubResource("Box_12p8_4_0p2")
+
+[node name="WallSouthBody" type="StaticBody3D" parent="Shell" unique_id=1333565527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 2, -10.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallSouthBody" unique_id=744780074]
+shape = SubResource("Box_0p9_4_0p2")
+
+[node name="WallSouthBody2" type="StaticBody3D" parent="Shell" unique_id=1227850896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.572159, 2, -10.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallSouthBody2" unique_id=1163254275]
+shape = SubResource("Box_4p655683_4_0p2")
+
+[node name="WallSouthLintelBody" type="StaticBody3D" parent="Shell" unique_id=1979343459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.622158, 3.935, -10.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallSouthLintelBody" unique_id=837608422]
+shape = SubResource("Box_7p244317_0p13_0p2")
+
+[node name="WallSouthBandBody" type="StaticBody3D" parent="Shell" unique_id=1666471824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 4.6, -10.9)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Shell/WallSouthBandBody" unique_id=1063864093]
+shape = SubResource("Box_12p8_1p2_0p2")
+
+[node name="Yard" type="Node3D" parent="." unique_id=423946139]
+
+[node name="GatePost2" parent="Yard" unique_id=1407729534 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1.2, 0, 0, 0, 1, 0.25, 0, -0.3)
+
+[node name="GateLeaf" parent="Yard" unique_id=257197671 instance=ExtResource("12")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.31097126, 0.099999525, -9.098739)
+
+[node name="GateLeaf2" parent="Yard" unique_id=353544328 instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.1, -0.75)
+
+[node name="FenceShowroom" parent="Yard" unique_id=1199367390 instance=ExtResource("13")]
+transform = Transform3D(0.833898, 0, 0, 0, 1, 0, 0, 0, 1, 3.01, 0, -0.2)
+
+[node name="FenceShowroom2" parent="Yard" unique_id=997911924 instance=ExtResource("13")]
+transform = Transform3D(0.833898, 0, 0, 0, 1, 0, 0, 0, 1, 5.47, 0, -0.2)
+
+[node name="FenceShowroom3" parent="Yard" unique_id=454253418 instance=ExtResource("13")]
+transform = Transform3D(0.833898, 0, 0, 0, 1, 0, 0, 0, 1, 7.93, 0, -0.2)
+
+[node name="FenceShowroom4" parent="Yard" unique_id=1725947775 instance=ExtResource("13")]
+transform = Transform3D(0.833898, 0, 0, 0, 1, 0, 0, 0, 1, 10.39, 0, -0.2)
+
+[node name="FenceShowroom5" parent="Yard" unique_id=834559255 instance=ExtResource("13")]
+transform = Transform3D(0.833898, 0, 0, 0, 1, 0, 0, 0, 1, 12.85, 0, -0.2)
+
+[node name="Bollard" type="StaticBody3D" parent="Yard" unique_id=426384298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.594317, 0, -10.45)
+collision_mask = 0
+
+[node name="Model" parent="Yard/Bollard" unique_id=2104182513 instance=ExtResource("14")]
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/Bollard" unique_id=1150040257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0)
+shape = SubResource("Cyl_0p1_1p08")
+
+[node name="YardLamp" parent="Yard" unique_id=1005590324 instance=ExtResource("15")]
+transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 1, 0, -10.05)
+
+[node name="WreckStack" type="StaticBody3D" parent="Yard" unique_id=184196939]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 33.4, 0, 0)
+collision_mask = 0
+
+[node name="VanCrushed" parent="Yard/WreckStack" unique_id=1534982632 instance=ExtResource("16")]
+transform = Transform3D(0, 0, 1, 0, 0.45, 0, -1, 0, 0, 5, -0.18, -21.9)
+
+[node name="CollisionShape3D" parent="Yard/WreckStack/VanCrushed/USPSVan/Col_Chassis" parent_id_path=PackedInt32Array(1534982632, 757691665) index="0" unique_id=1899311588]
+disabled = true
+
+[node name="Wheel_BL" parent="Yard/WreckStack/VanCrushed/USPSVan" parent_id_path=PackedInt32Array(1534982632, 1008224984) index="5" unique_id=617776967]
+visible = false
+
+[node name="Wheel_BR" parent="Yard/WreckStack/VanCrushed/USPSVan" parent_id_path=PackedInt32Array(1534982632, 1008224984) index="6" unique_id=188683385]
+visible = false
+
+[node name="Wheel_FL" parent="Yard/WreckStack/VanCrushed/USPSVan" parent_id_path=PackedInt32Array(1534982632, 1008224984) index="7" unique_id=361590281]
+visible = false
+
+[node name="Wheel_FR" parent="Yard/WreckStack/VanCrushed/USPSVan" parent_id_path=PackedInt32Array(1534982632, 1008224984) index="8" unique_id=320136699]
+visible = false
+
+[node name="HatchCrushed" parent="Yard/WreckStack" unique_id=1857400421 instance=ExtResource("17")]
+transform = Transform3D(0.173648, 0, 0.984808, 0, 0.5, 0, -0.984808, 0, 0.173648, 3.614, 0.815, -21.915)
+
+[node name="CollisionShape3D" parent="Yard/WreckStack/HatchCrushed/Hatchback/Col_Chassis" parent_id_path=PackedInt32Array(1857400421, 658726715) index="0" unique_id=123722414]
+disabled = true
+
+[node name="Wheel_BL" parent="Yard/WreckStack/HatchCrushed/Hatchback" parent_id_path=PackedInt32Array(1857400421, 1267280986) index="4" unique_id=935305190]
+visible = false
+
+[node name="Wheel_BR" parent="Yard/WreckStack/HatchCrushed/Hatchback" parent_id_path=PackedInt32Array(1857400421, 1267280986) index="5" unique_id=1039136935]
+visible = false
+
+[node name="Wheel_FR" parent="Yard/WreckStack/HatchCrushed/Hatchback" parent_id_path=PackedInt32Array(1857400421, 1267280986) index="7" unique_id=835811419]
+visible = false
+
+[node name="SedanCrushed" parent="Yard/WreckStack" unique_id=1166600997 instance=ExtResource("18")]
+transform = Transform3D(-0.104528, 0, 0.994522, 0, 0.45, 0, -0.994522, 0, -0.104528, 5.77, 1.5875, -21.86)
+
+[node name="CollisionShape3D" parent="Yard/WreckStack/SedanCrushed/Sedan/Col_Chassis" parent_id_path=PackedInt32Array(1166600997, 769582753) index="0" unique_id=192666481]
+disabled = true
+
+[node name="DoorFR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="2" unique_id=671560633]
+visible = false
+
+[node name="FrontLip_Canards" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="3" unique_id=1538036658]
+visible = false
+
+[node name="FrontLip_Chin" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="4" unique_id=942780091]
+visible = false
+
+[node name="FrontLip_Splitter" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="5" unique_id=1033391336]
+visible = false
+
+[node name="FrontLip_ThreePiece" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="6" unique_id=128143358]
+visible = false
+
+[node name="RearLip_Diffuser" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="7" unique_id=1419875851]
+visible = false
+
+[node name="RearLip_QuadExhaust" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="8" unique_id=2043965238]
+visible = false
+
+[node name="RearLip_Spats" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="9" unique_id=1410509290]
+visible = false
+
+[node name="RearLip_TwinExhaust" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="10" unique_id=1083848199]
+visible = false
+
+[node name="RearLip_Valance" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="11" unique_id=486405222]
+visible = false
+
+[node name="SideSkirt_Flat" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="12" unique_id=1454652784]
+visible = false
+
+[node name="SideSkirt_RunningBoard" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="13" unique_id=1295292571]
+visible = false
+
+[node name="SideSkirt_Splitter" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="14" unique_id=1030243333]
+visible = false
+
+[node name="SideSkirt_Vented" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="15" unique_id=682098176]
+visible = false
+
+[node name="SideSkirt_Wide" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="16" unique_id=83126567]
+visible = false
+
+[node name="Spoiler_Louvers" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="17" unique_id=757598390]
+visible = false
+
+[node name="Spoiler_Roof" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="18" unique_id=599606445]
+visible = false
+
+[node name="Spoiler_Ducktail" parent="Yard/WreckStack/SedanCrushed/Sedan/Trunk" parent_id_path=PackedInt32Array(1166600997, 359392449) index="0" unique_id=255894154]
+visible = false
+
+[node name="Spoiler_GTWing" parent="Yard/WreckStack/SedanCrushed/Sedan/Trunk" parent_id_path=PackedInt32Array(1166600997, 359392449) index="1" unique_id=2145044768]
+visible = false
+
+[node name="Spoiler_Lip" parent="Yard/WreckStack/SedanCrushed/Sedan/Trunk" parent_id_path=PackedInt32Array(1166600997, 359392449) index="2" unique_id=1996532564]
+visible = false
+
+[node name="Spoiler_TallWing" parent="Yard/WreckStack/SedanCrushed/Sedan/Trunk" parent_id_path=PackedInt32Array(1166600997, 359392449) index="3" unique_id=1260045193]
+visible = false
+
+[node name="Spoiler_Whaletail" parent="Yard/WreckStack/SedanCrushed/Sedan/Trunk" parent_id_path=PackedInt32Array(1166600997, 359392449) index="4" unique_id=423407980]
+visible = false
+
+[node name="Wheel_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="20" unique_id=413391283]
+visible = false
+
+[node name="Wheel_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="21" unique_id=1884163554]
+visible = false
+
+[node name="Wheel_DeepDish_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="22" unique_id=1362686872]
+visible = false
+
+[node name="Wheel_DeepDish_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="23" unique_id=1025889807]
+visible = false
+
+[node name="Wheel_DeepDish_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="24" unique_id=1445295877]
+visible = false
+
+[node name="Wheel_DeepDish_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="25" unique_id=297692728]
+visible = false
+
+[node name="Wheel_FiveSpoke_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="26" unique_id=1220324904]
+visible = false
+
+[node name="Wheel_FiveSpoke_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="27" unique_id=1469922181]
+visible = false
+
+[node name="Wheel_FiveSpoke_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="28" unique_id=1242769368]
+visible = false
+
+[node name="Wheel_FiveSpoke_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="29" unique_id=1937255794]
+visible = false
+
+[node name="Wheel_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="30" unique_id=2099464342]
+visible = false
+
+[node name="Wheel_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="31" unique_id=1398363336]
+visible = false
+
+[node name="Wheel_Sport_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="32" unique_id=1828423044]
+visible = false
+
+[node name="Wheel_Sport_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="33" unique_id=1112954248]
+visible = false
+
+[node name="Wheel_Sport_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="34" unique_id=1492440149]
+visible = false
+
+[node name="Wheel_Sport_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="35" unique_id=1991038787]
+visible = false
+
+[node name="Wheel_Steelie_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="36" unique_id=837127666]
+visible = false
+
+[node name="Wheel_Steelie_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="37" unique_id=1486904041]
+visible = false
+
+[node name="Wheel_Steelie_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="38" unique_id=940294083]
+visible = false
+
+[node name="Wheel_Steelie_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="39" unique_id=1380438216]
+visible = false
+
+[node name="Wheel_Whitewall_BL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="40" unique_id=1941649129]
+visible = false
+
+[node name="Wheel_Whitewall_BR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="41" unique_id=71224280]
+visible = false
+
+[node name="Wheel_Whitewall_FL" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="42" unique_id=1589906867]
+visible = false
+
+[node name="Wheel_Whitewall_FR" parent="Yard/WreckStack/SedanCrushed/Sedan" parent_id_path=PackedInt32Array(1166600997, 1768471744) index="43" unique_id=2089150054]
+visible = false
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/WreckStack" unique_id=457268877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.15, -21.85)
+shape = SubResource("Box_5p4_2p3_2p6")
+
+[node name="TyresA" type="StaticBody3D" parent="Yard" unique_id=1064622593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.25, 0, -1.15)
+collision_mask = 0
+
+[node name="Tyre" type="MeshInstance3D" parent="Yard/TyresA" unique_id=1281587503]
+transform = Transform3D(-0.002965, 0.611277, 0.434547, 0.749991, 0.003638, 0, -0.002108, 0.434542, -0.611285, -0.017773, 0.119475, -0.029046)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre2" type="MeshInstance3D" parent="Yard/TyresA" unique_id=595535103]
+transform = Transform3D(0.003573, 0.133173, 0.738073, 0.74973, -0.020114, 0, 0.019794, 0.737808, -0.13322, -0.006776, 0.358425, -0.011298)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre3" type="MeshInstance3D" parent="Yard/TyresA" unique_id=1141449535]
+transform = Transform3D(0.008141, -0.437245, 0.609303, 0.74987, 0.013962, 0, -0.011343, 0.609198, 0.437321, -0.025903, 0.597375, -0.021443)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre4" type="MeshInstance3D" parent="Yard/TyresA" unique_id=1248025344]
+transform = Transform3D(0.009048, -0.365711, -0.654732, 0.749771, 0.01855, 0, 0.016194, -0.654532, 0.365823, -0.025413, 0.836325, -0.017446)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/TyresA" unique_id=892966006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4779, 0)
+shape = SubResource("Cyl_0p395_0p9558")
+
+[node name="TyresB" type="StaticBody3D" parent="Yard" unique_id=1409562235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 0, -1.3)
+collision_mask = 0
+
+[node name="Tyre" type="MeshInstance3D" parent="Yard/TyresB" unique_id=1426270330]
+transform = Transform3D(0.000742, 0.685781, -0.303651, 0.75, -0.000811, 0, -0.000328, -0.303651, -0.685781, 0.036248, 0.119475, 0.015239)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre2" type="MeshInstance3D" parent="Yard/TyresB" unique_id=2144160091]
+transform = Transform3D(0.01092, 0.421552, -0.620222, 0.749748, -0.019422, 0, -0.016061, -0.620014, -0.421693, 0.019183, 0.358425, -0.003469)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre3" type="MeshInstance3D" parent="Yard/TyresB" unique_id=322344214]
+transform = Transform3D(0.003729, -0.528692, -0.53195, 0.749981, 0.005289, 0, 0.003752, -0.531937, 0.528705, 0.02383, 0.597375, -0.00861)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/TyresB" unique_id=1134062382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.358425, 0)
+shape = SubResource("Cyl_0p395_0p71685")
+
+[node name="TyresC" type="StaticBody3D" parent="Yard" unique_id=1462126469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.3, 0, -9.1)
+collision_mask = 0
+
+[node name="Tyre" type="MeshInstance3D" parent="Yard/TyresC" unique_id=336069244]
+transform = Transform3D(-0.00252, 0.607981, 0.43915, 0.749994, 0.003109, 0, -0.00182, 0.439146, -0.607986, -0.024751, 0.119475, 0.038773)
+cast_shadow = 0
+mesh = ExtResource("20")
+
+[node name="Tyre2" type="MeshInstance3D" parent="Yard/TyresC" unique_id=317893070]
+transform = Transform3D(-0.009788, 0.401964, 0.63311, 0.749778, 0.018258, 0, -0.015412, 0.632923, -0.402084, -0.035794, 0.358425, -0.039981)
+cast_shadow = 0
+mesh = ExtResource("20")
+
+[node name="Tyre3" type="MeshInstance3D" parent="Yard/TyresC" unique_id=907946405]
+transform = Transform3D(0.014511, -0.711598, -0.236469, 0.749844, 0.015291, 0, 0.004821, -0.23642, 0.711746, 0.009099, 0.597375, -0.034375)
+cast_shadow = 0
+mesh = ExtResource("20")
+
+[node name="Tyre4" type="MeshInstance3D" parent="Yard/TyresC" unique_id=363801685]
+transform = Transform3D(0.004233, -0.446327, 0.602723, 0.749966, 0.007112, 0, -0.005716, 0.602696, 0.446347, -0.019819, 0.836325, -0.012209)
+cast_shadow = 0
+mesh = ExtResource("20")
+
+[node name="Tyre5" type="MeshInstance3D" parent="Yard/TyresC" unique_id=769697759]
+transform = Transform3D(0.000768, -0.56148, 0.497232, 0.749999, 0.001027, 0, -0.000681, 0.497232, 0.56148, -0.000955, 1.075275, 0.038226)
+cast_shadow = 0
+mesh = ExtResource("20")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/TyresC" unique_id=284435919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.597375, 0)
+shape = SubResource("Cyl_0p395_1p19475")
+
+[node name="TyresD" type="StaticBody3D" parent="Yard" unique_id=409489965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 0, -9.6)
+collision_mask = 0
+
+[node name="Tyre" type="MeshInstance3D" parent="Yard/TyresD" unique_id=446686775]
+transform = Transform3D(-0.013789, -0.600488, 0.449137, 0.749802, -0.017217, 0, 0.010311, 0.449019, 0.600646, -0.012589, 0.119475, -0.018819)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre2" type="MeshInstance3D" parent="Yard/TyresD" unique_id=1581908850]
+transform = Transform3D(-0.0072, 0.746019, -0.07684, 0.749965, 0.007239, 0, 0.000742, -0.076836, -0.746053, -0.023583, 0.358425, 0.036162)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/TyresD" unique_id=1266453893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23895, 0)
+shape = SubResource("Cyl_0p395_0p4779")
+
+[node name="Barrels" type="StaticBody3D" parent="Yard" unique_id=2063113121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.9, 0, -10.2)
+collision_mask = 0
+
+[node name="Barrel" type="MeshInstance3D" parent="Yard/Barrels" unique_id=1234106386]
+transform = Transform3D(0.709632, 0, 0.12175, 0, 0.72, 0, -0.12175, 0, 0.709632, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("21")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/Barrels" unique_id=740142723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("Cyl_0p33_1")
+
+[node name="Barrel2" type="MeshInstance3D" parent="Yard/Barrels" unique_id=1953976393]
+transform = Transform3D(0.713441, 0, -0.096963, 0, 0.72, 0, 0.096963, 0, 0.713441, 0.62, 0, 0.1)
+cast_shadow = 0
+mesh = ExtResource("22")
+
+[node name="Shape2" type="CollisionShape3D" parent="Yard/Barrels" unique_id=295443665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.5, 0.1)
+shape = SubResource("Cyl_0p33_1")
+
+[node name="Barrel3" type="MeshInstance3D" parent="Yard/Barrels" unique_id=660740612]
+transform = Transform3D(-0.23879, 0, -0.679249, 0, 0.72, 0, 0.679249, 0, -0.23879, -0.6, 0, 0.12)
+cast_shadow = 0
+mesh = ExtResource("21")
+
+[node name="Shape3" type="CollisionShape3D" parent="Yard/Barrels" unique_id=1213248780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.5, 0.12)
+shape = SubResource("Cyl_0p33_1")
+
+[node name="BarrelDown" type="StaticBody3D" parent="Yard" unique_id=887481803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.3, 0, -2)
+collision_mask = 0
+
+[node name="Barrel" type="MeshInstance3D" parent="Yard/BarrelDown" unique_id=2050470378]
+transform = Transform3D(0.246255, 0.676579, 0, 0, 0, -0.72, -0.676579, 0.246255, 0, 0, 0.32, 0)
+mesh = ExtResource("21")
+
+[node name="Shape" type="CollisionShape3D" parent="Yard/BarrelDown" unique_id=458720035]
+transform = Transform3D(0.34202, 0, 0.939693, 0, 1, 0, -0.939693, 0, 0.34202, 0, 0.33, 0)
+shape = SubResource("Box_0p66_0p66_1")
+
+[node name="OilStain" parent="Yard" unique_id=1757724043 instance=ExtResource("23")]
+transform = Transform3D(-0.7, 0, 0, 0, 1, 0, 0, 0, -0.7, 4, 0.006, -6)
+
+[node name="OilStain2" parent="Yard" unique_id=1243733458 instance=ExtResource("23")]
+transform = Transform3D(0, 0, 0.5, 0, 1, 0, -0.5, 0, 0, 6.3, 0.006, -2.4)
+
+[node name="OilStain3" parent="Yard" unique_id=1466748638 instance=ExtResource("23")]
+transform = Transform3D(-0.55, 0, 0, 0, 1, 0, 0, 0, -0.55, 3.2, 0.006, -9.6)
+
+[node name="HatchDoors" parent="Yard" unique_id=578978337 instance=ExtResource("17")]
+
+[node name="Hatchback" parent="Yard/HatchDoors" index="0" unique_id=1267280986]
+mesh = null
+
+[node name="CollisionShape3D" parent="Yard/HatchDoors/Hatchback/Col_Chassis" parent_id_path=PackedInt32Array(578978337, 658726715) index="0" unique_id=123722414]
+disabled = true
+
+[node name="Door_FL" parent="Yard/HatchDoors/Hatchback" index="1" unique_id=742768834]
+transform = Transform3D(0, 0.709929, 0, -0.70302, 0, -0.098803, -0.098803, 0, 0.70302, 9.515568, -0.238968, -0.815006)
+
+[node name="Door_FR" parent="Yard/HatchDoors/Hatchback" index="2" unique_id=1715744491]
+transform = Transform3D(0, -0.709929, 0, 0.70302, 0, -0.098803, 0.098803, 0, 0.70302, 7.084432, -0.418968, -0.815006)
+
+[node name="Trunk" parent="Yard/HatchDoors/Hatchback" index="3" unique_id=1394301260]
+visible = false
+
+[node name="Wheel_BL" parent="Yard/HatchDoors/Hatchback" index="4" unique_id=935305190]
+visible = false
+
+[node name="Wheel_BR" parent="Yard/HatchDoors/Hatchback" index="5" unique_id=1039136935]
+visible = false
+
+[node name="Wheel_FL" parent="Yard/HatchDoors/Hatchback" index="6" unique_id=378122454]
+visible = false
+
+[node name="Wheel_FR" parent="Yard/HatchDoors/Hatchback" index="7" unique_id=835811419]
+visible = false
+
+[node name="Furniture" type="Node3D" parent="." unique_id=947876999]
+
+[node name="LightBay" type="OmniLight3D" parent="Furniture" unique_id=1604135015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.622158, 3.55, -14)
+light_color = Color(1, 0.93, 0.8, 1)
+light_energy = 1.15
+light_specular = 0.2
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 7.5
+omni_attenuation = 1.2
+
+[node name="LightBayBack" type="OmniLight3D" parent="Furniture" unique_id=802331323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9, 3.55, -20.2)
+light_color = Color(1, 0.93, 0.8, 1)
+light_specular = 0.2
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 6.0
+omni_attenuation = 1.2
+
+[node name="LightBench" type="OmniLight3D" parent="Furniture" unique_id=292118625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.4, 3.55, -14.6)
+light_color = Color(1, 0.88, 0.72, 1)
+light_energy = 0.95
+light_specular = 0.2
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 6.0
+omni_attenuation = 1.2
+
+[node name="LightBooth" type="OmniLight3D" parent="Furniture" unique_id=699281731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 3.55, -20.1)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.3
+light_specular = 0.2
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 5.5
+omni_attenuation = 1.2
+
+[node name="Decor" type="Node3D" parent="." unique_id=1497871144]
+
+[node name="SedanOnStands" parent="Decor" unique_id=529320600 instance=ExtResource("18")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.75, 0.15, -21.35)
+
+[node name="DoorFL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="1" unique_id=1131358691]
+visible = false
+
+[node name="DoorFR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="2" unique_id=671560633]
+visible = false
+
+[node name="FrontLip_Canards" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="3" unique_id=1538036658]
+visible = false
+
+[node name="FrontLip_Chin" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="4" unique_id=942780091]
+visible = false
+
+[node name="FrontLip_Splitter" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="5" unique_id=1033391336]
+visible = false
+
+[node name="FrontLip_ThreePiece" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="6" unique_id=128143358]
+visible = false
+
+[node name="RearLip_Diffuser" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="7" unique_id=1419875851]
+visible = false
+
+[node name="RearLip_QuadExhaust" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="8" unique_id=2043965238]
+visible = false
+
+[node name="RearLip_Spats" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="9" unique_id=1410509290]
+visible = false
+
+[node name="RearLip_TwinExhaust" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="10" unique_id=1083848199]
+visible = false
+
+[node name="RearLip_Valance" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="11" unique_id=486405222]
+visible = false
+
+[node name="SideSkirt_Flat" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="12" unique_id=1454652784]
+visible = false
+
+[node name="SideSkirt_RunningBoard" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="13" unique_id=1295292571]
+visible = false
+
+[node name="SideSkirt_Splitter" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="14" unique_id=1030243333]
+visible = false
+
+[node name="SideSkirt_Vented" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="15" unique_id=682098176]
+visible = false
+
+[node name="SideSkirt_Wide" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="16" unique_id=83126567]
+visible = false
+
+[node name="Spoiler_Louvers" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="17" unique_id=757598390]
+visible = false
+
+[node name="Spoiler_Roof" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="18" unique_id=599606445]
+visible = false
+
+[node name="Trunk" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="19" unique_id=359392449]
+transform = Transform3D(0.704853, 0, 0, 0, 0.404287, -0.577382, 0, 0.577382, 0.404287, 0, -0.133886, -1.040454)
+
+[node name="Spoiler_Ducktail" parent="Decor/SedanOnStands/Sedan/Trunk" index="0" unique_id=255894154]
+visible = false
+
+[node name="Spoiler_GTWing" parent="Decor/SedanOnStands/Sedan/Trunk" index="1" unique_id=2145044768]
+visible = false
+
+[node name="Spoiler_Lip" parent="Decor/SedanOnStands/Sedan/Trunk" index="2" unique_id=1996532564]
+visible = false
+
+[node name="Spoiler_TallWing" parent="Decor/SedanOnStands/Sedan/Trunk" index="3" unique_id=1260045193]
+visible = false
+
+[node name="Spoiler_Whaletail" parent="Decor/SedanOnStands/Sedan/Trunk" index="4" unique_id=423407980]
+visible = false
+
+[node name="Wheel_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="20" unique_id=413391283]
+visible = false
+
+[node name="Wheel_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="21" unique_id=1884163554]
+visible = false
+
+[node name="Wheel_DeepDish_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="22" unique_id=1362686872]
+visible = false
+
+[node name="Wheel_DeepDish_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="23" unique_id=1025889807]
+visible = false
+
+[node name="Wheel_DeepDish_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="24" unique_id=1445295877]
+visible = false
+
+[node name="Wheel_DeepDish_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="25" unique_id=297692728]
+visible = false
+
+[node name="Wheel_FiveSpoke_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="26" unique_id=1220324904]
+visible = false
+
+[node name="Wheel_FiveSpoke_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="27" unique_id=1469922181]
+visible = false
+
+[node name="Wheel_FiveSpoke_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="28" unique_id=1242769368]
+visible = false
+
+[node name="Wheel_FiveSpoke_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="29" unique_id=1937255794]
+visible = false
+
+[node name="Wheel_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="30" unique_id=2099464342]
+visible = false
+
+[node name="Wheel_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="31" unique_id=1398363336]
+visible = false
+
+[node name="Wheel_Sport_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="32" unique_id=1828423044]
+visible = false
+
+[node name="Wheel_Sport_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="33" unique_id=1112954248]
+visible = false
+
+[node name="Wheel_Sport_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="34" unique_id=1492440149]
+visible = false
+
+[node name="Wheel_Sport_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="35" unique_id=1991038787]
+visible = false
+
+[node name="Wheel_Steelie_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="36" unique_id=837127666]
+visible = false
+
+[node name="Wheel_Steelie_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="37" unique_id=1486904041]
+visible = false
+
+[node name="Wheel_Steelie_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="38" unique_id=940294083]
+visible = false
+
+[node name="Wheel_Steelie_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="39" unique_id=1380438216]
+visible = false
+
+[node name="Wheel_Whitewall_BL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="40" unique_id=1941649129]
+visible = false
+
+[node name="Wheel_Whitewall_BR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="41" unique_id=71224280]
+visible = false
+
+[node name="Wheel_Whitewall_FL" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="42" unique_id=1589906867]
+visible = false
+
+[node name="Wheel_Whitewall_FR" parent="Decor/SedanOnStands/Sedan" parent_id_path=PackedInt32Array(529320600, 1768471744) index="43" unique_id=2089150054]
+visible = false
+
+[node name="JackStand" type="Node3D" parent="Decor" unique_id=528035152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 0.05, -22.07)
+
+[node name="Base" type="MeshInstance3D" parent="Decor/JackStand" unique_id=1126567496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+mesh = SubResource("stand_base")
+
+[node name="Pole" type="MeshInstance3D" parent="Decor/JackStand" unique_id=2009136607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("stand_pole")
+
+[node name="Saddle" type="MeshInstance3D" parent="Decor/JackStand" unique_id=483372479]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.37, 0)
+mesh = SubResource("stand_saddle")
+
+[node name="JackStand2" type="Node3D" parent="Decor" unique_id=1031846998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 0.05, -20.63)
+
+[node name="Base" type="MeshInstance3D" parent="Decor/JackStand2" unique_id=1794655439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+mesh = SubResource("stand_base")
+
+[node name="Pole" type="MeshInstance3D" parent="Decor/JackStand2" unique_id=1465460770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("stand_pole")
+
+[node name="Saddle" type="MeshInstance3D" parent="Decor/JackStand2" unique_id=814075260]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.37, 0)
+mesh = SubResource("stand_saddle")
+
+[node name="JackStand3" type="Node3D" parent="Decor" unique_id=286293889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.05, -22.07)
+
+[node name="Base" type="MeshInstance3D" parent="Decor/JackStand3" unique_id=1819755504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+mesh = SubResource("stand_base")
+
+[node name="Pole" type="MeshInstance3D" parent="Decor/JackStand3" unique_id=2131874605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("stand_pole")
+
+[node name="Saddle" type="MeshInstance3D" parent="Decor/JackStand3" unique_id=1650106813]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.37, 0)
+mesh = SubResource("stand_saddle")
+
+[node name="JackStand4" type="Node3D" parent="Decor" unique_id=950056703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.05, -20.63)
+
+[node name="Base" type="MeshInstance3D" parent="Decor/JackStand4" unique_id=1094629687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+mesh = SubResource("stand_base")
+
+[node name="Pole" type="MeshInstance3D" parent="Decor/JackStand4" unique_id=961971623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("stand_pole")
+
+[node name="Saddle" type="MeshInstance3D" parent="Decor/JackStand4" unique_id=1696337779]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.37, 0)
+mesh = SubResource("stand_saddle")
+
+[node name="SedanWheels" type="Node3D" parent="Decor" unique_id=616554406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0, -18.4)
+
+[node name="Tyre" type="MeshInstance3D" parent="Decor/SedanWheels" unique_id=230791458]
+transform = Transform3D(-0.001442, -0.061793, -0.717342, 0.719804, -0.016797, 0, -0.016735, -0.717147, 0.06181, -0.013921, 0.114696, 0.003548)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre2" type="MeshInstance3D" parent="Decor/SedanWheels" unique_id=2041962532]
+transform = Transform3D(-0.003538, -0.607947, -0.38573, 0.719988, -0.00419, 0, -0.002244, -0.385724, 0.607957, -0.011697, 0.344088, -0.003347)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="Tyre3" type="MeshInstance3D" parent="Decor/SedanWheels" unique_id=426066157]
+transform = Transform3D(-0.018455, 0.715773, -0.075684, 0.719761, 0.018558, 0, 0.001951, -0.075659, -0.716011, 0.026171, 0.57348, 0.030254)
+cast_shadow = 0
+mesh = ExtResource("19")
+
+[node name="WheelLeaning" type="MeshInstance3D" parent="Decor" unique_id=1224221836]
+transform = Transform3D(0.704266, -0.149696, 0, 0.149696, 0.704266, 0, 0, 0, 0.72, 0.43, 0.41, -19.5)
+mesh = ExtResource("19")
+
+[node name="Barrel" type="MeshInstance3D" parent="Decor" unique_id=1974335755]
+transform = Transform3D(-0.71842, 0, -0.047679, 0, 0.72, 0, 0.047679, 0, -0.71842, 7.4, 0.05, -22.3)
+mesh = ExtResource("21")
+
+[node name="Barrel2" type="MeshInstance3D" parent="Decor" unique_id=493221198]
+transform = Transform3D(-0.669647, 0, 0.264524, 0, 0.72, 0, -0.264524, 0, -0.669647, 6.75, 0.05, -22.35)
+mesh = ExtResource("22")
+
+[node name="PartsPile" type="Node3D" parent="Decor" unique_id=1406861147]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.25, 0.05, -16.2)
+
+[node name="Pallet" parent="Decor/PartsPile" unique_id=108444936 instance=ExtResource("24")]
+
+[node name="Pallet2" parent="Decor/PartsPile" unique_id=1766530986 instance=ExtResource("24")]
+transform = Transform3D(0.992546, 0, 0.121869, 0, 1, 0, -0.121869, 0, 0.992546, 0.1, 0.174, -0.05)
+
+[node name="Spoiler" type="MeshInstance3D" parent="Decor/PartsPile" unique_id=1816205475]
+transform = Transform3D(0.984843, -0.103511, 0.139173, 0.104528, 0.994522, 0, -0.138411, 0.014548, 0.990268, 0, 0.6, 0.1)
+mesh = ExtResource("25")
+
+[node name="Lip" type="MeshInstance3D" parent="Decor/PartsPile" unique_id=421698387]
+transform = Transform3D(0.996195, 0.085832, -0.015134, 0, 0.173648, 0.984808, 0.087156, -0.98106, 0.172987, 0.05, 0.42, -0.45)
+mesh = ExtResource("26")
+
+[node name="Rim" type="MeshInstance3D" parent="Decor/PartsPile" unique_id=470111759]
+transform = Transform3D(0, -0.657785, 0.239414, 0.7, 0, 0, 0, 0.239414, 0.657785, -0.4, 0.52, 0.35)
+mesh = ExtResource("27")
+
+[node name="Rim2" type="MeshInstance3D" parent="Decor/PartsPile" unique_id=403995576]
+transform = Transform3D(0, -0.606218, -0.35, 0.7, 0, 0, 0, -0.35, 0.606218, 0.35, 0.52, 0.4)
+mesh = ExtResource("28")
+
+[node name="Scrap" parent="Decor/PartsPile" unique_id=800041330 instance=ExtResource("29")]
+transform = Transform3D(0, 0.9377, -0.347447, 1, 0, 0, 0, -0.347447, -0.9377, -0.026507, 0.43, 0.225193)
+
+[node name="Scrap2" parent="Decor/PartsPile" unique_id=1767499797 instance=ExtResource("29")]
+transform = Transform3D(0, 0.993952, 0.109815, 1, 0, 0, 0, 0.109815, -0.993952, 0.182331, 0.43, 0.030726)
+
+[node name="Scrap3" parent="Decor/PartsPile" unique_id=694674888 instance=ExtResource("29")]
+transform = Transform3D(0, -0.00946, 0.999955, 1, 0, 0, 0, 0.999955, 0.00946, -0.393891, 0.43, 0.060296)
+
+[node name="Scrap4" parent="Decor/PartsPile" unique_id=159841249 instance=ExtResource("29")]
+transform = Transform3D(0, 0.955192, 0.295986, 1, 0, 0, 0, 0.295986, -0.955192, -0.457801, 0.43, -0.402255)
+
+[node name="SheetMetal" parent="Decor/PartsPile" unique_id=1732072835 instance=ExtResource("30")]
+transform = Transform3D(1.385641, 0.8, 0, 0, 0, -1.6, -0.8, 1.385641, 0, -0.3, 0.37, -0.3)
+
+[node name="BreakerBox" parent="Decor" unique_id=2019876316 instance=ExtResource("31")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 1.7, -14.9)
+
+[node name="WallClock" parent="Decor" unique_id=2059553143 instance=ExtResource("32")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.75, 3, -22.78)
+
+[node name="OilStain" parent="Decor" unique_id=1051868677 instance=ExtResource("23")]
+transform = Transform3D(0.6, 0, 0, 0, 1, 0, 0, 0, 0.6, 4.022158, 0.045, -13.6)
+
+[node name="OilStain2" parent="Decor" unique_id=1415393612 instance=ExtResource("23")]
+transform = Transform3D(0, 0, 0.6, 0, 1, 0, -0.6, 0, 0, 5.422158, 0.045, -16.2)
+
+[node name="Shelves" parent="Decor" unique_id=1185667075 instance=ExtResource("33")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 10.75, 0.05, -11.45)
+
+[node name="ShelfBox" parent="Decor" unique_id=1587628502 instance=ExtResource("34")]
+transform = Transform3D(0.99998, 0, 0.006368, 0, 1, 0, -0.006368, 0, 0.99998, 9.75, 1, -11.45)
+
+[node name="ShelfBox2" parent="Decor" unique_id=1245221748 instance=ExtResource("35")]
+transform = Transform3D(0.999689, 0, -0.024949, 0, 1, 0, 0.024949, 0, 0.999689, 10.45, 1, -11.45)
+
+[node name="ShelfBox3" parent="Decor" unique_id=631836783 instance=ExtResource("35")]
+transform = Transform3D(0.999992, 0, 0.004059, 0, 1, 0, -0.004059, 0, 0.999992, 11.15, 1, -11.45)
+
+[node name="ShelfBox4" parent="Decor" unique_id=1981145518 instance=ExtResource("34")]
+transform = Transform3D(0.999926, 0, 0.012152, 0, 1, 0, -0.012152, 0, 0.999926, 11.85, 1, -11.45)
+
+[node name="ShelfTyre" type="MeshInstance3D" parent="Decor" unique_id=2123317398]
+transform = Transform3D(0, 0, 0.7, 0, 0.7, 0, -0.7, 0, 0, 9.95, 2.03, -11.45)
+mesh = ExtResource("19")
+
+[node name="ShelfTyre2" type="MeshInstance3D" parent="Decor" unique_id=2092455311]
+transform = Transform3D(0, 0, 0.7, 0, 0.7, 0, -0.7, 0, 0, 11.45, 2.03, -11.45)
+mesh = ExtResource("19")
+
+[node name="HoistLeg" parent="Decor" unique_id=657470197 instance=ExtResource("7")]
+transform = Transform3D(0, 0, 0.63068, 0.63068, 0, 0, 0, 0.525, 0, 8.19364, 1.30636, -15.1)
+
+[node name="HoistLeg2" parent="Decor" unique_id=2081664002 instance=ExtResource("7")]
+transform = Transform3D(0, 0, 0.63068, 0.63068, 0, 0, 0, 0.525, 0, 9.19364, 1.30636, -15.1)
+
+[node name="HoistFoot" parent="Decor" unique_id=1301546737 instance=ExtResource("7")]
+transform = Transform3D(0, 0.28, 0, -0.63068, 0, 0, 0, 0, 0.63068, 9.34, -1.10636, -16.30636)
+
+[node name="HoistMast" parent="Decor" unique_id=2017176625 instance=ExtResource("7")]
+transform = Transform3D(0.860018, 0, 0, 0, 0.6, 0, 0, 0, 0.860018, 11.545036, 0.05, -16.745035)
+
+[node name="HoistBoom" parent="Decor" unique_id=2125650537 instance=ExtResource("7")]
+transform = Transform3D(0, 0, 0.745349, 0.74036, -0.0625, 0, 0.086088, 0.5375, 0, 8.474302, 3.766156, -15.085331)
+
+[node name="HoistBrace" parent="Decor" unique_id=535055551 instance=ExtResource("7")]
+transform = Transform3D(0.458676, 0, 0, 0, 0.3125, -0.268007, 0, 0.225, 0.372231, 10.777353, 1.212641, -15.762002)
+
+[node name="ChainLink" type="MeshInstance3D" parent="Decor" unique_id=1903885800]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 9.9, 2.02, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink2" type="MeshInstance3D" parent="Decor" unique_id=1061059550]
+transform = Transform3D(0, 0, 1, 1, 0, 0, 0, 1, 0, 9.9, 1.945, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink3" type="MeshInstance3D" parent="Decor" unique_id=394493962]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 9.9, 1.87, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink4" type="MeshInstance3D" parent="Decor" unique_id=994721264]
+transform = Transform3D(0, 0, 1, 1, 0, 0, 0, 1, 0, 9.9, 1.795, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink5" type="MeshInstance3D" parent="Decor" unique_id=361181160]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 9.9, 1.72, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink6" type="MeshInstance3D" parent="Decor" unique_id=942596082]
+transform = Transform3D(0, 0, 1, 1, 0, 0, 0, 1, 0, 9.9, 1.645, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink7" type="MeshInstance3D" parent="Decor" unique_id=1049441369]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 9.9, 1.57, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink8" type="MeshInstance3D" parent="Decor" unique_id=778561450]
+transform = Transform3D(0, 0, 1, 1, 0, 0, 0, 1, 0, 9.9, 1.495, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="ChainLink9" type="MeshInstance3D" parent="Decor" unique_id=255791554]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 9.9, 1.42, -13.1)
+mesh = SubResource("chain_link")
+
+[node name="Hook" type="MeshInstance3D" parent="Decor" unique_id=1541295357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.9, 1.295, -13.1)
+mesh = SubResource("hook")
+
+[node name="Engine" parent="Decor" unique_id=616767804 instance=ExtResource("36")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 9.9, 0.44, -13.1)
+
+[node name="EngineDrip" parent="Decor" unique_id=1019850307 instance=ExtResource("23")]
+transform = Transform3D(0.35, 0, 0, 0, 1, 0, 0, 0, 0.35, 9.9, 0.045, -13.1)
+
+[node name="Workbench" parent="Decor" unique_id=257025654 instance=ExtResource("37")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12.25, 0.05, -15.7)
+
+[node name="Screwdriver" parent="Decor" unique_id=556747863 instance=ExtResource("38")]
+transform = Transform3D(0.866025, 0, 0.5, 0, 1, 0, -0.5, 0, 0.866025, 12.35, 0.96, -16.4)
+
+[node name="Awl" parent="Decor" unique_id=1537680486 instance=ExtResource("39")]
+transform = Transform3D(0.5, 0, -0.866025, 0, 1, 0, 0.866025, 0, 0.5, 12.2, 0.96, -16.2)
+
+[node name="Gear" parent="Decor" unique_id=750215254 instance=ExtResource("40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.4, 0.975, -15.55)
+
+[node name="ScrewBag" parent="Decor" unique_id=1783489783 instance=ExtResource("41")]
+transform = Transform3D(0.939693, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.939693, 12.15, 1, -15.15)
+
+[node name="Battery" parent="Decor" unique_id=362744370 instance=ExtResource("42")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 12.4, 1.03, -14.85)
+
+[node name="ControlPanel" parent="Decor" unique_id=2026349599 instance=ExtResource("43")]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, 12.15, 1.1, -16.65)
+
+[node name="Cord" parent="Decor" unique_id=1768450041 instance=ExtResource("44")]
+transform = Transform3D(0.34202, 0, 0.939693, 0, 1, 0, -0.939693, 0, 0.34202, 12.5, 0.97, -15.9)
+
+[node name="Radio" parent="Decor" unique_id=431671596 instance=ExtResource("45")]
+transform = Transform3D(-0.34202, 0, 0.939693, 0, 1, 0, -0.939693, 0, -0.34202, 12, 0.94, -15)
+
+[node name="WallShelf" parent="Decor" unique_id=2117570882 instance=ExtResource("46")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 12.8, 1.75, -15.7)
+
+[node name="WallShelf2" parent="Decor" unique_id=1637855735 instance=ExtResource("46")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 12.8, 2.3, -15.7)
+
+[node name="ShelfItem" parent="Decor" unique_id=1995869073 instance=ExtResource("34")]
+transform = Transform3D(0.93092, 0, -0.365222, 0, 1, 0, 0.365222, 0, 0.93092, 12.62, 1.77, -16.45)
+
+[node name="ShelfItem2" parent="Decor" unique_id=571561266 instance=ExtResource("47")]
+transform = Transform3D(0.882516, 0, 0.470283, 0, 1, 0, -0.470283, 0, 0.882516, 12.62, 1.77, -15.95)
+
+[node name="ShelfItem3" parent="Decor" unique_id=1146384557 instance=ExtResource("48")]
+transform = Transform3D(0.994329, 0, -0.106344, 0, 1, 0, 0.106344, 0, 0.994329, 12.62, 2.32, -15.3)
+
+[node name="ShelfItem4" parent="Decor" unique_id=1887661322 instance=ExtResource("47")]
+transform = Transform3D(0.87128, 0, 0.490786, 0, 1, 0, -0.490786, 0, 0.87128, 12.62, 2.32, -14.9)
+
+[node name="DrillPress" parent="Decor" unique_id=580418229 instance=ExtResource("49")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12.25, 0.05, -13.95)
+
+[node name="Rack" parent="Decor" unique_id=446745720 instance=ExtResource("50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, 0.05, -20.6)
+
+[node name="RackTyre" type="MeshInstance3D" parent="Decor" unique_id=1616818272]
+transform = Transform3D(0, 0, 0.68, 0, 0.68, 0, -0.68, 0, 0, 7.85, 0.41, -21)
+mesh = ExtResource("20")
+
+[node name="RackTyre2" type="MeshInstance3D" parent="Decor" unique_id=1026686034]
+transform = Transform3D(0, 0, 0.68, 0, 0.68, 0, -0.68, 0, 0, 7.85, 0.41, -20.2)
+mesh = ExtResource("19")
+
+[node name="RackTyre3" type="MeshInstance3D" parent="Decor" unique_id=1207253437]
+transform = Transform3D(0, 0, 0.68, 0, 0.68, 0, -0.68, 0, 0, 7.85, 1.26, -21)
+mesh = ExtResource("19")
+
+[node name="RackTyre4" type="MeshInstance3D" parent="Decor" unique_id=967174835]
+transform = Transform3D(0, 0, 0.68, 0, 0.68, 0, -0.68, 0, 0, 7.85, 2.08, -20.2)
+mesh = ExtResource("19")
+
+[node name="Ladder" parent="Decor" unique_id=828246374 instance=ExtResource("51")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8.05, 0.05, -18.4)
+
+[node name="PrimerCar" parent="Decor" unique_id=1004684347 instance=ExtResource("52")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 0.05, -20.1)
+
+[node name="BasicCar" parent="Decor/PrimerCar" index="0" unique_id=1520359414]
+material_override = SubResource("mat_primer")
+
+[node name="FrontLip_Canards" parent="Decor/PrimerCar/BasicCar" index="3" unique_id=852278014]
+visible = false
+
+[node name="FrontLip_Chin" parent="Decor/PrimerCar/BasicCar" index="4" unique_id=1428593427]
+visible = false
+
+[node name="FrontLip_Splitter" parent="Decor/PrimerCar/BasicCar" index="5" unique_id=504551960]
+visible = false
+
+[node name="FrontLip_ThreePiece" parent="Decor/PrimerCar/BasicCar" index="6" unique_id=994747760]
+visible = false
+
+[node name="RearLip_Diffuser" parent="Decor/PrimerCar/BasicCar" index="7" unique_id=1517353475]
+visible = false
+
+[node name="RearLip_QuadExhaust" parent="Decor/PrimerCar/BasicCar" index="8" unique_id=146397389]
+visible = false
+
+[node name="RearLip_Spats" parent="Decor/PrimerCar/BasicCar" index="9" unique_id=1986086300]
+visible = false
+
+[node name="RearLip_TwinExhaust" parent="Decor/PrimerCar/BasicCar" index="10" unique_id=199150740]
+visible = false
+
+[node name="RearLip_Valance" parent="Decor/PrimerCar/BasicCar" index="11" unique_id=180820289]
+visible = false
+
+[node name="SideSkirt_Flat" parent="Decor/PrimerCar/BasicCar" index="12" unique_id=1115885119]
+visible = false
+
+[node name="SideSkirt_RunningBoard" parent="Decor/PrimerCar/BasicCar" index="13" unique_id=1151690790]
+visible = false
+
+[node name="SideSkirt_Splitter" parent="Decor/PrimerCar/BasicCar" index="14" unique_id=290824400]
+visible = false
+
+[node name="SideSkirt_Vented" parent="Decor/PrimerCar/BasicCar" index="15" unique_id=510247204]
+visible = false
+
+[node name="SideSkirt_Wide" parent="Decor/PrimerCar/BasicCar" index="16" unique_id=728611781]
+visible = false
+
+[node name="Spoiler_GTWing" parent="Decor/PrimerCar/BasicCar" index="17" unique_id=75659774]
+visible = false
+
+[node name="Spoiler_RaisedWing" parent="Decor/PrimerCar/BasicCar" index="18" unique_id=822459360]
+visible = false
+
+[node name="Spoiler_RoofWing" parent="Decor/PrimerCar/BasicCar" index="19" unique_id=42178120]
+visible = false
+
+[node name="Spoiler_Louvers" parent="Decor/PrimerCar/BasicCar/Trunk" parent_id_path=PackedInt32Array(1004684347, 1019881387) index="0" unique_id=2057770443]
+visible = false
+
+[node name="Spoiler_RoofLip" parent="Decor/PrimerCar/BasicCar/Trunk" parent_id_path=PackedInt32Array(1004684347, 1019881387) index="1" unique_id=189909881]
+visible = false
+
+[node name="Wheel_DeepDish_BL" parent="Decor/PrimerCar/BasicCar" index="23" unique_id=891172074]
+visible = false
+
+[node name="Wheel_DeepDish_BR" parent="Decor/PrimerCar/BasicCar" index="24" unique_id=454635542]
+visible = false
+
+[node name="Wheel_DeepDish_FL" parent="Decor/PrimerCar/BasicCar" index="25" unique_id=338156271]
+visible = false
+
+[node name="Wheel_DeepDish_FR" parent="Decor/PrimerCar/BasicCar" index="26" unique_id=1610003304]
+visible = false
+
+[node name="Wheel_FiveSpoke_BL" parent="Decor/PrimerCar/BasicCar" index="27" unique_id=673341409]
+visible = false
+
+[node name="Wheel_FiveSpoke_BR" parent="Decor/PrimerCar/BasicCar" index="28" unique_id=529369203]
+visible = false
+
+[node name="Wheel_FiveSpoke_FL" parent="Decor/PrimerCar/BasicCar" index="29" unique_id=481914727]
+visible = false
+
+[node name="Wheel_FiveSpoke_FR" parent="Decor/PrimerCar/BasicCar" index="30" unique_id=1215168456]
+visible = false
+
+[node name="Wheel_Sport_BL" parent="Decor/PrimerCar/BasicCar" index="33" unique_id=181676217]
+visible = false
+
+[node name="Wheel_Sport_BR" parent="Decor/PrimerCar/BasicCar" index="34" unique_id=586166058]
+visible = false
+
+[node name="Wheel_Sport_FL" parent="Decor/PrimerCar/BasicCar" index="35" unique_id=967068184]
+visible = false
+
+[node name="Wheel_Sport_FR" parent="Decor/PrimerCar/BasicCar" index="36" unique_id=730104488]
+visible = false
+
+[node name="Wheel_Steelie_BL" parent="Decor/PrimerCar/BasicCar" index="37" unique_id=1604627554]
+visible = false
+
+[node name="Wheel_Steelie_BR" parent="Decor/PrimerCar/BasicCar" index="38" unique_id=320883042]
+visible = false
+
+[node name="Wheel_Steelie_FL" parent="Decor/PrimerCar/BasicCar" index="39" unique_id=1212064306]
+visible = false
+
+[node name="Wheel_Steelie_FR" parent="Decor/PrimerCar/BasicCar" index="40" unique_id=935265290]
+visible = false
+
+[node name="Wheel_Whitewall_BL" parent="Decor/PrimerCar/BasicCar" index="41" unique_id=1411603622]
+visible = false
+
+[node name="Wheel_Whitewall_BR" parent="Decor/PrimerCar/BasicCar" index="42" unique_id=6529309]
+visible = false
+
+[node name="Wheel_Whitewall_FL" parent="Decor/PrimerCar/BasicCar" index="43" unique_id=193420258]
+visible = false
+
+[node name="Wheel_Whitewall_FR" parent="Decor/PrimerCar/BasicCar" index="44" unique_id=1435147639]
+visible = false
+
+[node name="PaintBucket" parent="Decor" unique_id=2131522881 instance=ExtResource("54")]
+transform = Transform3D(-0.448531, 0, -0.893767, 0, 1, 0, 0.893767, 0, -0.448531, 8.75, 0.056, -22.4)
+
+[node name="PaintBucket2" parent="Decor" unique_id=420765231 instance=ExtResource("55")]
+transform = Transform3D(-0.054066, 0, 0.998537, 0, 1, 0, -0.998537, 0, -0.054066, 9.25, 0.056, -22.5)
+
+[node name="PaintBucket3" parent="Decor" unique_id=1205487252 instance=ExtResource("54")]
+transform = Transform3D(-0.973676, 0, -0.227936, 0, 1, 0, 0.227936, 0, -0.973676, 12.4, 0.056, -17.9)
+
+[node name="Broom" parent="Decor" unique_id=1325343270 instance=ExtResource("56")]
+transform = Transform3D(0.866025, 0, 0.5, 0, 1, 0, -0.5, 0, 0.866025, 12.6, 0.056, -22.5)
+
+[node name="WetFloor" parent="Decor" unique_id=1162171278 instance=ExtResource("57")]
+transform = Transform3D(0.939693, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.939693, 9, 0.05, -16.85)
+
+[node name="CeilingLight" parent="Decor" unique_id=223537236 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.122158, 3.94, -14)
+
+[node name="CeilingLight2" parent="Decor" unique_id=1817101198 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6.122158, 3.94, -14)
+
+[node name="CeilingLight3" parent="Decor" unique_id=1577910214 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.9, 3.94, -20.2)
+
+[node name="CeilingLight4" parent="Decor" unique_id=493728316 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.4, 3.94, -14.6)
+
+[node name="CeilingLight5" parent="Decor" unique_id=1013361377 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.6, 3.94, -19.2)
+
+[node name="CeilingLight6" parent="Decor" unique_id=2022610352 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.6, 3.94, -21)
+
+[node name="Sign" type="Node3D" parent="." unique_id=203694312]
+
+[node name="NameSouth" type="Label3D" parent="Sign" unique_id=1688865203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 4.74, -10.87)
+visibility_range_end = 180.0
+pixel_size = 0.0058
+double_sided = false
+modulate = Color(0.96, 0.84, 0.36, 1)
+outline_modulate = Color(0.02, 0.02, 0.02, 0.9)
+text = "WATERLINE AUTO BODY"
+font = ExtResource("59")
+font_size = 130
+outline_size = 8
+
+[node name="TaglineSouth" type="Label3D" parent="Sign" unique_id=1825129598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 4.24, -10.87)
+visibility_range_end = 180.0
+pixel_size = 0.0052
+double_sided = false
+modulate = Color(0.95, 0.95, 0.92, 1)
+outline_modulate = Color(0.02, 0.02, 0.02, 0.9)
+text = "CASH FOR CARS"
+font = ExtResource("59")
+font_size = 66
+outline_size = 6
+
+[node name="MapPin" type="Marker3D" parent="." unique_id=960463131 groups=["chop_shop"]]
+editor_description = "The chop shop's map / compass pin (CompassCatalog row chop_shop, group chop_shop): the yard gate."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, -3.225)
+
+[node name="ChopShopDropoff" type="Marker3D" parent="." unique_id=255508093]
+editor_description = "Where a delivered car or van ends up: the bay behind the rolled-up door. Its -Z is the way in (a Vehicle's nose is +Z, so a car put here turns 180 deg to face the back). Nothing reads it yet (future: selling stolen cars, mission van drop-off)."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.622158, 0.05, -14.5)
+gizmo_extents = 1.5
+
+[editable path="Yard/WreckStack/VanCrushed"]
+[editable path="Yard/WreckStack/HatchCrushed"]
+[editable path="Yard/WreckStack/SedanCrushed"]
+[editable path="Yard/HatchDoors"]
+[editable path="Decor/SedanOnStands"]
+[editable path="Decor/PrimerCar"]

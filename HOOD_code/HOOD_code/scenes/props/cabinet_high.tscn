@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b4k6l2hsn47c" path="res://scripts/props/storage_furniture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dnws2b4imc8de" path="res://assets/Furniture/ApartmentFurniturePSX/props/cabinetHigh.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[node name="CabinetHigh" type="StaticBody3D" unique_id=236301809]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+refund_item_id = &"cabinet_high"
+storage_label = "Wall Cabinet"
+physical = true
+house_loot = &"kitchen"
+
+[node name="Model" parent="." unique_id=1123707625 instance=ExtResource("2")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 1.252, -0.1)
+
+[node name="Inventory" type="Node" parent="." unique_id=403060525]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=679410727]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Wall Cabinet"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="StorageLeft" type="Area3D" parent="." unique_id=241650736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.233, -0.057, 0.316)
+script = ExtResource("5")
+size = Vector3(0.43, 1.2, 0.52)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array(0.64)
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("001")
+
+[node name="StorageRight" type="Area3D" parent="." unique_id=558546774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.233, -0.057, 0.316)
+script = ExtResource("5")
+size = Vector3(0.43, 1.2, 0.52)
+open_faces = 2
+entry_margin = 0.2
+shelves = PackedFloat32Array(0.64)
+dividers = PackedFloat32Array()
+metadata/parts = PackedStringArray("002")

@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bpo328tyiy14e" path="res://scripts/props/shopping_cart.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://p76emhibr58d" path="res://assets/Furniture/GroceryStore/shopping_cart.glb" id="2"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="3"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cart"]
+size = Vector3(0.56, 0.95, 0.88)
+
+[node name="ShoppingCart" type="RigidBody3D" unique_id=975124393]
+collision_layer = 16
+collision_mask = 83
+mass = 12.0
+script = ExtResource("1")
+display_name = "Shopping Cart"
+
+[node name="Model" parent="." unique_id=5825822 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1873526614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_cart")
+
+[node name="Basket" type="Area3D" parent="." unique_id=1946868292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, 0.045)
+script = ExtResource("3")
+size = Vector3(0.48, 0.38, 0.74)
+entry_margin = 0.25
+shelves = PackedFloat32Array()
+dividers = PackedFloat32Array()
+
+[node name="Inventory" type="Node" parent="." unique_id=326017662]
+script = ExtResource("4")
+slot_count = 16
+shared = true

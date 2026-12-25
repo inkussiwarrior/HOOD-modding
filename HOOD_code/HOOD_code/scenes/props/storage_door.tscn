@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cvyxo0i7m2gka" path="res://assets/Furniture/Doors/Door_Zakaria.glb" id="2"]
+
+[node name="StorageDoor" type="Node3D" unique_id=1401651548]
+script = ExtResource("1")
+display_name = "Storage Door"
+model_path = NodePath("")
+panel_names = PackedStringArray("door_zakaria")
+whole_leaf_e = true
+
+[node name="Door_Zakaria" parent="." unique_id=890169600 instance=ExtResource("2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.545, 0, 0)

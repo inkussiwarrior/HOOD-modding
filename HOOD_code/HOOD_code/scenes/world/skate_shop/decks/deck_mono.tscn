@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://caabr525jbviv" path="res://assets/items/Skateboard/Skateboard.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/SkateShop/materials/deck_mono.tres" id="2"]
+
+[node name="Deck" unique_id=32702687 instance=ExtResource("1")]
+
+[node name="Skateboard" parent="." index="0" unique_id=1367680921]
+surface_material_override/0 = ExtResource("2")

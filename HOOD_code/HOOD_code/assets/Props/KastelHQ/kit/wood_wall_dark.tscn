@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cihi0byx142dp" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallWood.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/KastelHQ/materials/wood_panel_dark.tres" id="2"]
+
+[node name="wallWood" unique_id=1843882477 instance=ExtResource("1")]
+
+[node name="wallWood" parent="." index="0" unique_id=1655413692]
+surface_material_override/0 = ExtResource("2")

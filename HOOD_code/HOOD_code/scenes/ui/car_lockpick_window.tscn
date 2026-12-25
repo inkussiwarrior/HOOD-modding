@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://wb4h5mncurx3" path="res://scripts/ui/car_lockpick_window.gd" id="1"]
+
+[node name="CarLockpickWindow" type="Control" unique_id=1412991442]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+window_id = &"car_lockpick"
+dither_background = false

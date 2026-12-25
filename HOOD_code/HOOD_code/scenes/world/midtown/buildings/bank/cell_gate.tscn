@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/midtown/buildings/bank/cell_gate_leaf.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_leaf"]
+size = Vector3(1.2, 2.5, 0.09)
+
+[node name="CellGate" type="Node3D" unique_id=1676546617]
+editor_description = "Barred gate of a Midtown Bank vault cell: a SwingDoor whose leaf is a frame of steel bars with a lock plate, 1.2 x 2.5 m (cell_gate_leaf.res, the kit's metal post squeezed thin, written by tools/midtown_bank_builder.gd). Hinge on the origin, the leaf runs along +X. Locked, lockpick only; inside a HeistSite it only picks while that heist runs."
+script = ExtResource("1")
+display_name = "Cell Gate"
+start_locked = true
+panel_names = PackedStringArray("cellgate")
+door_handles = false
+whole_leaf_e = true
+auto_close = false
+lockpick_only = true
+
+[node name="Model" type="Node3D" parent="." unique_id=237587466]
+
+[node name="cellgate" type="StaticBody3D" parent="Model" unique_id=36473106]
+collision_mask = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="Model/cellgate" unique_id=480369354]
+mesh = ExtResource("2")
+
+[node name="Shape" type="CollisionShape3D" parent="Model/cellgate" unique_id=1128638520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.28, 0)
+shape = SubResource("BoxShape3D_leaf")

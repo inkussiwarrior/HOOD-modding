@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cvyue5fxk0vnr" path="res://scripts/props/bank_safe.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://caqy4m8a26ank" path="res://assets/Furniture/CASINO/Safe.glb" id="2"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="3"]
+[ext_resource type="Script" uid="uid://cg5xlie7p8lfw" path="res://scripts/gameplay/drill_socket.gd" id="4"]
+[ext_resource type="Script" uid="uid://14ibx5645451" path="res://scripts/props/safe_bag_hold.gd" id="5"]
+
+[sub_resource type="BoxShape3D" id="Box_back"]
+size = Vector3(0.8, 1.08, 0.09)
+
+[sub_resource type="BoxShape3D" id="Box_side"]
+size = Vector3(0.08, 1.08, 0.72)
+
+[sub_resource type="BoxShape3D" id="Box_cap"]
+size = Vector3(0.8, 0.07, 0.72)
+
+[sub_resource type="BoxShape3D" id="Box_interact"]
+size = Vector3(0.86, 1.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="Box_drill"]
+size = Vector3(0.9, 1, 0.2)
+
+[node name="BankSafe" type="StaticBody3D" unique_id=109731108]
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=718777029 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.54, 0)
+
+[node name="Back" type="CollisionShape3D" parent="." unique_id=2099638239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, -0.355)
+shape = SubResource("Box_back")
+
+[node name="Left" type="CollisionShape3D" parent="." unique_id=1012660869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.365, 0.54, 0.02)
+shape = SubResource("Box_side")
+
+[node name="Right" type="CollisionShape3D" parent="." unique_id=1823208612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.365, 0.54, 0.02)
+shape = SubResource("Box_side")
+
+[node name="Bottom" type="CollisionShape3D" parent="." unique_id=1458095199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.035, 0.02)
+shape = SubResource("Box_cap")
+
+[node name="Top" type="CollisionShape3D" parent="." unique_id=96427493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.045, 0.02)
+shape = SubResource("Box_cap")
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1790427648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.6)
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+display_name = "Safe"
+verb = "Open"
+max_distance = 2.6
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=2000810267]
+shape = SubResource("Box_interact")
+
+[node name="DrillSocket" type="Area3D" parent="." unique_id=1120198089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.52)
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+job_seconds = 45.0
+
+[node name="Shape" type="CollisionShape3D" parent="DrillSocket" unique_id=921831786]
+shape = SubResource("Box_drill")
+
+[node name="Attach" type="Marker3D" parent="DrillSocket" unique_id=1756362049]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, -0.54, 1.28)
+gizmo_extents = 0.18
+
+[node name="BagHold" type="Area3D" parent="." unique_id=998326147]
+editor_description = "The free space inside the safe. A drilled stack's money bag is pinned here (SafeBagHold)."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.01)
+collision_layer = 0
+collision_mask = 80
+script = ExtResource("5")
+size = Vector3(0.62, 0.92, 0.62)
+open_faces = 2
+entry_margin = 0.25

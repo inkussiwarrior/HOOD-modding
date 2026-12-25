@@ -1,0 +1,265 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://0njysxf0f5jh" path="res://scripts/world/world_runtime.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://fxik2tyglmvc" path="res://scenes/player/player.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://byal6ktnpg2w8" path="res://scenes/npc/npc.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/props/item_pickup.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/props/placed_prop.tscn" id="5"]
+[ext_resource type="Sky" uid="uid://br0d7xco10uyf" path="res://resources/world/overcast_sky.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://dftefqmnpg22x" path="res://scenes/world/menu_shot.tscn" id="7"]
+[ext_resource type="Script" uid="uid://dhaudhn6rrcu1" path="res://scripts/world/city/city.gd" id="8"]
+[ext_resource type="Script" uid="uid://kw68p5dajd8t" path="res://scripts/world/city/graffiti.gd" id="9"]
+[ext_resource type="AudioStream" uid="uid://c3334xiutq8s5" path="res://assets/Audio/Ambience/city_ambience.mp3" id="10"]
+[ext_resource type="Script" uid="uid://bfla2ghhvy54g" path="res://scripts/world/city_ambience.gd" id="11"]
+[ext_resource type="Script" uid="uid://cyksde5u7xh6j" path="res://scripts/world/street_paper.gd" id="12"]
+[ext_resource type="Script" uid="uid://d1kwhcimp6otl" path="res://scripts/npc/npc_director.gd" id="13"]
+[ext_resource type="Script" uid="uid://dymajeletcmsm" path="res://scripts/vehicles/mavs_traffic_director.gd" id="14"]
+[ext_resource type="Script" uid="uid://nloko3avtske" path="res://scripts/npc/police_chase_director.gd" id="15"]
+[ext_resource type="Script" uid="uid://dajy5jwvinly3" path="res://scripts/world/world_map_rig.gd" id="16"]
+[ext_resource type="Script" uid="uid://dp8o0xnextgid" path="res://scripts/turf/turf_districts.gd" id="17"]
+
+[sub_resource type="Environment" id="Environment_world"]
+background_mode = 2
+background_color = Color(0.10698866, 0.19667193, 0.3248217, 1)
+background_energy_multiplier = 0.45
+sky = ExtResource("6")
+ambient_light_source = 2
+ambient_light_color = Color(0.26388192, 0.35047564, 0.5068418, 1)
+ambient_light_energy = 0.67
+tonemap_mode = 2
+tonemap_exposure = 1.33
+tonemap_agx_white = 16.5
+tonemap_agx_contrast = 1.19
+ssao_radius = 1.29
+ssao_intensity = 3.66
+ssao_detail = 0.02
+ssao_horizon = 0.0
+ssao_sharpness = 0.0
+glow_enabled = true
+glow_levels/2 = 0.0
+glow_levels/3 = 0.1
+glow_levels/4 = 0.0
+glow_intensity = 1.76
+glow_strength = 0.85
+glow_hdr_threshold = 0.99
+glow_hdr_scale = 0.28
+fog_enabled = true
+fog_light_color = Color(0.12746233, 0.15663606, 0.2228426, 1)
+fog_light_energy = 2.73
+fog_sky_affect = 0.21
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0134
+volumetric_fog_emission_energy = 0.0
+volumetric_fog_anisotropy = 0.69
+volumetric_fog_length = 24.02
+volumetric_fog_sky_affect = 0.0
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_che3w"]
+emission_shape = 3
+emission_box_extents = Vector3(40, 1.2, 40)
+direction = Vector3(0.93786186, 0.11254342, 0.32825166)
+spread = 40.0
+flatness = 0.35
+initial_velocity_min = 0.67
+initial_velocity_max = 3.015
+gravity = Vector3(0, -0.06, 0)
+linear_accel_min = 0.134
+linear_accel_max = 0.737
+damping_min = 0.04
+damping_max = 0.18
+scale_min = 0.85
+scale_max = 1.2
+color = Color(0.91, 0.91, 0.91, 1)
+hue_variation_min = -0.02
+hue_variation_max = 0.03
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ksllq"]
+cull_mode = 2
+shading_mode = 0
+specular_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.91, 0.91, 0.91, 1)
+texture_filter = 0
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_vslor"]
+material = SubResource("StandardMaterial3D_ksllq")
+size = Vector2(0.08, 0.08)
+
+[node name="TemplateWorld" type="Node3D" unique_id=1863686689]
+editor_description = "A world made with the City Builder's New Map (template: addons/city_builder/sockets/world_template.tscn). Play it with --world=<name>. Build the streets under City, place every Quest Socket from the Quest Sockets tab and run its Check map."
+script = ExtResource("1")
+player_scene = ExtResource("2")
+npc_scene = ExtResource("3")
+pickup_scene = ExtResource("4")
+placed_prop_scene = ExtResource("5")
+scatter_loot_on_start = false
+scatter_count = 16
+listing_doors_strict = true
+sky_brightness = 8.0
+cloud_density = 5.7
+cloud_depth = 0.0
+cloud_heaviness = 1.5
+cloud_scale = 1.1
+day_cloud_color = Color(0.50417733, 0.6371952, 0.7929879, 1)
+night_cloud_color = Color(0.12013275, 0.1330086, 0.18445343, 1)
+sky_energy = 0.45
+fog_over_sky = 0.21
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1524677906]
+environment = SubResource("Environment_world")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1629803656]
+transform = Transform3D(-0.25300285, 0.6841009, -0.6841017, -4.7758135e-09, 0.70710725, 0.7071064, 0.96746576, 0.1789006, -0.17890078, 0, 12, 0)
+light_color = Color(1, 0.925, 0.82, 1)
+light_energy = 0.9
+light_specular = 0.0
+light_cull_mask = 4294706175
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 45.0
+
+[node name="MenuShot" parent="." unique_id=849492431 instance=ExtResource("7")]
+editor_description = "Title-screen camera (its MenuCamera child). Move it to a good street shot once the streets are built."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+
+[node name="City" type="Node3D" parent="." unique_id=1870941107]
+editor_description = "The map. The City Builder puts everything here, in category folders (Terrain, Buildings, Interiors, Props, Fences, Lamps, Cars, Sewers); the names drive distance culling (City.never_cull)."
+script = ExtResource("8")
+
+[node name="Graffiti" type="Node" parent="." unique_id=1730900100]
+editor_description = "Picks the community graffiti for every GraffitiSpot when the world loads (host) and sends the picks to clients (scripts/world/city/graffiti.gd). Place the spots from the Quest Sockets tab (Graffiti, at most 10)."
+script = ExtResource("9")
+
+[node name="QuestSockets" type="Node3D" parent="." unique_id=515098070]
+editor_description = "Every quest, job, heist, mission and service spot the game looks up. Place them from the City Builder's Quest Sockets tab (it knows each name, parent and script) and run Check map."
+
+[node name="JobSockets" type="Node3D" parent="QuestSockets" unique_id=1730200000]
+editor_description = "jobs.n3t: job_giver (where the person handing out a job stands, facing = marker yaw), job_van (where the job van parks; boxes appear beside it), plus extra drop / pickup stops."
+
+[node name="Missions" type="Node3D" parent="QuestSockets" unique_id=1931000102]
+editor_description = "Territory missions against the Harbour Boys (HeistCatalog mission rows, MissionRunner). Yaw = facing for people, heading for cars."
+
+[node name="Wipeout" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000103]
+editor_description = "Container Yard Sweep: two Harbour Boys stand on every wipeout_spawn marker."
+
+[node name="Vans" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000108]
+editor_description = "Depot Lane Vans: vans_van markers are the vans (cash, printers, guns; front = +Z, cargo doors at -Z), vans_guard markers the guards."
+
+[node name="Convoy" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000117]
+editor_description = "Stop the Delivery: the van starts on the traffic loop nearest convoy_start and drives that loop (no U-turns) to convoy_goal. Keep both on the same loop."
+
+[node name="Bombs" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000120]
+editor_description = "Rigged Cars: a sedan on every bomb_car marker (front = +Z), bombs in some of them."
+
+[node name="CanalLot" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000201]
+editor_description = "Canal Street Lot (canal_wipeout): two Harbour Boys stand on every canal_wipeout_spawn marker."
+
+[node name="GarageRoof" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000206]
+editor_description = "Garage Roof (downtown_bombs): a sedan on every downtown_bomb_car marker on a parking-garage top deck (front = +Z)."
+
+[node name="NarrowsVans" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000213]
+editor_description = "Back Court Vans (narrows_vans): narrows_vans_van markers are the vans (cash, cash, printers; front = +Z), narrows_vans_guard markers the guards."
+
+[node name="NarrowsPurge" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000224]
+editor_description = "Narrows Purge (narrows_wipeout): two Harbour Boys on every narrows_wipeout_spawn marker."
+
+[node name="TwoVanRun" type="Node3D" parent="QuestSockets/Missions" unique_id=1931000231]
+editor_description = "Two-Van Run (midtown_convoy): van A drives the loop nearest StartA to GoalA, van B the loop nearest StartB to GoalB. Two closed loops round one block, opposite ways."
+
+[node name="GangDistrict" type="Node3D" parent="QuestSockets" unique_id=2027586556]
+editor_description = "Kastel contact posts (ContactPost, by contact_id) and the KastelYard car-delivery zone (GangZone, zone_id kastel_dropoff)."
+
+[node name="Vendors" type="Node3D" parent="QuestSockets" unique_id=1867866237]
+editor_description = "Shopkeepers, found by node name (TurfCatalog.BUSINESSES vendor). Each stands inside its own shop, with an ATM within 16 m."
+
+[node name="Entities" type="Node3D" parent="." unique_id=1166169807]
+
+[node name="Players" type="Node3D" parent="Entities" unique_id=1841824551]
+
+[node name="Npcs" type="Node3D" parent="Entities" unique_id=564410732]
+
+[node name="Props" type="Node3D" parent="Entities" unique_id=1286341658]
+
+[node name="LocalFx" type="Node3D" parent="." unique_id=772413154]
+
+[node name="CityAmbience" type="AudioStreamPlayer3D" parent="." unique_id=933783512]
+editor_description = "City ambience bed. Place 3-5 copies spread over the map, about 8-16 m up."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+stream = ExtResource("10")
+volume_db = -8.0
+unit_size = 96.0
+max_distance = 480.0
+panning_strength = 0.35
+script = ExtResource("11")
+
+[node name="StreetPaper" type="GPUParticles3D" parent="." unique_id=581156527]
+transform = Transform3D(1, 0, 0, 0, 6.8826733, 0, 0, 0, 1.2643259, 0, 0.2, 0)
+cast_shadow = 0
+extra_cull_margin = 8.0
+gi_mode = 0
+visibility_range_end_margin = 6.0
+amount = 96
+lifetime = 12.0
+preprocess = 12.0
+randomness = 0.65
+fixed_fps = 20
+visibility_aabb = AABB(-146.2, -3, -146.2, 292.4, 8.4, 292.4)
+transform_align = 1
+transform_align_channel_filter = 1
+process_material = SubResource("ParticleProcessMaterial_che3w")
+draw_pass_1 = SubResource("QuadMesh_vslor")
+script = ExtResource("12")
+paper_count = 96
+area_size = 80.0
+street_height = 0.2
+wind_strength = 3.35
+paper_size = 0.08
+paper_color = Color(0.91, 0.91, 0.91, 1)
+cull_distance = 80.0
+
+[node name="PlayerSpawner" type="MultiplayerSpawner" parent="." unique_id=950832043]
+spawn_path = NodePath("../Entities/Players")
+
+[node name="NpcSpawner" type="MultiplayerSpawner" parent="." unique_id=86404917]
+spawn_path = NodePath("../Entities/Npcs")
+spawn_limit = 64
+
+[node name="PropSpawner" type="MultiplayerSpawner" parent="." unique_id=370809773]
+spawn_path = NodePath("../Entities/Props")
+spawn_limit = 500
+
+[node name="NpcDirector" type="Node" parent="." unique_id=548141593]
+script = ExtResource("13")
+
+[node name="VehicleDirector" type="Node" parent="." unique_id=1181316755]
+editor_description = "Traffic: drives every MavsTrafficPath (group vehicle_path). Draw closed loops by hand under VehicleRoutes, no U-turns."
+script = ExtResource("14")
+
+[node name="PoliceChaseDirector" type="Node" parent="." unique_id=933486516]
+script = ExtResource("15")
+
+[node name="NpcRoutes" type="Node3D" parent="." unique_id=67548102]
+editor_description = "Pedestrian NpcPaths (addons/pedestrian_ai), drawn by hand along the sidewalks."
+
+[node name="VehicleRoutes" type="Node3D" parent="." unique_id=991338322]
+editor_description = "Traffic MavsTrafficPaths, drawn by hand: closed populated loops plus car-free Graph lines on every street for police chases."
+
+[node name="WorldMapRig" type="Node3D" parent="." unique_id=1702424421]
+editor_description = "Phone / planner map bounds. Must cover every drivable street: cars refuse to let you out more than 20 m outside this rectangle."
+script = ExtResource("16")
+bounds_min = Vector2(-200, -200)
+bounds_max = Vector2(200, 200)
+
+[node name="SpawnPoints" type="Node3D" parent="." unique_id=1337718950]
+editor_description = "Clean-save spawns Spawn1..4 (PlayerSpawnSocket, slot 1-4). Place them from the Quest Sockets tab (Spawns)."
+
+[node name="TurfDistricts" type="Node" parent="." unique_id=1055319301]
+editor_description = "Turf grid for this map: column X lines, row Z lines, row floors and the district cells. Empty exports keep the default map's grid (TurfCatalog), which will not fit a new map: fill them in once the streets exist."
+script = ExtResource("17")
+columns = PackedFloat32Array()
+rows = PackedFloat32Array()
+row_floor = PackedFloat32Array()

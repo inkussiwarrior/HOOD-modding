@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://1ay4ixorog4q"]
+
+[ext_resource type="Script" uid="uid://dtk5sprfvqjin" path="res://scripts/ui/main_menu.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bwqmhcu2c6nfx" path="res://assets/UI/Splash/LIBRARY_LOGO.png" id="2"]
+
+[node name="MainMenu" type="Control" unique_id=1778659543]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"main_menu"
+closable = false
+panel_path = NodePath("SheetView/Panel")
+dither_background = false
+
+[node name="OfficeView" type="SubViewportContainer" parent="." unique_id=1310447201]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+stretch = true
+stretch_shrink = 2
+
+[node name="OfficeViewport" type="SubViewport" parent="OfficeView" unique_id=1310447202]
+unique_name_in_owner = true
+own_world_3d = true
+handle_input_locally = false
+size = Vector2i(960, 540)
+render_target_update_mode = 0
+
+[node name="SheetFace" type="TextureRect" parent="." unique_id=1880339430]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 200.0
+offset_top = 200.0
+offset_right = 680.0
+offset_bottom = 560.0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="HitCatch" type="Control" parent="." unique_id=2075303427]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SheetView" type="SubViewport" parent="." unique_id=576462156]
+unique_name_in_owner = true
+disable_3d = true
+size = Vector2i(480, 360)
+render_target_update_mode = 0
+
+[node name="Tube" type="ColorRect" parent="SheetView" unique_id=1310447203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.03, 0.055, 0.06, 1)
+
+[node name="Logo" type="TextureRect" parent="SheetView" unique_id=2109153283]
+unique_name_in_owner = true
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -168.0
+offset_top = -136.0
+offset_right = -28.0
+offset_bottom = -26.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Panel" type="PanelContainer" parent="SheetView" unique_id=1061560166]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="SheetView/Panel" unique_id=1637040965]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="PlayRow" type="Control" parent="SheetView/Panel/VBox" unique_id=597966904]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="SheetView/Panel/VBox/PlayRow" unique_id=1059355588]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "PLAY"
+
+[node name="SettingsRow" type="Control" parent="SheetView/Panel/VBox" unique_id=246845430]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+
+[node name="SettingsButton" type="Button" parent="SheetView/Panel/VBox/SettingsRow" unique_id=634740008]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "SETTINGS"
+
+[node name="ModsRow" type="Control" parent="SheetView/Panel/VBox" unique_id=1493302117]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+
+[node name="ModsButton" type="Button" parent="SheetView/Panel/VBox/ModsRow" unique_id=1493302118]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "MODS"
+
+[node name="CreditsRow" type="Control" parent="SheetView/Panel/VBox" unique_id=2020422770]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+
+[node name="CreditsButton" type="Button" parent="SheetView/Panel/VBox/CreditsRow" unique_id=1859723965]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "CREDITS"
+
+[node name="QuitRow" type="Control" parent="SheetView/Panel/VBox" unique_id=1516567359]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+
+[node name="QuitButton" type="Button" parent="SheetView/Panel/VBox/QuitRow" unique_id=305551397]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "QUIT"
+
+[node name="StatusLabel" type="Label" parent="SheetView/Panel/VBox" unique_id=652370060]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3

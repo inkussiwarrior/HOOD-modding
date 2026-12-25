@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dxorjseljswci" path="res://assets/Fences/Fences/drystone_wall/drystone_column_tiles.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_upfp2"]
+size = Vector3(0.5691483, 0.9791349, 0.5645961)
+
+[node name="Fence_drystone_column_tiles" type="StaticBody3D" unique_id=1105905296]
+
+[node name="Model" parent="." unique_id=941813240 instance=ExtResource("1")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1247224887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008427501, 0.48956746, -0.0040833354)
+shape = SubResource("BoxShape3D_upfp2")

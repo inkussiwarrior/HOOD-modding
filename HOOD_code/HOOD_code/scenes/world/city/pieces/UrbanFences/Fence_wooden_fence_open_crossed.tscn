@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dhaqgumyangad" path="res://assets/Fences/Fences/low_wooden_fence/wooden_fence_oen_crossed.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_83iv5"]
+size = Vector3(2.1236506, 1.1988951, 0.23699725)
+
+[node name="Fence_wooden_fence_open_crossed" type="StaticBody3D" unique_id=26727379]
+
+[node name="Model" parent="." unique_id=992228836 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0041495115, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=894380192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.93997, 0.59944755, 0.0040188134)
+shape = SubResource("BoxShape3D_83iv5")

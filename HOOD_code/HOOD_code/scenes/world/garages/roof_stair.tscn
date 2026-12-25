@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cxaudt8ms4g0e"]
+
+[ext_resource type="PackedScene" uid="uid://dgnqp41cvs7ko" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/wallBrick.glb" id="1"]
+[ext_resource type="PackedScene" uid="uid://dxpd2k6nk7qht" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/floorStone.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://cjhybnei854xx" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/pillarBrick.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://yssjhuuhk4yf" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/stairsStone.glb" id="4"]
+[ext_resource type="PackedScene" uid="uid://1io81pi4pscs" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/stairsGuardMetal.glb" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c5dj5"]
+size = Vector3(2, 4.3, 2)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_cu4ir"]
+points = PackedVector3Array(0, 0, 8, 0, 0.1, 8, 0, 4.2, 2.142857, 0, 4.2, 2, 0, 0, 2, 2, 0, 8, 2, 0.1, 8, 2, 4.2, 2.142857, 2, 4.2, 2, 2, 0, 2)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_guard"]
+points = PackedVector3Array(1.92, 0.1, 8, 1.92, 1.553, 8, 1.92, 4.2, 2, 1.92, 5.653, 2, 2, 0.1, 8, 2, 1.553, 8, 2, 4.2, 2, 2, 5.653, 2)
+
+[node name="RoofStair" type="Node3D" unique_id=810783353]
+editor_description = "Outside kit stair to a 4.2 m flat roof. Landing pier x 0..2, z 0..2 (put it against the roof edge, building on the -X side); the flight runs down to z 8. Rails on the landing's open sides, ramp collision, outer guard."
+
+[node name="PierE" parent="." unique_id=165070396 instance=ExtResource("1")]
+transform = Transform3D(-2.1855694e-08, 0, 1, 0, 1.05, 0, -0.5, 0, -4.371139e-08, 0.1, 0, 1)
+
+[node name="PierN" parent="." unique_id=745153496 instance=ExtResource("1")]
+transform = Transform3D(-0.5, 0, -8.742278e-08, 0, 1.05, 0, 4.371139e-08, 0, -1, 1, 0, 1.9)
+
+[node name="Pier" type="StaticBody3D" parent="." unique_id=1519260994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.05, 1)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pier" unique_id=56066755]
+shape = SubResource("BoxShape3D_c5dj5")
+
+[node name="LandingTile" parent="." unique_id=1179890248 instance=ExtResource("2")]
+transform = Transform3D(0.5, 0, 0, 0, 1, 0, 0, 0, 0.5, 1, 4.15, 1)
+
+[node name="PierPillar" parent="." unique_id=461738110 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1.0815, 0, 0, 0, 1, 2, -0.05, 0)
+
+[node name="PierPillar2" parent="." unique_id=2071083585 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1.0815, 0, 0, 0, 1, 2, -0.05, 2)
+
+[node name="Stairs" parent="." unique_id=1806876677 instance=ExtResource("4")]
+transform = Transform3D(-1, 0, -6.556708e-08, 0, 1.05, 0, 8.742278e-08, 0, -0.75, 1, 4.2, 2)
+
+[node name="StairsGuard" parent="." unique_id=1939492157 instance=ExtResource("5")]
+transform = Transform3D(-1, 0, -6.556708e-08, 0, 1.05, 0, 8.742278e-08, 0, -0.75, 1, 4.2, 2)
+
+[node name="StairRamp" type="StaticBody3D" parent="." unique_id=416260100]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="StairRamp" unique_id=575882586]
+shape = SubResource("ConvexPolygonShape3D_cu4ir")
+
+[node name="StairGuard" type="StaticBody3D" parent="." unique_id=1724469607]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="StairGuard" unique_id=953022933]
+shape = SubResource("ConvexPolygonShape3D_guard")
+
+[node name="RailBodyLandE" type="StaticBody3D" parent="." unique_id=859919970]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2, 4.8, 1)
+collision_mask = 0
+
+[node name="RailBodyLandN" type="StaticBody3D" parent="." unique_id=1101633493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.8, 0)
+collision_mask = 0

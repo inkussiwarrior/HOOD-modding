@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://ci63d13kxjw6a" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/archBrick.glb" id="1"]
+[ext_resource type="Material" path="res://assets/Props/ClothingShop/materials/brick_red.tres" id="2"]
+
+[node name="archBrick" unique_id=1097698709 instance=ExtResource("1")]
+
+[node name="archBrick" parent="." index="0" unique_id=1655307315]
+surface_material_override/0 = ExtResource("2")

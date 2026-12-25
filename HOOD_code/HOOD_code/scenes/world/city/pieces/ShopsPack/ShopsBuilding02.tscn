@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/Buildings/Shops/Meshes/ShopsBuilding02.res" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gowlq"]
+size = Vector3(9.404097, 9.256689, 12.528294)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_occ1"]
+size = Vector3(8, 8.4, 10.8)
+
+[node name="ShopsBuilding02" type="StaticBody3D" unique_id=478069084]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=644702787]
+mesh = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1212553194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7020483, 4.6283445, -6.264147)
+shape = SubResource("BoxShape3D_gowlq")
+
+[node name="Occluder" type="OccluderInstance3D" parent="." unique_id=1977982744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 4.2, -6.33)
+occluder = SubResource("BoxOccluder3D_occ1")

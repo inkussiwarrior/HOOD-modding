@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://caaam65r7sb6f" path="res://scripts/npc/npc_group_point.gd" id="1"]
+
+[node name="NpcGroupPoint" type="Marker3D" unique_id=151316772]
+gizmo_extents = 0.55
+script = ExtResource("1")

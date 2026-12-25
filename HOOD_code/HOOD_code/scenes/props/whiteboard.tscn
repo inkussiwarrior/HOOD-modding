@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://m74oix8od81g"]
+
+[ext_resource type="Script" uid="uid://n4eoy2rogq8o" path="res://scripts/props/whiteboard.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bq10aft4pdkhk" path="res://assets/Furniture/OFFICE/extras/whiteboard.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_board"]
+size = Vector3(2.16, 2.56, 0.42)
+
+[node name="Whiteboard" type="StaticBody3D" unique_id=520865117]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+
+[node name="Model" parent="." unique_id=965193369 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1192937303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.28, 0)
+shape = SubResource("BoxShape3D_board")

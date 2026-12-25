@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bgeg622ghedkc" path="res://scripts/props/electronics_bench.gd" id="1"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_table"]
+size = Vector3(1.4, 0.95, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_top"]
+size = Vector3(1.4, 0.08, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_leg"]
+size = Vector3(0.1, 0.85, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mat"]
+size = Vector3(1.1, 0.02, 0.58)
+
+[sub_resource type="BoxMesh" id="BoxMesh_board"]
+size = Vector3(0.36, 0.03, 0.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_iron"]
+size = Vector3(0.05, 0.18, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tip"]
+size = Vector3(0.03, 0.06, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_spool"]
+size = Vector3(0.14, 0.08, 0.14)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(1.7, 1.3, 1.1)
+
+[node name="ElectronicsBench" type="StaticBody3D" unique_id=1025500412]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+station_id = &"electronics_bench"
+refund_item_id = &"electronics_bench_kit"
+station_label = "Electronics Bench"
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1619374074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("BoxShape3D_table")
+
+[node name="Top" type="MeshInstance3D" parent="." unique_id=1940048060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("BoxMesh_top")
+
+[node name="Leg1" type="MeshInstance3D" parent="." unique_id=995330339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.425, -0.32)
+mesh = SubResource("BoxMesh_leg")
+
+[node name="Leg2" type="MeshInstance3D" parent="." unique_id=526604491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.425, -0.32)
+mesh = SubResource("BoxMesh_leg")
+
+[node name="Leg3" type="MeshInstance3D" parent="." unique_id=1552814301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.425, 0.32)
+mesh = SubResource("BoxMesh_leg")
+
+[node name="Leg4" type="MeshInstance3D" parent="." unique_id=772487657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.425, 0.32)
+mesh = SubResource("BoxMesh_leg")
+
+[node name="Mat" type="MeshInstance3D" parent="." unique_id=377880279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+mesh = SubResource("BoxMesh_mat")
+
+[node name="Board" type="MeshInstance3D" parent="." unique_id=1438803101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.97, 0.08)
+mesh = SubResource("BoxMesh_board")
+
+[node name="Iron" type="MeshInstance3D" parent="." unique_id=2135446379]
+transform = Transform3D(0.92, 0.38, 0, -0.38, 0.92, 0, 0, 0, 1, 0.42, 1.05, -0.18)
+mesh = SubResource("BoxMesh_iron")
+
+[node name="Tip" type="MeshInstance3D" parent="." unique_id=1273550989]
+transform = Transform3D(0.92, 0.38, 0, -0.38, 0.92, 0, 0, 0, 1, 0.36, 0.96, -0.18)
+mesh = SubResource("BoxMesh_tip")
+
+[node name="Spool" type="MeshInstance3D" parent="." unique_id=443925881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 0.99, 0.22)
+mesh = SubResource("BoxMesh_spool")
+
+[node name="Interactable" type="Area3D" parent="." unique_id=888887398]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("2")
+display_name = "Electronics Bench"
+opens_window = &"crafting"
+max_distance = 3.0
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=2027664168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("BoxShape3D_use")

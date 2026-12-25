@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bafrxmiwug88v"]
+
+[ext_resource type="Script" uid="uid://d5k08aqstlsa" path="res://scripts/characters/character_visual.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cr2c75cayhaog" path="res://assets/Characters/BaseCharacterPSX.glb" id="2"]
+
+[sub_resource type="AnimationNodeAnimation" id="Anim_loco"]
+animation = &"idle_loop"
+
+[sub_resource type="AnimationNodeTimeScale" id="Anim_scale"]
+
+[sub_resource type="AnimationNodeBlend2" id="Anim_arms"]
+sync = true
+
+[sub_resource type="AnimationNodeBlend2" id="Anim_torso"]
+sync = true
+
+[sub_resource type="AnimationNodeAnimation" id="Anim_upper_arms"]
+animation = &"pistolHold_loop"
+
+[sub_resource type="AnimationNodeAnimation" id="Anim_upper_torso"]
+animation = &"pistolHold_loop"
+
+[sub_resource type="AnimationNodeBlendTree" id="Anim_tree"]
+nodes/output/position = Vector2(920, 160)
+nodes/loco/node = SubResource("Anim_loco")
+nodes/loco/position = Vector2(26.666666, 66.666664)
+nodes/loco_scale/node = SubResource("Anim_scale")
+nodes/loco_scale/position = Vector2(240, 80)
+nodes/upper_torso/node = SubResource("Anim_upper_torso")
+nodes/upper_torso/position = Vector2(40, 200)
+nodes/upper_arms/node = SubResource("Anim_upper_arms")
+nodes/upper_arms/position = Vector2(40, 320)
+nodes/overlay_torso/node = SubResource("Anim_torso")
+nodes/overlay_torso/position = Vector2(460, 80)
+nodes/overlay_arms/node = SubResource("Anim_arms")
+nodes/overlay_arms/position = Vector2(700, 160)
+node_connections = [&"output", 0, &"overlay_arms", &"loco_scale", 0, &"loco", &"overlay_torso", 0, &"loco_scale", &"overlay_torso", 1, &"upper_torso", &"overlay_arms", 0, &"overlay_torso", &"overlay_arms", 1, &"upper_arms"]
+
+[node name="CharacterVisual" type="Node3D" unique_id=2098656081]
+script = ExtResource("1")
+walk_anim_speed = 1.5
+
+[node name="Rig" parent="." unique_id=1861596207 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="AnimTree" type="AnimationTree" parent="." unique_id=1458790044]
+active = false
+root_node = NodePath("../Rig")
+tree_root = SubResource("Anim_tree")
+anim_player = NodePath("../Rig/AnimationPlayer")
+parameters/loco_scale/scale = 1.0
+parameters/overlay_torso/blend_amount = 0.0
+parameters/overlay_arms/blend_amount = 0.0
+
+[node name="HandSocket" type="BoneAttachment3D" parent="." unique_id=1882001001]
+transform = Transform3D(0.9956125, -0.091876745, 0.01772267, -0.0935604, -0.98026365, 0.17415223, 0.001372336, -0.17504625, -0.98455894, 0.2968733, 0.94421107, 0.059023295)
+bone_name = "hand.r"
+bone_idx = 7
+use_external_skeleton = true
+external_skeleton = NodePath("../Rig/Armature/Skeleton3D")
+
+[node name="Grip" type="Marker3D" parent="HandSocket" unique_id=1882001002]
+transform = Transform3D(-1, -9.34815e-08, -1.1641532e-08, 1.2223609e-09, -1.4901161e-08, 1.0000004, -8.3236955e-08, 1.0000004, 4.4703484e-08, -0.014076367, 0.08093947, -0.032326385)
+gizmo_extents = 0.1
+
+[node name="Cigarette" type="Marker3D" parent="HandSocket" unique_id=627477523]
+transform = Transform3D(-0.10862118, -0.18826616, -1.1801515, -1.109159, 0.45707276, 0.029171541, 0.44493586, 1.0934535, -0.21538739, 0.019304618, 0.14125353, 0.026762798)
+gizmo_extents = 0.08
+
+[node name="MouthSocket" type="BoneAttachment3D" parent="." unique_id=1028039710]
+transform = Transform3D(-1, -3.038025e-08, -8.197427e-08, -2.1648868e-25, 0.93767637, -0.34750953, 8.742278e-08, -0.34750953, -0.93767637, 4.1587103e-09, 1.610168, 0.047570102)
+bone_name = "head"
+bone_idx = 1
+use_external_skeleton = true
+external_skeleton = NodePath("../Rig/Armature/Skeleton3D")
+
+[node name="Mouth" type="Marker3D" parent="MouthSocket" unique_id=334569004]
+transform = Transform3D(1, 7.1054274e-15, 1.4210855e-14, 7.1054274e-15, 1, -5.9604645e-08, -1.4210855e-14, 5.9604645e-08, 1, 1.3706738e-09, 0.09341872, 0.09606987)
+gizmo_extents = 0.08

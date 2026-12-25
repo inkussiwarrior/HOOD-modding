@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bjihrbon5o3fi" path="res://scripts/props/desk.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dq4y3mchqb6yi" path="res://assets/Furniture/OFFICE/desks/desk1_alt3.glb" id="2"]
+
+[node name="Desk1Alt3" type="StaticBody3D" unique_id=246233863]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"desk1_alt3"
+furniture_name = "Desk Alt"
+
+[node name="Model" parent="." unique_id=454413813 instance=ExtResource("2")]

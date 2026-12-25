@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c3hv8b2iiucnn" path="res://scripts/props/office_fixture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c4p8fqsixeuf4" path="res://assets/Furniture/OFFICE/file_cabinets/file_cabinet_small.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cab"]
+size = Vector3(0.42, 0.72, 0.46)
+
+[node name="FileCabinetSmall" type="StaticBody3D" unique_id=371538337]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+furniture_name = "Small File Cabinet"
+
+[node name="Model" parent="." unique_id=1262212814 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=750628749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+shape = SubResource("BoxShape3D_cab")

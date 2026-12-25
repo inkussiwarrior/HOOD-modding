@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cwwuixixkb0r0" path="res://scenes/stores/sale_shelf.tscn" id="1"]
+
+[node name="PlacedSaleShelf" unique_id=2018713151 instance=ExtResource("1")]
+packed_columns = 3
+
+[node name="Body" parent="." index="1" unique_id=1903344211]
+collision_layer = 17

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://dalknmwsgyu8y" path="res://assets/Weapons/Shotgun.glb" id="1"]
+
+[node name="DisplayShotgun" type="Node3D" unique_id=1320477055]
+editor_description = "Decor only: the shotgun model, no script, no pickup. Origin is the gun's middle, barrel +X, grip -Y, flat side facing Z."
+
+[node name="Model" parent="." unique_id=9251704 instance=ExtResource("1")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -0.17, -0.02, 0)
+
+[node name="BuckShot_Projectile_Mesh" parent="Model" index="0" unique_id=331109113]
+visible = false
+
+[editable path="Model"]

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cs2o6mocfpxg8" path="res://scripts/props/switch_prop.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://k2jn73epppuf" path="res://assets/Furniture/ApartmentFurniturePSX/props/lamp.glb" id="2"]
+
+[node name="Lamp" type="StaticBody3D" unique_id=194243285]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+item_id = &"lamp"
+furniture_name = "Lamp"
+light_energy = 2.8
+light_range = 7.5
+light_height_ratio = 0.86
+
+[node name="Model" parent="." unique_id=728270913 instance=ExtResource("2")]

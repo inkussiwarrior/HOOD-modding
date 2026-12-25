@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bu40gp65871tn"]
+
+[ext_resource type="Script" uid="uid://cx826ywptdisq" path="res://scripts/weapons/held_pistol.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dalknmwsgyu8y" path="res://assets/Weapons/Shotgun.glb" id="2"]
+
+[node name="Shotgun" type="Node3D" unique_id=587480329]
+transform = Transform3D(-0.9833227, -0.1036618, -0.14943507, -0.103955805, 0.9945647, -0.005863555, 0.14923066, 0.009768888, -0.9887542, 0.0084498115, 0.018830452, 0.31494805)
+script = ExtResource("1")
+albedo_path = "res://assets/FirstPersonAnims/Shotgun/textures/Shotgun_01_Albedo.png"
+fire_clip = &"Shotgun_Shoot"
+flash_scale = 1.6
+
+[node name="Model" parent="." unique_id=25066131 instance=ExtResource("2")]
+transform = Transform3D(-4.3711387e-10, 0, -0.01, 0, 0.01, 0, 0.01, 0, -4.3711387e-10, 0, 0, 0)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=442068585]
+transform = Transform3D(1, -2.2468157e-08, -8.940697e-08, -2.4330802e-08, 1.0000004, -5.5879354e-09, 0, -9.313226e-10, 1.0000004, 0.00016861036, 0.08836444, 0.64722794)
+gizmo_extents = 0.08

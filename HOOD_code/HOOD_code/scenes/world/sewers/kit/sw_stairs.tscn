@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://yssjhuuhk4yf" path="res://assets/Furniture/ApartmentFurniturePSX/geometry/stairsStone.glb" id="1"]
+[ext_resource type="Material" path="res://resources/world/underground/sw_floor.tres" id="2"]
+
+[node name="SwStairs" unique_id=1825632859 instance=ExtResource("1")]
+
+[node name="stairsStone" parent="." index="0" unique_id=1762133029]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 5.0
+surface_material_override/0 = ExtResource("2")

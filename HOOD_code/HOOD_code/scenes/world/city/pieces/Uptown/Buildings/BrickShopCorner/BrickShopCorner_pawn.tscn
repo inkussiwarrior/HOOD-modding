@@ -1,0 +1,71 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Uptown/Buildings/BrickShopCorner/BrickShopCorner_pawn_mesh.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://scenes/world/city/pieces/Uptown/Buildings/BrickShopCorner/BrickShopCorner_pawn_detail.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y3ons"]
+size = Vector3(3, 3.1500006, 3.3999996)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_n6m0x"]
+points = PackedVector3Array(-5.95, 0, 0, 4.25, 0, 0, 5.95, 0, -1.7, 5.95, 0, -11.9, -5.95, 0, -11.9, -5.95, 15.8, 0, 4.25, 15.8, 0, 5.95, 15.8, -1.7, 5.95, 15.8, -11.9, -5.95, 15.8, -11.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d8a7w"]
+size = Vector3(10.2, 1.0999994, 1.27)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_42y2k"]
+size = Vector3(1.27, 1.0999994, 10.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jeie7"]
+size = Vector3(11.9, 1.0999994, 0.29999924)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_48l5d"]
+size = Vector3(0.2999997, 1.0999994, 11.9)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_57nfc"]
+points = PackedVector3Array(4.9358935, 15.8, 0.6858936, 4.037868, 15.8, -0.21213204, 6.6358933, 15.8, -1.0141065, 5.737868, 15.8, -1.912132, 4.9358935, 16.9, 0.6858936, 4.037868, 16.9, -0.21213204, 6.6358933, 16.9, -1.0141065, 5.737868, 16.9, -1.912132)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_liwmp"]
+size = Vector3(11.3, 14.8, 9.9)
+
+[node name="BrickShopCorner_pawn" type="StaticBody3D" unique_id=1016026576]
+editor_description = "Uptown brick shop corner, 4 floors (4.5 m shop storey), red brick. Front +Z and side +X are both shop streets, the corner cut 45 degrees with a door; party wall at x = -5.95, back at z = -11.90. Origin = ground at the front face's middle, footprint 11.9 x 11.9 m (awnings 1.40 m, cornice 0.97 m out). Roof walkable at 15.8 m inside a 1.1 m parapet. Built by tools/uptown/bbrick_build.gd."
+collision_mask = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1379767225]
+mesh = ExtResource("1")
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1508314813]
+visibility_range_end = 120.0
+visibility_range_end_margin = 10.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2")
+
+[node name="Bulkhead" type="CollisionShape3D" parent="." unique_id=142349065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.35, 17.375, -9.6)
+shape = SubResource("BoxShape3D_y3ons")
+
+[node name="Body" type="CollisionShape3D" parent="." unique_id=1682880395]
+shape = SubResource("ConvexPolygonShape3D_n6m0x")
+
+[node name="ParapetFront" type="CollisionShape3D" parent="." unique_id=874849736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8499999, 16.35, 0.335)
+shape = SubResource("BoxShape3D_d8a7w")
+
+[node name="ParapetSide" type="CollisionShape3D" parent="." unique_id=236146540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.285, 16.35, -6.7999997)
+shape = SubResource("BoxShape3D_42y2k")
+
+[node name="ParapetBack" type="CollisionShape3D" parent="." unique_id=1669398308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.35, -11.75)
+shape = SubResource("BoxShape3D_jeie7")
+
+[node name="ParapetWest" type="CollisionShape3D" parent="." unique_id=2005191350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 16.35, -5.95)
+shape = SubResource("BoxShape3D_48l5d")
+
+[node name="ParapetCut" type="CollisionShape3D" parent="." unique_id=184034221]
+shape = SubResource("ConvexPolygonShape3D_57nfc")
+
+[node name="Occluder" type="OccluderInstance3D" parent="." unique_id=564256987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.9, -6.6500006)
+occluder = SubResource("BoxOccluder3D_liwmp")

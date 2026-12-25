@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c2hh4sh1mt5e4" path="res://scripts/props/kitchen/toggle_anim_prop.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://32ih43y1077h" path="res://assets/Furniture/KITCHEN/cash_register.glb" id="2"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.47, 0.36, 0.42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(0.52, 0.42, 0.5)
+
+[node name="CashRegister" type="StaticBody3D" unique_id=117874341]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+item_id = &"cash_register"
+display_name = "Cash Register"
+
+[node name="Model" parent="." unique_id=220513457 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=942232810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, 0.18, -0.01)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Interactable" type="Area3D" parent="." unique_id=1719875822]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+display_name = "Cash Register"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1405092427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, 0.18, 0.02)
+shape = SubResource("BoxShape3D_use")

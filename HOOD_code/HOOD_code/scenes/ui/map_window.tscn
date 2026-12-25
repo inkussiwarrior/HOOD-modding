@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bunqxj2q7c7w1" path="res://scripts/ui/map_window.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2a5alsqte06b" path="res://scripts/ui/juicy_button.gd" id="2"]
+
+[node name="MapWindow" type="Control" unique_id=2036055210]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+window_id = &"map"
+dither_background = false
+
+[node name="HitCatch" type="Control" parent="." unique_id=2063141093]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Pins" type="Control" parent="." unique_id=1579797165]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1663094189]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 14.0
+offset_right = -16.0
+offset_bottom = 58.0
+grow_horizontal = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1489148996]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="Row" type="HBoxContainer" parent="Panel/Margin" unique_id=505962175]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Panel/Margin/Row" unique_id=1561936748]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "MAP"
+
+[node name="Hint" type="Label" parent="Panel/Margin/Row" unique_id=1679699480]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.541, 0.569, 0.627, 1)
+theme_override_font_sizes/font_size = 12
+text = "[WASD] Pan  [WHEEL] Zoom  [LMB] Mark  [RMB] Close"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseButton" type="Button" parent="Panel/Margin/Row" unique_id=2079381134]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(38, 32)
+layout_mode = 2
+text = "X"
+script = ExtResource("2")
+
+[node name="MapTip" type="PanelContainer" parent="." unique_id=13491584]
+unique_name_in_owner = true
+visible = false
+z_index = 20
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 52.0
+mouse_filter = 2
+
+[node name="TipMargin" type="MarginContainer" parent="MapTip" unique_id=2136257027]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="TipBox" type="VBoxContainer" parent="MapTip/TipMargin" unique_id=903610082]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="TipTitle" type="Label" parent="MapTip/TipMargin/TipBox" unique_id=1486421676]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878, 0.639, 0.243, 1)
+theme_override_font_sizes/font_size = 13
+text = "Name"
+
+[node name="TipBody" type="Label" parent="MapTip/TipMargin/TipBox" unique_id=1936810074]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.847, 0.859, 0.886, 1)
+theme_override_font_sizes/font_size = 11
+text = "Vendor"

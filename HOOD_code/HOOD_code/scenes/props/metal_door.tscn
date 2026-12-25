@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://jrgw83ebud4o"]
+
+[ext_resource type="Script" uid="uid://dbb4r1vll1kt3" path="res://scripts/props/swing_door.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bvuavrs2v1aak" path="res://assets/Furniture/Doors/Door_Metal.glb" id="2"]
+[ext_resource type="Script" uid="uid://cg5xlie7p8lfw" path="res://scripts/gameplay/drill_socket.gd" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drill"]
+size = Vector3(1.7175782, 1.4, 1.1)
+
+[node name="Door_Metal" type="Node3D" unique_id=987807959]
+script = ExtResource("1")
+display_name = "Metal Door"
+start_locked = true
+model_path = NodePath("")
+panel_names = PackedStringArray("metaldoor")
+anim_seconds = 3.5
+latch_names = PackedStringArray("cylinder")
+latch_seconds = 0.6
+
+[node name="Door_Metal" parent="." unique_id=1047980018 instance=ExtResource("2")]
+
+[node name="DrillSocket" type="Area3D" parent="." unique_id=159929118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8881717, 0.72567976, 0.88)
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("3")
+
+[node name="Shape" type="CollisionShape3D" parent="DrillSocket" unique_id=779778163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40878904, 0, 0)
+shape = SubResource("BoxShape3D_drill")
+
+[node name="Attach" type="Marker3D" parent="DrillSocket" unique_id=95782381]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -0.781142, -0.7337688, 0)
+gizmo_extents = 0.18

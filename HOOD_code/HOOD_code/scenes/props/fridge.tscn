@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://bx1tnaf87t0lp"]
+
+[ext_resource type="Script" uid="uid://blbd2uorugv8" path="res://scripts/props/fridge.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dg5j7mcsqnnn7" path="res://assets/Furniture/KITCHEN/Fridge/Fridge.glb" id="2"]
+[ext_resource type="Script" uid="uid://5f0eavnnpbnd" path="res://scripts/gameplay/inventory.gd" id="3"]
+[ext_resource type="Script" uid="uid://bw4fthpl66y6c" path="res://scripts/gameplay/interactable.gd" id="4"]
+[ext_resource type="Script" uid="uid://bche6pkni6eg" path="res://scripts/gameplay/storage_volume.gd" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.94, 1.87, 0.94)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_use"]
+size = Vector3(1.15, 2, 1.15)
+
+[node name="Fridge" type="StaticBody3D" unique_id=357971166]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1")
+model_scene = ExtResource("2")
+
+[node name="Model" parent="." unique_id=39086685 instance=ExtResource("2")]
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=76636233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.935, 0.046)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Inventory" type="Node" parent="." unique_id=1683337326]
+script = ExtResource("3")
+slot_count = 12
+shared = true
+
+[node name="Interactable" type="Area3D" parent="." unique_id=2002331958]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("4")
+display_name = "Fridge"
+verb = "Open"
+punch_on_interact = false
+visual_root_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable" unique_id=1655963401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.05)
+shape = SubResource("BoxShape3D_use")
+
+[node name="Storage" type="Area3D" parent="." unique_id=712004301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, -0.06)
+script = ExtResource("5")
+size = Vector3(0.8, 1.76, 0.56)
+open_faces = 2
+entry_margin = 0.35
+shelves = PackedFloat32Array(0.46, 0.78, 1.16, 1.49)
+dividers = PackedFloat32Array()

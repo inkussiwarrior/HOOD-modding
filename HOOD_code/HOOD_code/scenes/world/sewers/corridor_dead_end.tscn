@@ -1,0 +1,94 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://gxpy3ltnb0ah" path="res://scripts/world/sewers/sewer_chunk.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_floor.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_ceiling.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_wall.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://b1ugxa4gkf024" path="res://assets/Furniture/ApartmentFurniturePSX/props/pallet.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://d2xgg4u38vh84" path="res://assets/Furniture/ApartmentFurniturePSX/props/box.glb" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/sewers/kit/sw_cap.tscn" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nxg0t"]
+size = Vector3(4, 0.4, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_un7yj"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u24bd"]
+size = Vector3(0.2, 4, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ce7sn"]
+size = Vector3(4.2, 4, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4uwrx"]
+size = Vector3(0.2, 4, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x3vg2"]
+size = Vector3(1.3, 0.16, 1.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6o1yq"]
+size = Vector3(0.7, 0.6, 0.7)
+
+[node name="CorridorDeadEnd" type="Node3D" unique_id=558278634]
+editor_description = "Sewer corridor end cell: open north only. A pallet and a crate against the back wall."
+script = ExtResource("1")
+joined = PackedStringArray()
+
+[node name="Mesh" type="Node3D" parent="." unique_id=1770252992]
+
+[node name="Floor" parent="Mesh" unique_id=1809329937 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+
+[node name="Ceiling" parent="Mesh" unique_id=2120216489 instance=ExtResource("3")]
+
+[node name="Wall" parent="Mesh" unique_id=20208710 instance=ExtResource("4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Wall2" parent="Mesh" unique_id=717465450 instance=ExtResource("4")]
+
+[node name="Wall3" parent="Mesh" unique_id=1100045456 instance=ExtResource("4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=771587109]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1899480613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+shape = SubResource("BoxShape3D_nxg0t")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1400786834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.1, 0)
+shape = SubResource("BoxShape3D_un7yj")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=2139574822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 0)
+shape = SubResource("BoxShape3D_u24bd")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=974862846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 2)
+shape = SubResource("BoxShape3D_ce7sn")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=312502161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 0)
+shape = SubResource("BoxShape3D_4uwrx")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=1961166678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.08, 1.2)
+shape = SubResource("BoxShape3D_x3vg2")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Body" unique_id=1050497871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0.3, 1.3)
+shape = SubResource("BoxShape3D_6o1yq")
+
+[node name="Props" type="Node3D" parent="." unique_id=926607931]
+
+[node name="Pallet" parent="Props" unique_id=1630480753 instance=ExtResource("5")]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 0.6, 0, 1.2)
+
+[node name="Box" parent="Props" unique_id=559717543 instance=ExtResource("6")]
+transform = Transform3D(0.9553365, 0, -0.29552022, 0, 1, 0, 0.29552022, 0, 0.9553365, -1.1, 0, 1.3)
+
+[node name="ConnN" type="Marker3D" parent="." unique_id=372521940 groups=["cb_connector"]]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, -2)
+
+[node name="Cap" parent="ConnN" unique_id=1413618482 instance=ExtResource("7")]
